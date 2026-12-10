@@ -1,0 +1,10 @@
+method,scope,time_taken,state_count,transition_count,automata_status,automata_error,automata_log_path,total_instances,solved,timeout,unsolvable,unknown,shared_solved_instances,average_goal_depth,average_expanded_states,baseline_average_expanded_states_on_shared_solved_instances,average_expanded_states_on_shared_solved_instances,baseline_average_goal_depth_on_shared_solved_instances,average_goal_depth_on_shared_solved_instances,baseline_average_solve_wall_clock_seconds,average_solve_wall_clock_seconds,baseline_average_solve_wall_clock_seconds_on_shared_solved_instances,average_solve_wall_clock_seconds_on_shared_solved_instances,useful_against_baseline,useless_against_baseline,solved_only_with_pruning,solved_only_with_baseline,fewer_expanded_states,equal_expanded_states,more_expanded_states
+multi:profile-robot,testing__hadd,196.18,"{""robot"": 48}","{""robot"": 160}",ready,,,60,45,15,0,0,0,86.67,4892.33,,,,,,303.77,,,45,15,45,0,0,15,0
+single:abstract,testing__hadd,58.09,283,933,ready,,,60,0,10,0,50,0,,,,,,,,,,,0,60,0,0,0,60,0
+baseline,testing__hadd,,,,baseline,,,60,0,28,0,32,0,,,,,,,,,,,,,0,,0,0,0
+multi:profile-robot,testing__hff,196.18,"{""robot"": 48}","{""robot"": 160}",ready,,,60,20,40,0,0,0,77.6,109.35,,,,,,1199.71,,,20,40,20,0,0,40,0
+single:abstract,testing__hff,58.09,283,933,ready,,,60,11,49,0,0,0,61.27,12657.55,,,,,,2766.69,,,11,49,11,0,0,49,0
+baseline,testing__hff,,,,baseline,,,60,0,18,0,42,0,,,,,,,,,,,,,0,,0,0,0
+multi:profile-robot,overall,196.18,"{""robot"": 48}","{""robot"": 160}",ready,,,120,65,55,0,0,0,83.88,3420.65,,,,,,579.45,,,65,55,65,0,0,55,0
+single:abstract,overall,58.09,283,933,ready,,,120,11,59,0,50,0,61.27,12657.55,,,,,,3312.29,,,11,109,11,0,0,109,0
+baseline,overall,,,,baseline,,,120,0,46,0,74,0,,,,,,,,,,,,,0,,0,0,0

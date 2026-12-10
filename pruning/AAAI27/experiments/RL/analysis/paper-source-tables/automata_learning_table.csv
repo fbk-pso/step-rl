@@ -1,0 +1,13 @@
+dataset,method,profiles,positive_examples,negative_examples,pta_states,states,transitions,training_seconds
+majsp,single_abstract,monolithic,42880,8090,747709,192,726,36.088
+majsp,multi-profile-robot,(robot),36307,2001,275803,56,177,98.24
+kitting,single_abstract,monolithic,58282,4463,428969,282,1002,33.252
+kitting,multi-profile-robot,(robot),418,189,637,32,76,62.997
+kitting,multi-profile-robot-const,(robot),63421,4062,266350,309,1043,73.012
+kitting,multi-profile-robot-location-int,(robot); (location); (integer),6564,420,10725,90,238,279.981
+kitting,multi-profile-robot__kit-int,"(robot, kit); (integer)",11923,468,19733,88,300,152.76
+matchcellar,single_abstract,monolithic,5768,41,22079,5,10,26.378
+matchcellar,multi-profile-fuse,(fuse),10,3,13,4,4,198.646
+matchcellar,multi-profile-match,(match),1,3,4,4,3,243.499
+matchcellar,multi-profile-match-fuse,(match); (fuse),11,6,17,8,7,443.69
+matchcellar,multi-profile-match__match,"(match, match)",20,9,29,8,16,1021.702

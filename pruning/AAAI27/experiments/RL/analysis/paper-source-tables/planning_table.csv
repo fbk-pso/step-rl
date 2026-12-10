@@ -1,0 +1,7 @@
+dataset,split,instances,tamerlite_solved,monolithic_solved,decomposed_solved,decomposed_method
+majsp,same size,41,24,41,41,multi:profile-robot
+majsp,generalized,60,0,0,28,multi:profile-robot
+kitting,same size,60,57,59,60,multi:profile-robot__kit-int
+kitting,generalized,187,48,187,170,multi:profile-robot__kit-int
+matchcellar,same size,63,63,63,63,multi:profile-match__match
+matchcellar,generalized,40,9,36,40,multi:profile-match__match

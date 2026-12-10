@@ -1,0 +1,13 @@
+method	scope	time_taken	state_count	transition_count	automata_status	automata_error	automata_log_path	total_instances	solved	timeout	unsolvable	unknown	shared_solved_instances	average_goal_depth	average_expanded_states	baseline_average_expanded_states_on_shared_solved_instances	average_expanded_states_on_shared_solved_instances	baseline_average_goal_depth_on_shared_solved_instances	average_goal_depth_on_shared_solved_instances	baseline_average_solve_wall_clock_seconds	average_solve_wall_clock_seconds	baseline_average_solve_wall_clock_seconds_on_shared_solved_instances	average_solve_wall_clock_seconds_on_shared_solved_instances	useful_against_baseline	useless_against_baseline	solved_only_with_pruning	solved_only_with_baseline	fewer_expanded_states	equal_expanded_states	more_expanded_states
+multi:profile-fuse	testing__hadd	891.01	"{""fuse"": 4}"	"{""fuse"": 4}"	ready			40	14	26	0	0	0	70	18292.64						1259.5			0	40	0	0	0	0	0
+multi:profile-match	testing__hadd	1017.92	"{""match"": 4}"	"{""match"": 3}"	ready			40	9	30	0	1	0	60	36506.67						2147.43			0	40	0	0	0	0	0
+multi:profile-match-fuse	testing__hadd	1980.78	"{""fuse"": 4, ""match"": 4}"	"{""fuse"": 4, ""match"": 3}"	ready			40	14	25	0	1	0	70	18292.64						1216.83			0	40	0	0	0	0	0
+baseline	testing__hadd				baseline			0	0	0	0	0	0													0		0	0	0
+multi:profile-fuse	testing__hff	891.01	"{""fuse"": 4}"	"{""fuse"": 4}"	ready			40	40	0	0	0	0	122	182						4.24			0	40	0	0	0	0	0
+multi:profile-match	testing__hff	1017.92	"{""match"": 4}"	"{""match"": 3}"	ready			40	40	0	0	0	0	122	182						5.15			0	40	0	0	0	0	0
+multi:profile-match-fuse	testing__hff	1980.78	"{""fuse"": 4, ""match"": 4}"	"{""fuse"": 4, ""match"": 3}"	ready			40	40	0	0	0	0	122	182						4.26			0	40	0	0	0	0	0
+baseline	testing__hff				baseline			0	0	0	0	0	0													0		0	0	0
+multi:profile-fuse	overall	891.01	"{""fuse"": 4}"	"{""fuse"": 4}"	ready			80	54	26	0	0	0	108.52	4877.35						329.68			0	80	0	0	0	0	0
+multi:profile-match	overall	1017.92	"{""match"": 4}"	"{""match"": 3}"	ready			80	49	30	0	1	0	110.61	6853.88						398.63			0	80	0	0	0	0	0
+multi:profile-match-fuse	overall	1980.78	"{""fuse"": 4, ""match"": 4}"	"{""fuse"": 4, ""match"": 3}"	ready			80	54	25	0	1	0	108.52	4877.35						318.63			0	80	0	0	0	0	0
+baseline	overall				baseline			0	0	0	0	0	0													0		0	0	0

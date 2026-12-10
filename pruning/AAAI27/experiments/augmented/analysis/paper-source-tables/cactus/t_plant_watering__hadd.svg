@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+<rect x="0" y="0" width="900" height="650" fill="#FFFFFF"/>
+<text x="450.0" y="24.0" text-anchor="middle" font-size="18" font-weight="bold" fill="#222222">t_plant_watering — hadd</text>
+<line x1="110.0" y1="34" x2="110.0" y2="562" stroke="#E5E7EB"/>
+<text x="110.0" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">0</text>
+<line x1="261.2" y1="34" x2="261.2" y2="562" stroke="#E5E7EB"/>
+<text x="261.2" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">14</text>
+<line x1="412.4" y1="34" x2="412.4" y2="562" stroke="#E5E7EB"/>
+<text x="412.4" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">28</text>
+<line x1="563.6" y1="34" x2="563.6" y2="562" stroke="#E5E7EB"/>
+<text x="563.6" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">42</text>
+<line x1="714.8" y1="34" x2="714.8" y2="562" stroke="#E5E7EB"/>
+<text x="714.8" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">56</text>
+<line x1="866.0" y1="34" x2="866.0" y2="562" stroke="#E5E7EB"/>
+<text x="866.0" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">70</text>
+<line x1="110" y1="562.0" x2="866" y2="562.0" stroke="#E5E7EB"/>
+<text x="96.0" y="567.0" text-anchor="end" font-size="14" font-weight="normal" fill="#222222">10⁰</text>
+<line x1="110" y1="386.0" x2="866" y2="386.0" stroke="#E5E7EB"/>
+<text x="96.0" y="391.0" text-anchor="end" font-size="14" font-weight="normal" fill="#222222">10¹</text>
+<line x1="110" y1="210.0" x2="866" y2="210.0" stroke="#E5E7EB"/>
+<text x="96.0" y="215.0" text-anchor="end" font-size="14" font-weight="normal" fill="#222222">10²</text>
+<line x1="110" y1="34.0" x2="866" y2="34.0" stroke="#E5E7EB"/>
+<text x="96.0" y="39.0" text-anchor="end" font-size="14" font-weight="normal" fill="#222222">10³</text>
+<line x1="110" y1="562" x2="866" y2="562" stroke="#333333" stroke-width="1.5"/>
+<line x1="110" y1="34" x2="110" y2="562" stroke="#333333" stroke-width="1.5"/>
+<text x="488.0" y="626.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#222222">Instances solved</text>
+<text x="27.0" y="298.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#222222" transform="rotate(-90 27.0 298.0)">Wall-clock solve time (s)</text>
+<path d="M 110.00 562.00 V 255.68 H 120.80 V 236.07 H 131.60 V 235.62 H 142.40 V 234.51 H 153.20 V 231.91 H 164.00 V 229.70 H 174.80 V 229.44 H 185.60 V 224.56 H 196.40 V 221.45 H 207.20 V 210.65 H 218.00 V 206.38 H 228.80 V 199.94 H 239.60 V 196.08 H 250.40 V 193.21 H 261.20 V 190.17 H 272.00 V 189.33 H 282.80 V 185.88 H 293.60 V 184.37 H 304.40 V 183.29 H 315.20 V 183.27 H 326.00 V 164.37 H 336.80 V 157.50 H 347.60 V 157.22 H 358.40 V 138.09 H 369.20 V 137.21 H 380.00 V 113.06 H 390.80 V 34.00" fill="none" stroke="#333333" stroke-width="3"/>
+<path d="M 110.00 562.00 V 423.00 H 120.80 V 421.98 H 131.60 V 405.62 H 142.40 V 403.42 H 153.20 V 391.08 H 164.00 V 378.93 H 174.80 V 369.07 H 185.60 V 368.07 H 196.40 V 358.94 H 207.20 V 357.42 H 218.00 V 355.99 H 228.80 V 351.02 H 239.60 V 348.05 H 250.40 V 344.66 H 261.20 V 344.56 H 272.00 V 341.35 H 282.80 V 338.67 H 293.60 V 329.85 H 304.40 V 327.27 H 315.20 V 326.26 H 326.00 V 312.82 H 336.80 V 312.76 H 347.60 V 309.41 H 358.40 V 293.02 H 369.20 V 267.81 H 380.00 V 189.36 H 390.80 V 34.00" fill="none" stroke="#2563EB" stroke-width="3"/>
+<path d="M 110.00 562.00 V 531.25 H 120.80 V 528.91 H 131.60 V 524.49 H 142.40 V 519.30 H 153.20 V 516.00 H 164.00 V 515.93 H 174.80 V 514.63 H 185.60 V 513.65 H 196.40 V 513.35 H 207.20 V 513.17 H 218.00 V 512.76 H 228.80 V 512.03 H 239.60 V 509.90 H 250.40 V 507.31 H 261.20 V 503.26 H 272.00 V 498.89 H 282.80 V 497.26 H 293.60 V 494.02 H 304.40 V 474.67 H 315.20 V 471.26 H 326.00 V 467.86 H 336.80 V 414.73 H 347.60 V 369.81 H 358.40 V 366.19 H 369.20 V 363.34 H 380.00 V 362.11 H 390.80 V 357.19 H 401.60 V 129.22 H 412.40 V 125.99 H 423.20 V 120.81 H 434.00 V 117.61 H 444.80 V 117.51 H 455.60 V 110.62 H 466.40 V 106.16 H 477.20 V 103.77 H 488.00 V 89.57 H 498.80 V 34.00" fill="none" stroke="#D95F02" stroke-width="3"/>
+<rect x="668" y="452" width="180" height="92" fill="#FFFFFF" stroke="#BBBBBB"/>
+<line x1="680" y1="475" x2="710" y2="475" stroke="#333333" stroke-width="3"/>
+<text x="720.0" y="480.0" text-anchor="start" font-size="15" font-weight="normal" fill="#222222">Baseline</text>
+<line x1="680" y1="502" x2="710" y2="502" stroke="#2563EB" stroke-width="3"/>
+<text x="720.0" y="507.0" text-anchor="start" font-size="15" font-weight="normal" fill="#222222">Monolithic</text>
+<line x1="680" y1="529" x2="710" y2="529" stroke="#D95F02" stroke-width="3"/>
+<text x="720.0" y="534.0" text-anchor="start" font-size="15" font-weight="normal" fill="#222222">Decomposed</text>
+</svg>

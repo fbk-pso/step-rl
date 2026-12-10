@@ -1,0 +1,7 @@
+dataset,heuristic,decomposed_method,comparable_instances,svg,pdf
+majsp,hadd,multi:profile-robot,101,majsp__hadd.svg,majsp__hadd.pdf
+majsp,hff,multi:profile-robot,101,majsp__hff.svg,majsp__hff.pdf
+kitting,hadd,multi:profile-robot__kit-int,247,kitting__hadd.svg,kitting__hadd.pdf
+kitting,hff,multi:profile-robot__kit-int,247,kitting__hff.svg,kitting__hff.pdf
+matchcellar,hadd,multi:profile-match__match,103,matchcellar__hadd.svg,matchcellar__hadd.pdf
+matchcellar,hff,multi:profile-match__match,103,matchcellar__hff.svg,matchcellar__hff.pdf

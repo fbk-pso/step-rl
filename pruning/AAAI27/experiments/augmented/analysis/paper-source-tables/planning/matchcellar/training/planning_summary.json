@@ -1,0 +1,3301 @@
+{
+  "automata_training_stats": {
+    "baseline": {
+      "automata_error": null,
+      "automata_log_path": null,
+      "automata_ready": true,
+      "automata_status": "baseline"
+    },
+    "baseline_fd": {
+      "automata_error": null,
+      "automata_log_path": null,
+      "automata_ready": true,
+      "automata_status": "baseline"
+    },
+    "multi:profile-fuse": {
+      "abstract_other_objects": true,
+      "automata_error": null,
+      "automata_log_path": null,
+      "automata_ready": true,
+      "automata_status": "ready",
+      "automaton_type": "multi-automata",
+      "base_method": "multi",
+      "combined_positive_unique_count_used_before_prefixes": 71504,
+      "dataset_sampling": null,
+      "explicit_profiles": [
+        "fuse"
+      ],
+      "flip_acceptance": true,
+      "focus_type_count": 1,
+      "include_positive_prefixes": true,
+      "integer_profiles_enabled": false,
+      "keep_all_positive_traces": false,
+      "method": "multi-profile-fuse",
+      "method_kind": "multi_dfa",
+      "negative_refinement": "none",
+      "negative_trace_sampling_limit": null,
+      "per_type_pta_state_count": {
+        "fuse": 11
+      },
+      "per_type_pta_transition_count": {
+        "fuse": 10
+      },
+      "per_type_state_count": {
+        "fuse": 4
+      },
+      "per_type_transition_count": {
+        "fuse": 4
+      },
+      "planner_trace_problem_count": 0,
+      "planner_trace_row_count_raw": 0,
+      "planner_trace_unique_count_dropped_due_to_length": 0,
+      "planner_trace_unique_count_raw": 0,
+      "planner_trace_unique_count_used": 0,
+      "positive_trace_relaxation": 0.0,
+      "problems_with_planner_trace_override": 0,
+      "profile_config_digest": "bcaf9a4ebe5f1ca877c02af78c721ea2463b3166606e79dbdc8e4f7f9e730a38",
+      "profile_features": [],
+      "profile_selectors": [],
+      "profile_set": "fuse",
+      "rl_positive_problem_count": 170,
+      "rl_positive_row_count_raw": 71504,
+      "rl_positive_unique_count_dropped_due_to_length": 0,
+      "rl_positive_unique_count_raw": 71504,
+      "rl_positive_unique_count_used": 71504,
+      "rpni_algorithm": "gsm",
+      "selected_profiles": [
+        [
+          "fuse"
+        ]
+      ],
+      "source_config": "experiments/augmented/matchcellar/training/configurations.json",
+      "source_csv": "experiments/augmented/matchcellar/training/traces.csv",
+      "source_domain": "experiments/augmented/matchcellar/training/domain.anml",
+      "summary_path": "experiments/augmented/matchcellar/training/automata/multi-profile-fuse/summary.json",
+      "time_to_learn_seconds": 891.0149245439097,
+      "total_state_count": 4,
+      "total_transition_count": 4,
+      "training_stats_path": "experiments/augmented/matchcellar/training/automata/multi-profile-fuse/training_stats.json",
+      "training_wall_clock_seconds": 891.0149245439097
+    },
+    "multi:profile-match": {
+      "abstract_other_objects": true,
+      "automata_error": null,
+      "automata_log_path": null,
+      "automata_ready": true,
+      "automata_status": "ready",
+      "automaton_type": "multi-automata",
+      "base_method": "multi",
+      "combined_positive_unique_count_used_before_prefixes": 71504,
+      "dataset_sampling": null,
+      "explicit_profiles": [
+        "match"
+      ],
+      "flip_acceptance": true,
+      "focus_type_count": 1,
+      "include_positive_prefixes": true,
+      "integer_profiles_enabled": false,
+      "keep_all_positive_traces": false,
+      "method": "multi-profile-match",
+      "method_kind": "multi_dfa",
+      "negative_refinement": "none",
+      "negative_trace_sampling_limit": null,
+      "per_type_pta_state_count": {
+        "match": 4
+      },
+      "per_type_pta_transition_count": {
+        "match": 3
+      },
+      "per_type_state_count": {
+        "match": 4
+      },
+      "per_type_transition_count": {
+        "match": 3
+      },
+      "planner_trace_problem_count": 0,
+      "planner_trace_row_count_raw": 0,
+      "planner_trace_unique_count_dropped_due_to_length": 0,
+      "planner_trace_unique_count_raw": 0,
+      "planner_trace_unique_count_used": 0,
+      "positive_trace_relaxation": 0.0,
+      "problems_with_planner_trace_override": 0,
+      "profile_config_digest": "c472220a8267a78eae4c5fe986da45f2dd110c37c0222fac8a193832c3057050",
+      "profile_features": [],
+      "profile_selectors": [],
+      "profile_set": "match",
+      "rl_positive_problem_count": 170,
+      "rl_positive_row_count_raw": 71504,
+      "rl_positive_unique_count_dropped_due_to_length": 0,
+      "rl_positive_unique_count_raw": 71504,
+      "rl_positive_unique_count_used": 71504,
+      "rpni_algorithm": "gsm",
+      "selected_profiles": [
+        [
+          "match"
+        ]
+      ],
+      "source_config": "experiments/augmented/matchcellar/training/configurations.json",
+      "source_csv": "experiments/augmented/matchcellar/training/traces.csv",
+      "source_domain": "experiments/augmented/matchcellar/training/domain.anml",
+      "summary_path": "experiments/augmented/matchcellar/training/automata/multi-profile-match/summary.json",
+      "time_to_learn_seconds": 1017.9170967186801,
+      "total_state_count": 4,
+      "total_transition_count": 3,
+      "training_stats_path": "experiments/augmented/matchcellar/training/automata/multi-profile-match/training_stats.json",
+      "training_wall_clock_seconds": 1017.9170967186801
+    },
+    "multi:profile-match-fuse": {
+      "abstract_other_objects": true,
+      "automata_error": null,
+      "automata_log_path": null,
+      "automata_ready": true,
+      "automata_status": "ready",
+      "automaton_type": "multi-automata",
+      "base_method": "multi",
+      "combined_positive_unique_count_used_before_prefixes": 71504,
+      "dataset_sampling": null,
+      "explicit_profiles": [
+        "match",
+        "fuse"
+      ],
+      "flip_acceptance": true,
+      "focus_type_count": 2,
+      "include_positive_prefixes": true,
+      "integer_profiles_enabled": false,
+      "keep_all_positive_traces": false,
+      "method": "multi-profile-match-fuse",
+      "method_kind": "multi_dfa",
+      "negative_refinement": "none",
+      "negative_trace_sampling_limit": null,
+      "per_type_pta_state_count": {
+        "fuse": 11,
+        "match": 4
+      },
+      "per_type_pta_transition_count": {
+        "fuse": 10,
+        "match": 3
+      },
+      "per_type_state_count": {
+        "fuse": 4,
+        "match": 4
+      },
+      "per_type_transition_count": {
+        "fuse": 4,
+        "match": 3
+      },
+      "planner_trace_problem_count": 0,
+      "planner_trace_row_count_raw": 0,
+      "planner_trace_unique_count_dropped_due_to_length": 0,
+      "planner_trace_unique_count_raw": 0,
+      "planner_trace_unique_count_used": 0,
+      "positive_trace_relaxation": 0.0,
+      "problems_with_planner_trace_override": 0,
+      "profile_config_digest": "3cfd811a6d17dbc38c60310e2d84639fa1a3b14bd4c3a1c78fb59664b6e7ff5d",
+      "profile_features": [],
+      "profile_selectors": [],
+      "profile_set": "match-fuse",
+      "rl_positive_problem_count": 170,
+      "rl_positive_row_count_raw": 71504,
+      "rl_positive_unique_count_dropped_due_to_length": 0,
+      "rl_positive_unique_count_raw": 71504,
+      "rl_positive_unique_count_used": 71504,
+      "rpni_algorithm": "gsm",
+      "selected_profiles": [
+        [
+          "match"
+        ],
+        [
+          "fuse"
+        ]
+      ],
+      "source_config": "experiments/augmented/matchcellar/training/configurations.json",
+      "source_csv": "experiments/augmented/matchcellar/training/traces.csv",
+      "source_domain": "experiments/augmented/matchcellar/training/domain.anml",
+      "summary_path": "experiments/augmented/matchcellar/training/automata/multi-profile-match-fuse/summary.json",
+      "time_to_learn_seconds": 1980.7820551379118,
+      "total_state_count": 8,
+      "total_transition_count": 7,
+      "training_stats_path": "experiments/augmented/matchcellar/training/automata/multi-profile-match-fuse/training_stats.json",
+      "training_wall_clock_seconds": 1980.7820551379118
+    }
+  },
+  "dataset": "matchcellar",
+  "generated_scatter_plots": [],
+  "heuristics": [
+    "training__hadd",
+    "training__hff"
+  ],
+  "methods": [
+    {
+      "kind": "multi_dfa",
+      "label": "multi:profile-fuse",
+      "name": "multi-profile-fuse",
+      "summary_path": "experiments/augmented/matchcellar/training/automata/multi-profile-fuse/summary.json"
+    },
+    {
+      "kind": "multi_dfa",
+      "label": "multi:profile-match",
+      "name": "multi-profile-match",
+      "summary_path": "experiments/augmented/matchcellar/training/automata/multi-profile-match/summary.json"
+    },
+    {
+      "kind": "multi_dfa",
+      "label": "multi:profile-match-fuse",
+      "name": "multi-profile-match-fuse",
+      "summary_path": "experiments/augmented/matchcellar/training/automata/multi-profile-match-fuse/summary.json"
+    }
+  ],
+  "overall_summary": {
+    "baseline": {
+      "average_expanded_states": null,
+      "average_expanded_states_on_shared_solved_instances": null,
+      "average_goal_depth": null,
+      "average_goal_depth_on_shared_solved_instances": null,
+      "average_solve_wall_clock_seconds": null,
+      "average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+      "baseline_average_expanded_states": null,
+      "baseline_average_expanded_states_on_shared_solved_instances": null,
+      "baseline_average_goal_depth_on_shared_solved_instances": null,
+      "baseline_average_solve_wall_clock_seconds": null,
+      "baseline_average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+      "baseline_solved_method_unsolved_count": 0,
+      "equal_expanded_states_count": 0,
+      "expanded_states_percentage_of_baseline": null,
+      "fewer_expanded_states_count": 0,
+      "instances_total": 0,
+      "kind": "baseline",
+      "more_expanded_states_count": 0,
+      "shared_solved_instances_count": 0,
+      "solve_wall_clock_percentage_of_baseline": null,
+      "solved_count": 0,
+      "solved_only_with_pruning_count": 0,
+      "timeout_count": 0,
+      "total_expanded_states": 0,
+      "total_goal_depth": 0,
+      "total_pruned_states": 0,
+      "total_pruned_states_by_label": {},
+      "total_solve_wall_clock_seconds": 0.0,
+      "unknown_count": 0,
+      "unsolvable_count": 0,
+      "useful_vs_baseline_count": 0
+    },
+    "multi:profile-fuse": {
+      "average_expanded_states": 140.94444444444446,
+      "average_expanded_states_on_shared_solved_instances": null,
+      "average_goal_depth": 21.396825396825395,
+      "average_goal_depth_on_shared_solved_instances": null,
+      "average_solve_wall_clock_seconds": 0.2686627207079991,
+      "average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+      "baseline_average_expanded_states": null,
+      "baseline_average_expanded_states_on_shared_solved_instances": null,
+      "baseline_average_goal_depth_on_shared_solved_instances": null,
+      "baseline_average_solve_wall_clock_seconds": null,
+      "baseline_average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+      "baseline_solved_method_unsolved_count": 0,
+      "equal_expanded_states_count": 0,
+      "expanded_states_percentage_of_baseline": null,
+      "fewer_expanded_states_count": 0,
+      "instances_total": 126,
+      "kind": "multi_dfa",
+      "more_expanded_states_count": 0,
+      "shared_solved_instances_count": 0,
+      "solve_wall_clock_percentage_of_baseline": null,
+      "solved_count": 126,
+      "solved_only_with_pruning_count": 0,
+      "timeout_count": 0,
+      "total_expanded_states": 17759,
+      "total_goal_depth": 2696,
+      "total_pruned_states": 0,
+      "total_pruned_states_by_label": {},
+      "total_solve_wall_clock_seconds": 33.85150280920789,
+      "unknown_count": 0,
+      "unsolvable_count": 0,
+      "useful_vs_baseline_count": 0
+    },
+    "multi:profile-match": {
+      "average_expanded_states": 216.3968253968254,
+      "average_expanded_states_on_shared_solved_instances": null,
+      "average_goal_depth": 21.396825396825395,
+      "average_goal_depth_on_shared_solved_instances": null,
+      "average_solve_wall_clock_seconds": 0.37541546687735095,
+      "average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+      "baseline_average_expanded_states": null,
+      "baseline_average_expanded_states_on_shared_solved_instances": null,
+      "baseline_average_goal_depth_on_shared_solved_instances": null,
+      "baseline_average_solve_wall_clock_seconds": null,
+      "baseline_average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+      "baseline_solved_method_unsolved_count": 0,
+      "equal_expanded_states_count": 0,
+      "expanded_states_percentage_of_baseline": null,
+      "fewer_expanded_states_count": 0,
+      "instances_total": 126,
+      "kind": "multi_dfa",
+      "more_expanded_states_count": 0,
+      "shared_solved_instances_count": 0,
+      "solve_wall_clock_percentage_of_baseline": null,
+      "solved_count": 126,
+      "solved_only_with_pruning_count": 0,
+      "timeout_count": 0,
+      "total_expanded_states": 27266,
+      "total_goal_depth": 2696,
+      "total_pruned_states": 0,
+      "total_pruned_states_by_label": {},
+      "total_solve_wall_clock_seconds": 47.30234882654622,
+      "unknown_count": 0,
+      "unsolvable_count": 0,
+      "useful_vs_baseline_count": 0
+    },
+    "multi:profile-match-fuse": {
+      "average_expanded_states": 140.94444444444446,
+      "average_expanded_states_on_shared_solved_instances": null,
+      "average_goal_depth": 21.396825396825395,
+      "average_goal_depth_on_shared_solved_instances": null,
+      "average_solve_wall_clock_seconds": 0.2715815334351704,
+      "average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+      "baseline_average_expanded_states": null,
+      "baseline_average_expanded_states_on_shared_solved_instances": null,
+      "baseline_average_goal_depth_on_shared_solved_instances": null,
+      "baseline_average_solve_wall_clock_seconds": null,
+      "baseline_average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+      "baseline_solved_method_unsolved_count": 0,
+      "equal_expanded_states_count": 0,
+      "expanded_states_percentage_of_baseline": null,
+      "fewer_expanded_states_count": 0,
+      "instances_total": 126,
+      "kind": "multi_dfa",
+      "more_expanded_states_count": 0,
+      "shared_solved_instances_count": 0,
+      "solve_wall_clock_percentage_of_baseline": null,
+      "solved_count": 126,
+      "solved_only_with_pruning_count": 0,
+      "timeout_count": 0,
+      "total_expanded_states": 17759,
+      "total_goal_depth": 2696,
+      "total_pruned_states": 0,
+      "total_pruned_states_by_label": {},
+      "total_solve_wall_clock_seconds": 34.21927321283147,
+      "unknown_count": 0,
+      "unsolvable_count": 0,
+      "useful_vs_baseline_count": 0
+    }
+  },
+  "per_heuristic_summary": {
+    "training__hadd": {
+      "baseline": {
+        "average_expanded_states": null,
+        "average_expanded_states_on_shared_solved_instances": null,
+        "average_goal_depth": null,
+        "average_goal_depth_on_shared_solved_instances": null,
+        "average_solve_wall_clock_seconds": null,
+        "average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+        "baseline_average_expanded_states": null,
+        "baseline_average_expanded_states_on_shared_solved_instances": null,
+        "baseline_average_goal_depth_on_shared_solved_instances": null,
+        "baseline_average_solve_wall_clock_seconds": null,
+        "baseline_average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+        "baseline_solved_method_unsolved_count": 0,
+        "equal_expanded_states_count": 0,
+        "expanded_states_percentage_of_baseline": null,
+        "fewer_expanded_states_count": 0,
+        "instances_total": 0,
+        "kind": "baseline",
+        "more_expanded_states_count": 0,
+        "shared_solved_instances_count": 0,
+        "solve_wall_clock_percentage_of_baseline": null,
+        "solved_count": 0,
+        "solved_only_with_pruning_count": 0,
+        "timeout_count": 0,
+        "total_expanded_states": 0,
+        "total_goal_depth": 0,
+        "total_pruned_states": 0,
+        "total_pruned_states_by_label": {},
+        "total_solve_wall_clock_seconds": 0.0,
+        "unknown_count": 0,
+        "unsolvable_count": 0,
+        "useful_vs_baseline_count": 0
+      },
+      "multi:profile-fuse": {
+        "average_expanded_states": 250.79365079365078,
+        "average_expanded_states_on_shared_solved_instances": null,
+        "average_goal_depth": 21.396825396825395,
+        "average_goal_depth_on_shared_solved_instances": null,
+        "average_solve_wall_clock_seconds": 0.4713320484909687,
+        "average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+        "baseline_average_expanded_states": null,
+        "baseline_average_expanded_states_on_shared_solved_instances": null,
+        "baseline_average_goal_depth_on_shared_solved_instances": null,
+        "baseline_average_solve_wall_clock_seconds": null,
+        "baseline_average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+        "baseline_solved_method_unsolved_count": 0,
+        "equal_expanded_states_count": 0,
+        "expanded_states_percentage_of_baseline": null,
+        "fewer_expanded_states_count": 0,
+        "instances_total": 63,
+        "kind": "multi_dfa",
+        "more_expanded_states_count": 0,
+        "shared_solved_instances_count": 0,
+        "solve_wall_clock_percentage_of_baseline": null,
+        "solved_count": 63,
+        "solved_only_with_pruning_count": 0,
+        "timeout_count": 0,
+        "total_expanded_states": 15800,
+        "total_goal_depth": 1348,
+        "total_pruned_states": 0,
+        "total_pruned_states_by_label": {},
+        "total_solve_wall_clock_seconds": 29.69391905493103,
+        "unknown_count": 0,
+        "unsolvable_count": 0,
+        "useful_vs_baseline_count": 0
+      },
+      "multi:profile-match": {
+        "average_expanded_states": 401.6984126984127,
+        "average_expanded_states_on_shared_solved_instances": null,
+        "average_goal_depth": 21.396825396825395,
+        "average_goal_depth_on_shared_solved_instances": null,
+        "average_solve_wall_clock_seconds": 0.6794588387470751,
+        "average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+        "baseline_average_expanded_states": null,
+        "baseline_average_expanded_states_on_shared_solved_instances": null,
+        "baseline_average_goal_depth_on_shared_solved_instances": null,
+        "baseline_average_solve_wall_clock_seconds": null,
+        "baseline_average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+        "baseline_solved_method_unsolved_count": 0,
+        "equal_expanded_states_count": 0,
+        "expanded_states_percentage_of_baseline": null,
+        "fewer_expanded_states_count": 0,
+        "instances_total": 63,
+        "kind": "multi_dfa",
+        "more_expanded_states_count": 0,
+        "shared_solved_instances_count": 0,
+        "solve_wall_clock_percentage_of_baseline": null,
+        "solved_count": 63,
+        "solved_only_with_pruning_count": 0,
+        "timeout_count": 0,
+        "total_expanded_states": 25307,
+        "total_goal_depth": 1348,
+        "total_pruned_states": 0,
+        "total_pruned_states_by_label": {},
+        "total_solve_wall_clock_seconds": 42.805906841065735,
+        "unknown_count": 0,
+        "unsolvable_count": 0,
+        "useful_vs_baseline_count": 0
+      },
+      "multi:profile-match-fuse": {
+        "average_expanded_states": 250.79365079365078,
+        "average_expanded_states_on_shared_solved_instances": null,
+        "average_goal_depth": 21.396825396825395,
+        "average_goal_depth_on_shared_solved_instances": null,
+        "average_solve_wall_clock_seconds": 0.4770199964266448,
+        "average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+        "baseline_average_expanded_states": null,
+        "baseline_average_expanded_states_on_shared_solved_instances": null,
+        "baseline_average_goal_depth_on_shared_solved_instances": null,
+        "baseline_average_solve_wall_clock_seconds": null,
+        "baseline_average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+        "baseline_solved_method_unsolved_count": 0,
+        "equal_expanded_states_count": 0,
+        "expanded_states_percentage_of_baseline": null,
+        "fewer_expanded_states_count": 0,
+        "instances_total": 63,
+        "kind": "multi_dfa",
+        "more_expanded_states_count": 0,
+        "shared_solved_instances_count": 0,
+        "solve_wall_clock_percentage_of_baseline": null,
+        "solved_count": 63,
+        "solved_only_with_pruning_count": 0,
+        "timeout_count": 0,
+        "total_expanded_states": 15800,
+        "total_goal_depth": 1348,
+        "total_pruned_states": 0,
+        "total_pruned_states_by_label": {},
+        "total_solve_wall_clock_seconds": 30.05225977487862,
+        "unknown_count": 0,
+        "unsolvable_count": 0,
+        "useful_vs_baseline_count": 0
+      }
+    },
+    "training__hff": {
+      "baseline": {
+        "average_expanded_states": null,
+        "average_expanded_states_on_shared_solved_instances": null,
+        "average_goal_depth": null,
+        "average_goal_depth_on_shared_solved_instances": null,
+        "average_solve_wall_clock_seconds": null,
+        "average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+        "baseline_average_expanded_states": null,
+        "baseline_average_expanded_states_on_shared_solved_instances": null,
+        "baseline_average_goal_depth_on_shared_solved_instances": null,
+        "baseline_average_solve_wall_clock_seconds": null,
+        "baseline_average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+        "baseline_solved_method_unsolved_count": 0,
+        "equal_expanded_states_count": 0,
+        "expanded_states_percentage_of_baseline": null,
+        "fewer_expanded_states_count": 0,
+        "instances_total": 0,
+        "kind": "baseline",
+        "more_expanded_states_count": 0,
+        "shared_solved_instances_count": 0,
+        "solve_wall_clock_percentage_of_baseline": null,
+        "solved_count": 0,
+        "solved_only_with_pruning_count": 0,
+        "timeout_count": 0,
+        "total_expanded_states": 0,
+        "total_goal_depth": 0,
+        "total_pruned_states": 0,
+        "total_pruned_states_by_label": {},
+        "total_solve_wall_clock_seconds": 0.0,
+        "unknown_count": 0,
+        "unsolvable_count": 0,
+        "useful_vs_baseline_count": 0
+      },
+      "multi:profile-fuse": {
+        "average_expanded_states": 31.095238095238095,
+        "average_expanded_states_on_shared_solved_instances": null,
+        "average_goal_depth": 21.396825396825395,
+        "average_goal_depth_on_shared_solved_instances": null,
+        "average_solve_wall_clock_seconds": 0.06599339292502947,
+        "average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+        "baseline_average_expanded_states": null,
+        "baseline_average_expanded_states_on_shared_solved_instances": null,
+        "baseline_average_goal_depth_on_shared_solved_instances": null,
+        "baseline_average_solve_wall_clock_seconds": null,
+        "baseline_average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+        "baseline_solved_method_unsolved_count": 0,
+        "equal_expanded_states_count": 0,
+        "expanded_states_percentage_of_baseline": null,
+        "fewer_expanded_states_count": 0,
+        "instances_total": 63,
+        "kind": "multi_dfa",
+        "more_expanded_states_count": 0,
+        "shared_solved_instances_count": 0,
+        "solve_wall_clock_percentage_of_baseline": null,
+        "solved_count": 63,
+        "solved_only_with_pruning_count": 0,
+        "timeout_count": 0,
+        "total_expanded_states": 1959,
+        "total_goal_depth": 1348,
+        "total_pruned_states": 0,
+        "total_pruned_states_by_label": {},
+        "total_solve_wall_clock_seconds": 4.157583754276857,
+        "unknown_count": 0,
+        "unsolvable_count": 0,
+        "useful_vs_baseline_count": 0
+      },
+      "multi:profile-match": {
+        "average_expanded_states": 31.095238095238095,
+        "average_expanded_states_on_shared_solved_instances": null,
+        "average_goal_depth": 21.396825396825395,
+        "average_goal_depth_on_shared_solved_instances": null,
+        "average_solve_wall_clock_seconds": 0.07137209500762678,
+        "average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+        "baseline_average_expanded_states": null,
+        "baseline_average_expanded_states_on_shared_solved_instances": null,
+        "baseline_average_goal_depth_on_shared_solved_instances": null,
+        "baseline_average_solve_wall_clock_seconds": null,
+        "baseline_average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+        "baseline_solved_method_unsolved_count": 0,
+        "equal_expanded_states_count": 0,
+        "expanded_states_percentage_of_baseline": null,
+        "fewer_expanded_states_count": 0,
+        "instances_total": 63,
+        "kind": "multi_dfa",
+        "more_expanded_states_count": 0,
+        "shared_solved_instances_count": 0,
+        "solve_wall_clock_percentage_of_baseline": null,
+        "solved_count": 63,
+        "solved_only_with_pruning_count": 0,
+        "timeout_count": 0,
+        "total_expanded_states": 1959,
+        "total_goal_depth": 1348,
+        "total_pruned_states": 0,
+        "total_pruned_states_by_label": {},
+        "total_solve_wall_clock_seconds": 4.496441985480487,
+        "unknown_count": 0,
+        "unsolvable_count": 0,
+        "useful_vs_baseline_count": 0
+      },
+      "multi:profile-match-fuse": {
+        "average_expanded_states": 31.095238095238095,
+        "average_expanded_states_on_shared_solved_instances": null,
+        "average_goal_depth": 21.396825396825395,
+        "average_goal_depth_on_shared_solved_instances": null,
+        "average_solve_wall_clock_seconds": 0.06614307044369597,
+        "average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+        "baseline_average_expanded_states": null,
+        "baseline_average_expanded_states_on_shared_solved_instances": null,
+        "baseline_average_goal_depth_on_shared_solved_instances": null,
+        "baseline_average_solve_wall_clock_seconds": null,
+        "baseline_average_solve_wall_clock_seconds_on_shared_solved_instances": null,
+        "baseline_solved_method_unsolved_count": 0,
+        "equal_expanded_states_count": 0,
+        "expanded_states_percentage_of_baseline": null,
+        "fewer_expanded_states_count": 0,
+        "instances_total": 63,
+        "kind": "multi_dfa",
+        "more_expanded_states_count": 0,
+        "shared_solved_instances_count": 0,
+        "solve_wall_clock_percentage_of_baseline": null,
+        "solved_count": 63,
+        "solved_only_with_pruning_count": 0,
+        "timeout_count": 0,
+        "total_expanded_states": 1959,
+        "total_goal_depth": 1348,
+        "total_pruned_states": 0,
+        "total_pruned_states_by_label": {},
+        "total_solve_wall_clock_seconds": 4.167013437952846,
+        "unknown_count": 0,
+        "unsolvable_count": 0,
+        "useful_vs_baseline_count": 0
+      }
+    }
+  },
+  "scope": "training",
+  "skipped_comparisons": [
+    {
+      "heuristic": "hadd",
+      "instance": "problem_3.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_10.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_15.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_18.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_23.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_24.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_25.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_35.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_37.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_52.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_55.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_64.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_66.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_72.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_77.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_79.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_80.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_84.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_90.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_91.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_98.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_102.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_103.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_107.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_111.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_113.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_120.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_122.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_124.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_129.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_130.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_133.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_136.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_140.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_141.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_143.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_149.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_154.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_156.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_158.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_163.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_171.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_175.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_180.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_181.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_184.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_186.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_193.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_194.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_200.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_204.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_207.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_212.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_216.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_218.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_227.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_228.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_232.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_235.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_239.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_243.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_247.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_248.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_3.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_10.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_15.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_18.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_23.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_24.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_25.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_35.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_37.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_52.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_55.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_64.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_66.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_72.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_77.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_79.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_80.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_84.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_90.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_91.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_98.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_102.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_103.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_107.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_111.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_113.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_120.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_122.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_124.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_129.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_130.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_133.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_136.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_140.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_141.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_143.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_149.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_154.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_156.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_158.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_163.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_171.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_175.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_180.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_181.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_184.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_186.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_193.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_194.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_200.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_204.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_207.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_212.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_216.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_218.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_227.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_228.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_232.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_235.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_239.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_243.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_247.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_248.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_3.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_10.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_15.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_18.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_23.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_24.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_25.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_35.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_37.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_52.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_55.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_64.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_66.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_72.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_77.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_79.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_80.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_84.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_90.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_91.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_98.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_102.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_103.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_107.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_111.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_113.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_120.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_122.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_124.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_129.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_130.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_133.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_136.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_140.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_141.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_143.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_149.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_154.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_156.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_158.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_163.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_171.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_175.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_180.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_181.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_184.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_186.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_193.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_194.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_200.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_204.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_207.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_212.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_216.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_218.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_227.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_228.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_232.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_235.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_239.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_243.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_247.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hadd",
+      "instance": "problem_248.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_3.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_10.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_15.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_18.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_23.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_24.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_25.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_35.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_37.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_52.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_55.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_64.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_66.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_72.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_77.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_79.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_80.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_84.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_90.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_91.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_98.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_102.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_103.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_107.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_111.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_113.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_120.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_122.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_124.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_129.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_130.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_133.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_136.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_140.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_141.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_143.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_149.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_154.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_156.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_158.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_163.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_171.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_175.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_180.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_181.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_184.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_186.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_193.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_194.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_200.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_204.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_207.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_212.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_216.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_218.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_227.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_228.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_232.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_235.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_239.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_243.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_247.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_248.anml",
+      "method": "multi:profile-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_3.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_10.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_15.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_18.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_23.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_24.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_25.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_35.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_37.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_52.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_55.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_64.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_66.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_72.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_77.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_79.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_80.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_84.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_90.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_91.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_98.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_102.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_103.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_107.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_111.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_113.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_120.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_122.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_124.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_129.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_130.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_133.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_136.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_140.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_141.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_143.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_149.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_154.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_156.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_158.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_163.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_171.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_175.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_180.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_181.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_184.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_186.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_193.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_194.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_200.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_204.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_207.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_212.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_216.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_218.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_227.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_228.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_232.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_235.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_239.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_243.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_247.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_248.anml",
+      "method": "multi:profile-match",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_3.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_10.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_15.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_18.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_23.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_24.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_25.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_35.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_37.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_52.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_55.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_64.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_66.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_72.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_77.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_79.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_80.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_84.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_90.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_91.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_98.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_102.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_103.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_107.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_111.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_113.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_120.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_122.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_124.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_129.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_130.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_133.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_136.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_140.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_141.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_143.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_149.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_154.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_156.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_158.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_163.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_171.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_175.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_180.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_181.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_184.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_186.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_193.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_194.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_200.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_204.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_207.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_212.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_216.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_218.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_227.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_228.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_232.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_235.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_239.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_243.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_247.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    },
+    {
+      "heuristic": "hff",
+      "instance": "problem_248.anml",
+      "method": "multi:profile-match-fuse",
+      "reason": "missing baseline record",
+      "workload_scope": "training"
+    }
+  ]
+}
