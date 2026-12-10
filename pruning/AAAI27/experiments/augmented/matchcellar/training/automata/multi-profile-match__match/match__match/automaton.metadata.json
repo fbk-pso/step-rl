@@ -1,0 +1,62 @@
+{
+  "format": "automaton_metadata/v1",
+  "metadata": {
+    "positive_count": 20,
+    "negative_count": 9,
+    "distinct_token_count": 2,
+    "source_csv": "experiments/augmented/matchcellar/training/traces.csv",
+    "source_domain": "experiments/augmented/matchcellar/training/domain.anml",
+    "source_config": "experiments/augmented/matchcellar/training/configurations.json",
+    "conversion_target": "multi-automata",
+    "focus_type": "match__match",
+    "focus_profile": [
+      "match",
+      "match"
+    ],
+    "placeholder": "m1",
+    "slot_placeholders": [
+      "m1",
+      "m2"
+    ],
+    "drop_wildcards": true,
+    "abstract_other_objects": true,
+    "include_positive_prefixes": true,
+    "negative_refinement": "none",
+    "signature": {
+      "focus_type": "match__match",
+      "focus_profile": [
+        "match",
+        "match"
+      ],
+      "placeholder": "m1",
+      "slot_placeholders": [
+        "m1",
+        "m2"
+      ],
+      "action_parameter_types": {
+        "light_match": [
+          "match"
+        ],
+        "mend_fuse": [
+          "fuse"
+        ]
+      },
+      "placeholders_by_type": {
+        "match": "m",
+        "fuse": "f"
+      },
+      "drop_wildcards": true,
+      "abstract_other_objects": true,
+      "const_actions_enabled": false,
+      "goal_prefixes_included": false,
+      "init_prefixes_included": false,
+      "include_positive_prefixes": true
+    },
+    "conflicting_abstract_trace_count": 4,
+    "dropped_negative_trace_count": 4,
+    "positive_full_trace_count": 9,
+    "positive_example_count": 9,
+    "state_prefixes_protected": false,
+    "acceptance_flipped": true
+  }
+}

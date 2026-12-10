@@ -1,0 +1,11 @@
+jsonargparse
+gymnasium
+torch
+pandas
+pandas-stubs
+mypy
+black==22.6.0
+unified-planning
+matplotlib
+pytest
+stable_baselines3

@@ -1,0 +1,61 @@
+{
+  "abstract_other_objects": true,
+  "automaton_type": "multi-automata",
+  "base_method": "multi",
+  "combined_positive_unique_count_used_before_prefixes": 12639,
+  "dataset_sampling": null,
+  "explicit_profiles": [
+    "robot"
+  ],
+  "flip_acceptance": true,
+  "focus_type_count": 1,
+  "include_positive_prefixes": true,
+  "integer_profiles_enabled": false,
+  "keep_all_positive_traces": false,
+  "method": "multi-profile-robot",
+  "method_kind": "multi_dfa",
+  "negative_refinement": "none",
+  "negative_trace_sampling_limit": null,
+  "per_type_pta_state_count": {
+    "robot": 475
+  },
+  "per_type_pta_transition_count": {
+    "robot": 474
+  },
+  "per_type_state_count": {
+    "robot": 34
+  },
+  "per_type_transition_count": {
+    "robot": 77
+  },
+  "planner_trace_problem_count": 0,
+  "planner_trace_row_count_raw": 0,
+  "planner_trace_unique_count_dropped_due_to_length": 0,
+  "planner_trace_unique_count_raw": 0,
+  "planner_trace_unique_count_used": 0,
+  "positive_trace_relaxation": 0.0,
+  "problems_with_planner_trace_override": 0,
+  "profile_config_digest": "8bcd4038d5dac6c2bdeae0a4746cece4d9c36169412be3f40b7cd430c10534e2",
+  "profile_features": [],
+  "profile_selectors": [],
+  "profile_set": "robot",
+  "rl_positive_problem_count": 175,
+  "rl_positive_row_count_raw": 15113,
+  "rl_positive_unique_count_dropped_due_to_length": 2474,
+  "rl_positive_unique_count_raw": 15113,
+  "rl_positive_unique_count_used": 12639,
+  "rpni_algorithm": "gsm",
+  "selected_profiles": [
+    [
+      "robot"
+    ]
+  ],
+  "source_config": "experiments/augmented/kitting/training/configurations.json",
+  "source_csv": "experiments/augmented/kitting/training/traces.csv",
+  "source_domain": "experiments/augmented/kitting/training/domain.anml",
+  "summary_path": "experiments/augmented/kitting/training/automata/multi-profile-robot/summary.json",
+  "time_to_learn_seconds": 63.998728008940816,
+  "total_state_count": 34,
+  "total_transition_count": 77,
+  "training_wall_clock_seconds": 63.998728008940816
+}

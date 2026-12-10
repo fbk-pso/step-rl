@@ -1,0 +1,102 @@
+{
+  "format": "automaton_metadata/v1",
+  "metadata": {
+    "positive_count": 160698,
+    "negative_count": 35821,
+    "distinct_token_count": 28,
+    "source_csv": "experiments/augmented/t_plant_watering/training/traces.csv",
+    "source_domain": "experiments/augmented/t_plant_watering/training/domain.anml",
+    "source_config": "experiments/augmented/t_plant_watering/training/configurations.json",
+    "conversion_target": "multi-automata",
+    "focus_type": "agent__pump",
+    "focus_profile": [
+      "agent",
+      "pump"
+    ],
+    "placeholder": "a1",
+    "slot_placeholders": [
+      "a1",
+      "t1"
+    ],
+    "drop_wildcards": true,
+    "abstract_other_objects": true,
+    "include_positive_prefixes": true,
+    "negative_refinement": "none",
+    "signature": {
+      "focus_type": "agent__pump",
+      "focus_profile": [
+        "agent",
+        "pump"
+      ],
+      "placeholder": "a1",
+      "slot_placeholders": [
+        "a1",
+        "t1"
+      ],
+      "action_parameter_types": {
+        "move_right": [
+          "agent"
+        ],
+        "move_left": [
+          "agent"
+        ],
+        "move_up": [
+          "agent"
+        ],
+        "move_down": [
+          "agent"
+        ],
+        "move_right_with_pump": [
+          "agent",
+          "pump"
+        ],
+        "move_left_with_pump": [
+          "agent",
+          "pump"
+        ],
+        "move_up_with_pump": [
+          "agent",
+          "pump"
+        ],
+        "move_down_with_pump": [
+          "agent",
+          "pump"
+        ],
+        "take_pump": [
+          "agent",
+          "pump"
+        ],
+        "drop_pump": [
+          "agent",
+          "pump"
+        ],
+        "open_water_pump": [
+          "agent",
+          "pump"
+        ],
+        "pour": [
+          "agent",
+          "pump",
+          "plant"
+        ]
+      },
+      "placeholders_by_type": {
+        "agent": "a",
+        "pump": "t",
+        "plant": "p"
+      },
+      "drop_wildcards": true,
+      "abstract_other_objects": true,
+      "const_actions_enabled": false,
+      "goal_prefixes_included": false,
+      "init_prefixes_included": false,
+      "include_positive_prefixes": true
+    },
+    "conflicting_abstract_trace_count": 1429,
+    "dropped_negative_trace_count": 1429,
+    "positive_full_trace_count": 35821,
+    "positive_example_count": 35821,
+    "state_prefixes_protected": false,
+    "acceptance_flipped": true
+  }
+}

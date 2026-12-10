@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "dataset": "t_plant_watering",
+  "scope": "training",
+  "experiment_source": "augmented",
+  "output_tag": "paper",
+  "instance_set": "set_1",
+  "heuristics": [
+    "hadd",
+    "hff"
+  ],
+  "methods": [
+    "baseline",
+    "multi-profile-agent",
+    "multi-profile-agent-pump",
+    "multi-profile-agent__pump",
+    "multi-profile-pump",
+    "single_abstract"
+  ],
+  "problem_ids": [
+    2,
+    5,
+    9,
+    10,
+    12,
+    17,
+    21,
+    22,
+    23,
+    27,
+    33,
+    36,
+    38,
+    45,
+    49,
+    51,
+    53,
+    61,
+    62,
+    64,
+    65,
+    71
+  ],
+  "run_count": 264,
+  "solved_count": 93,
+  "missing_payload_count": 35,
+  "search": "wastar",
+  "weight": 0.8,
+  "source_archive_index": "results/paper_original/archive_index.csv"
+}

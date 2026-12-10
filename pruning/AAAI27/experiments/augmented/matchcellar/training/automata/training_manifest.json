@@ -1,0 +1,42 @@
+{
+  "experiment_dir": "experiments/augmented/matchcellar/training",
+  "methods": [
+    "single_abstract",
+    "multi-profile-match__match"
+  ],
+  "output_dir": "experiments/augmented/matchcellar/training/automata",
+  "profile_sets": [
+    {
+      "digest": "0335e027cb29cc5f7d307437ef28dc90b3a77e9314849a5d104bdf96b8e8c8a2",
+      "features": [],
+      "kind": "single_dfa",
+      "name": "monolithic",
+      "profiles": [
+        [
+          ""
+        ]
+      ],
+      "resolved_method": "single_abstract"
+    },
+    {
+      "digest": "c79dbce17cdd6757edc0e468e9004ea33b2049ba8f02d18dc3c8896dbb716a0e",
+      "features": [],
+      "kind": "multi_dfa",
+      "name": "match__match",
+      "profiles": [
+        [
+          "match",
+          "match"
+        ]
+      ],
+      "resolved_method": "multi-profile-match__match"
+    }
+  ],
+  "profiles_file": "experiments/augmented/matchcellar/training/automata_profiles.json",
+  "rpni_algorithm": "gsm",
+  "selected_methods": [
+    "single_abstract",
+    "multi-profile-match__match"
+  ],
+  "use_slurm": true
+}

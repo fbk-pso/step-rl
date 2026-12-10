@@ -1,0 +1,50 @@
+AAAI27 ARTIFACT LICENSING
+
+This artifact is distributed to support independent reproduction, validation,
+and extension of the reported experiments.
+
+1. Software
+
+Except where a file or component states otherwise, the source code, scripts,
+configuration files, and other software portions of this artifact are licensed
+under the GNU General Public License, version 3 or (at your option) any later
+version (SPDX identifier: GPL-3.0-or-later).
+
+The complete GNU GPL version 3 text is included at:
+
+    code/tamerlite/LICENSE
+
+It is also available at:
+
+    https://www.gnu.org/licenses/gpl-3.0.html
+
+2. Data, documentation, and results
+
+Except where stated otherwise, the experiment datasets and instances under
+experiments/, the documentation, and generated tables and plots are licensed
+under the Creative Commons Attribution 4.0 International license
+(SPDX identifier: CC-BY-4.0).
+
+The license terms are available at:
+
+    https://creativecommons.org/licenses/by/4.0/legalcode
+
+When redistributing or adapting these materials, give appropriate credit by
+citing the associated paper and artifact record when they are available,
+provide the license link, and indicate whether changes were made.
+
+3. Third-party material
+
+Third-party files remain under their own licenses and copyright notices. In
+particular, the bundled TamerLite component is licensed under
+GPL-3.0-or-later; its license notice must be preserved. Dependencies downloaded
+by the setup scripts are not relicensed by this artifact.
+
+If a file-specific notice conflicts with this summary, the file-specific
+notice controls for that file.
+
+4. No warranty
+
+The artifact is provided without warranty, to the extent permitted by
+applicable law. See the GNU GPL and CC BY 4.0 terms for their complete warranty
+and liability provisions.

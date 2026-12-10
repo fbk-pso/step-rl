@@ -1,0 +1,317 @@
+{
+  "source_csv": "experiments/augmented/t_plant_watering/training/traces.csv",
+  "source_domain": "experiments/augmented/t_plant_watering/training/domain.anml",
+  "source_config": "experiments/augmented/t_plant_watering/training/configurations.json",
+  "conversion_target": "multi-automata",
+  "drop_wildcards": true,
+  "include_positive_prefixes": true,
+  "positive_prefixes_added_after_abstraction": true,
+  "abstract_other_objects": true,
+  "goal_prefixes_included": false,
+  "init_prefixes_included": false,
+  "compact_init_prefixes": false,
+  "drop_negative_init_predicates": false,
+  "profile_selectors": [],
+  "explicit_profiles": [
+    "agent",
+    "pump"
+  ],
+  "profile_set": "agent-pump",
+  "profile_config_digest": "298e024d641a6a764db87c13b364de3a5ad6cfdd8c82801c329bd6b46b67b116",
+  "profile_features": [],
+  "integer_profiles_enabled": false,
+  "const_actions_enabled": false,
+  "selected_profiles": [
+    [
+      "agent"
+    ],
+    [
+      "pump"
+    ]
+  ],
+  "rpni_algorithm": "gsm",
+  "negative_refinement": "none",
+  "positive_trace_relaxation": 0.0,
+  "keep_all_positive_traces": false,
+  "negative_trace_sampling_limit": null,
+  "dataset_sampling": null,
+  "rl_positive_row_count_raw": 2756,
+  "rl_positive_unique_count_raw": 2756,
+  "rl_positive_unique_count_used": 2183,
+  "rl_positive_unique_count_dropped_due_to_length": 573,
+  "rl_positive_problem_count": 59,
+  "planner_trace_row_count_raw": 0,
+  "planner_trace_unique_count_raw": 0,
+  "planner_trace_unique_count_used": 0,
+  "planner_trace_unique_count_dropped_due_to_length": 0,
+  "planner_trace_problem_count": 0,
+  "combined_positive_unique_count_used_before_prefixes": 2183,
+  "problems_with_planner_trace_override": 0,
+  "signature": {
+    "action_parameter_types": {
+      "move_right": [
+        "agent"
+      ],
+      "move_left": [
+        "agent"
+      ],
+      "move_up": [
+        "agent"
+      ],
+      "move_down": [
+        "agent"
+      ],
+      "move_right_with_pump": [
+        "agent",
+        "pump"
+      ],
+      "move_left_with_pump": [
+        "agent",
+        "pump"
+      ],
+      "move_up_with_pump": [
+        "agent",
+        "pump"
+      ],
+      "move_down_with_pump": [
+        "agent",
+        "pump"
+      ],
+      "take_pump": [
+        "agent",
+        "pump"
+      ],
+      "drop_pump": [
+        "agent",
+        "pump"
+      ],
+      "open_water_pump": [
+        "agent",
+        "pump"
+      ],
+      "pour": [
+        "agent",
+        "pump",
+        "plant"
+      ]
+    },
+    "object_type_by_name": {
+      "a0": "agent",
+      "a1": "agent",
+      "a2": "agent",
+      "t0": "pump",
+      "t1": "pump",
+      "p0": "plant",
+      "p1": "plant",
+      "p2": "plant",
+      "p3": "plant"
+    },
+    "placeholders_by_type": {
+      "agent": "a",
+      "pump": "t",
+      "plant": "p"
+    },
+    "profile_selectors": [],
+    "explicit_profiles": [
+      "agent",
+      "pump"
+    ],
+    "profile_set": "agent-pump",
+    "profile_config_digest": "298e024d641a6a764db87c13b364de3a5ad6cfdd8c82801c329bd6b46b67b116",
+    "profile_features": [],
+    "integer_profiles_enabled": false,
+    "const_actions_enabled": false,
+    "selected_profiles": [
+      [
+        "agent"
+      ],
+      [
+        "pump"
+      ]
+    ],
+    "drop_wildcards": true,
+    "abstract_other_objects": true,
+    "include_positive_prefixes": true,
+    "compact_init_prefixes": false,
+    "drop_negative_init_predicates": false,
+    "positive_trace_relaxation": 0.0,
+    "keep_all_positive_traces": false,
+    "negative_trace_sampling_limit": null
+  },
+  "automata": {
+    "agent": {
+      "abstract_csv": "agent/abstracted.csv",
+      "metadata_json": "agent/automaton.metadata.json",
+      "dot_path": "agent/automaton.dot",
+      "placeholder": "a",
+      "profile_types": [
+        "agent"
+      ],
+      "slot_placeholders": [
+        "a"
+      ],
+      "positive_count": 10142,
+      "negative_count": 1404,
+      "distinct_token_count": 12,
+      "pta_state_count": 12363,
+      "pta_transition_count": 12362,
+      "state_count": 27,
+      "transition_count": 226,
+      "signature": {
+        "focus_type": "agent",
+        "focus_profile": [
+          "agent"
+        ],
+        "placeholder": "a",
+        "slot_placeholders": [
+          "a"
+        ],
+        "action_parameter_types": {
+          "move_right": [
+            "agent"
+          ],
+          "move_left": [
+            "agent"
+          ],
+          "move_up": [
+            "agent"
+          ],
+          "move_down": [
+            "agent"
+          ],
+          "move_right_with_pump": [
+            "agent",
+            "pump"
+          ],
+          "move_left_with_pump": [
+            "agent",
+            "pump"
+          ],
+          "move_up_with_pump": [
+            "agent",
+            "pump"
+          ],
+          "move_down_with_pump": [
+            "agent",
+            "pump"
+          ],
+          "take_pump": [
+            "agent",
+            "pump"
+          ],
+          "drop_pump": [
+            "agent",
+            "pump"
+          ],
+          "open_water_pump": [
+            "agent",
+            "pump"
+          ],
+          "pour": [
+            "agent",
+            "pump",
+            "plant"
+          ]
+        },
+        "placeholders_by_type": {
+          "agent": "a",
+          "pump": "t",
+          "plant": "p"
+        },
+        "drop_wildcards": true,
+        "abstract_other_objects": true,
+        "const_actions_enabled": false,
+        "goal_prefixes_included": false,
+        "init_prefixes_included": false,
+        "include_positive_prefixes": true
+      }
+    },
+    "pump": {
+      "abstract_csv": "pump/abstracted.csv",
+      "metadata_json": "pump/automaton.metadata.json",
+      "dot_path": "pump/automaton.dot",
+      "placeholder": "t",
+      "profile_types": [
+        "pump"
+      ],
+      "slot_placeholders": [
+        "t"
+      ],
+      "positive_count": 6824,
+      "negative_count": 1957,
+      "distinct_token_count": 8,
+      "pta_state_count": 9190,
+      "pta_transition_count": 9189,
+      "state_count": 41,
+      "transition_count": 200,
+      "signature": {
+        "focus_type": "pump",
+        "focus_profile": [
+          "pump"
+        ],
+        "placeholder": "t",
+        "slot_placeholders": [
+          "t"
+        ],
+        "action_parameter_types": {
+          "move_right": [
+            "agent"
+          ],
+          "move_left": [
+            "agent"
+          ],
+          "move_up": [
+            "agent"
+          ],
+          "move_down": [
+            "agent"
+          ],
+          "move_right_with_pump": [
+            "agent",
+            "pump"
+          ],
+          "move_left_with_pump": [
+            "agent",
+            "pump"
+          ],
+          "move_up_with_pump": [
+            "agent",
+            "pump"
+          ],
+          "move_down_with_pump": [
+            "agent",
+            "pump"
+          ],
+          "take_pump": [
+            "agent",
+            "pump"
+          ],
+          "drop_pump": [
+            "agent",
+            "pump"
+          ],
+          "open_water_pump": [
+            "agent",
+            "pump"
+          ],
+          "pour": [
+            "agent",
+            "pump",
+            "plant"
+          ]
+        },
+        "placeholders_by_type": {
+          "agent": "a",
+          "pump": "t",
+          "plant": "p"
+        },
+        "drop_wildcards": true,
+        "abstract_other_objects": true,
+        "const_actions_enabled": false,
+        "goal_prefixes_included": false,
+        "init_prefixes_included": false,
+        "include_positive_prefixes": true
+      }
+    }
+  }
+}

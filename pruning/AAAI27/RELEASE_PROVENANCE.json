@@ -1,0 +1,874 @@
+{
+  "release_date": "2026-12-07",
+  "source_directory": "AAAI27",
+  "source_file_count_copied": 1190,
+  "original_manifest_sha256": "034b05ac26b8d925dd44a6f08d478fcb637a77498bdf6bd50c5e037e7d485c12",
+  "original_code_tree_sha256": "2265b172d5119332ae6d35beeb49101cd2e1ec2f512d6173a2f66d64f0a55ca2",
+  "paper_log_directory": "AAAI_logs",
+  "paper_archives": 132,
+  "paper_planning_records": 9580,
+  "original_input_audit": {
+    "trace_files_byte_matched": 7,
+    "instance_copies_byte_matched": 1944
+  },
+  "paper_models": [
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot/robot/automaton.dot",
+      "source_sha256": "2b38c3c42ea5eaed781ec507dcaa2558de9c240468f59740e18047b01a9b4669",
+      "release_sha256": "2b38c3c42ea5eaed781ec507dcaa2558de9c240468f59740e18047b01a9b4669",
+      "transformed": false
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot/robot/automaton.metadata.json",
+      "source_sha256": "cc75af8ad18334c0ca359c45b0b8b4322d82fe2283206c0e279531561106a65f",
+      "release_sha256": "a3c949cc98997627093036ed63f3d0697eea97aadac8cb933e929fd9ff183b29",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot/summary.json",
+      "source_sha256": "b170971a1f56e444c667f401655ac1866b1fbd273b2d01f8d89baba9145849c1",
+      "release_sha256": "7b770a26308c3716e0c0e7a45885b4ce6f46b23dd20b8438f39894ddcf1e529b",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot/training_stats.json",
+      "source_sha256": "938cc0cb48df9ea6c20fd111eb616b56729db7f46a624514c196e537e0cfbeef",
+      "release_sha256": "1312bd253c2b15e729b393a2dbd6547591cb99e835eb8cd211b813892f16fb9f",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot-const/robot/automaton.dot",
+      "source_sha256": "0c951c92dced4bc7cfc5a3917c2be5c8daaf35f8592466b8c8248bc01d0e4afb",
+      "release_sha256": "0c951c92dced4bc7cfc5a3917c2be5c8daaf35f8592466b8c8248bc01d0e4afb",
+      "transformed": false
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot-const/robot/automaton.metadata.json",
+      "source_sha256": "a57d2059f90e531422f29d9586ae1fa80c1263985810ca4d6ea9ade417f1c349",
+      "release_sha256": "f0da8081371cb868599f06040b90660726007ca87c61fffaf35bcdb11ace68ff",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot-const/summary.json",
+      "source_sha256": "e288e9b1e4136fc0f3c4fca25a1614813e251f456627eed5624468fb0e71ecbc",
+      "release_sha256": "b89f9b0886fb86a1c7771dee88d2e13b73c45eedcf27a960be22e8fdd4f20151",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot-const/training_stats.json",
+      "source_sha256": "69eaac67aaec36aa3d35ef88aff136396162e5c5b787ae62de3318595b17b60e",
+      "release_sha256": "a1ee375520174e879652b65334f0103050b2ed57cd342eaa82a67109f3111615",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot-location-int/integer/automaton.dot",
+      "source_sha256": "813d3480945009edb19aae9843a19a5ef393c84a9b2b657995b51a687e675138",
+      "release_sha256": "813d3480945009edb19aae9843a19a5ef393c84a9b2b657995b51a687e675138",
+      "transformed": false
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot-location-int/integer/automaton.metadata.json",
+      "source_sha256": "5237731afa2ed55f95a98345d8591fc19a157e9558175ef6bda355890be04abe",
+      "release_sha256": "79356b8486d8bc8d7e4c9d4a73fdc90a12b69eb7d0cac6ddc2b9bfc131a1eacd",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot-location-int/location/automaton.dot",
+      "source_sha256": "b2630282af73715887fa5a230ad519bdd9dfb2b10ba6560a47e87b3a8a15da59",
+      "release_sha256": "b2630282af73715887fa5a230ad519bdd9dfb2b10ba6560a47e87b3a8a15da59",
+      "transformed": false
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot-location-int/location/automaton.metadata.json",
+      "source_sha256": "226329507f4dbaea4b992e4c851cbab59353b465f8c1ab9c71646bb847a144af",
+      "release_sha256": "fd75dd4d085153a7a4e10e76fb0c4a083f5daf2931c8e732e214226bda195dfb",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot-location-int/robot/automaton.dot",
+      "source_sha256": "2b38c3c42ea5eaed781ec507dcaa2558de9c240468f59740e18047b01a9b4669",
+      "release_sha256": "2b38c3c42ea5eaed781ec507dcaa2558de9c240468f59740e18047b01a9b4669",
+      "transformed": false
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot-location-int/robot/automaton.metadata.json",
+      "source_sha256": "cc75af8ad18334c0ca359c45b0b8b4322d82fe2283206c0e279531561106a65f",
+      "release_sha256": "a3c949cc98997627093036ed63f3d0697eea97aadac8cb933e929fd9ff183b29",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot-location-int/summary.json",
+      "source_sha256": "944388ac42924b0f51a2c3ee84996ad31c7e60cb8e899095c7da0acff9cf0837",
+      "release_sha256": "4a8a64a4e2cc69f3b6ee2c4a8832bd64ee53107babc18b18f66f65f6a77732f8",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot-location-int/training_stats.json",
+      "source_sha256": "971b965d9b867e752435e9be9a6a71c84a97c40b98c401b863a5927b471800bd",
+      "release_sha256": "5f4cad149e0b1b8492ca0ee47143b81fe0af548e9cf8c21b0ff616baf26cc211",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot__kit-int/integer/automaton.dot",
+      "source_sha256": "813d3480945009edb19aae9843a19a5ef393c84a9b2b657995b51a687e675138",
+      "release_sha256": "813d3480945009edb19aae9843a19a5ef393c84a9b2b657995b51a687e675138",
+      "transformed": false
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot__kit-int/integer/automaton.metadata.json",
+      "source_sha256": "5237731afa2ed55f95a98345d8591fc19a157e9558175ef6bda355890be04abe",
+      "release_sha256": "79356b8486d8bc8d7e4c9d4a73fdc90a12b69eb7d0cac6ddc2b9bfc131a1eacd",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot__kit-int/robot__kit/automaton.dot",
+      "source_sha256": "06b8ef9a63d327da5590be779804ee3892a1641759be2220dc335abc98ecac83",
+      "release_sha256": "06b8ef9a63d327da5590be779804ee3892a1641759be2220dc335abc98ecac83",
+      "transformed": false
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot__kit-int/robot__kit/automaton.metadata.json",
+      "source_sha256": "e511cf3843cd1ac802a4c1d22759ac320c0cd88ff96d2070b4d9727cc8388d9a",
+      "release_sha256": "9fba31db2dc2f9e1dc1c23fdba7272cc33a31d93d02ea9fe278d693d5f583a65",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot__kit-int/summary.json",
+      "source_sha256": "27d5c4499d8a771e78e519deb3088f06dbd62ab5a7859f8d04975bbf339c727f",
+      "release_sha256": "841221364decf5a46bcc92e136e38b0c44769a68fabbf8eb86fc56c71f94d243",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/multi-profile-robot__kit-int/training_stats.json",
+      "source_sha256": "bac2895d9c9e4397218ded6e741416ee743e3c4ff245f8158377f9acd1ae8f1e",
+      "release_sha256": "13c7360d1fd53be1713941727a430c309b2be1fbe23c29333322940fc2a92f17",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/single_abstract/automaton.dot",
+      "source_sha256": "b337e3deb7db0f4293b964ab93eae786802d6f356f2a2e3b517d42abbe586a15",
+      "release_sha256": "b337e3deb7db0f4293b964ab93eae786802d6f356f2a2e3b517d42abbe586a15",
+      "transformed": false
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/single_abstract/automaton.metadata.json",
+      "source_sha256": "a5f32d0268eaca7ef8bcb22228780b46b0eba10a43fb524553d07f98de343f91",
+      "release_sha256": "341c5ded758f3261c3fab44543d29f656dcbbc2636154f083d821440127b992b",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/single_abstract/training_stats.json",
+      "source_sha256": "b1ef7a022a980b946818bc8d437675bbc04f61e392b4c0175db709e5dcdb984a",
+      "release_sha256": "a4079ccb8650c1856a781d461ac2b3bfa45c75701023be8d3f3d602786280d57",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/kitting/training/automata/training_manifest.json",
+      "source_sha256": "9abcf578e14ed3d346830c1d61dad9ba56724ce4b2f96cbbe0ff65e2ce4f1860",
+      "release_sha256": "2a2dda5d8c6d380f7058eb841ae6cbc5c711e7880bdd5db341c85fbc7c3de092",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/majsp/training/automata/multi-profile-robot/robot/automaton.dot",
+      "source_sha256": "adc1729f7e216642e431d129fd8d6b47161d16331bca8a74d6b8b108055fb917",
+      "release_sha256": "adc1729f7e216642e431d129fd8d6b47161d16331bca8a74d6b8b108055fb917",
+      "transformed": false
+    },
+    {
+      "path": "experiments/RL/majsp/training/automata/multi-profile-robot/robot/automaton.metadata.json",
+      "source_sha256": "e20dbe9a6bbeb7328ed526ac435dca94119fefff1bc8eb63e0d0e25322ab27b8",
+      "release_sha256": "0e87d9b5ef5e414bf1fe46446397d05dcdee22b6a8740dfcdf219a278ae44564",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/majsp/training/automata/multi-profile-robot/summary.json",
+      "source_sha256": "ddc510606390c3f28add7ff458344a529ac9629474985e876d05d29ca4f3becd",
+      "release_sha256": "423626f599e85a9f7576ce901c7e7fbc6b3e8615f02cd908c7d40b8b0916a740",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/majsp/training/automata/multi-profile-robot/training_stats.json",
+      "source_sha256": "3a27021b02013e49c50b04cc50d92400793eab6cd4ee551e9b81a5b2ed791a2b",
+      "release_sha256": "d8787b94b23256edf5c2b6d26bc35d5aef63e1e86c75f1ed4a3a533ec5c5864a",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/majsp/training/automata/single_abstract/automaton.dot",
+      "source_sha256": "de03cec1e1df24abd772b86b0bf70453d9679dd1ee0715eb7b80f6cd2c00b42c",
+      "release_sha256": "de03cec1e1df24abd772b86b0bf70453d9679dd1ee0715eb7b80f6cd2c00b42c",
+      "transformed": false
+    },
+    {
+      "path": "experiments/RL/majsp/training/automata/single_abstract/automaton.metadata.json",
+      "source_sha256": "ca10373c32e7a3365f387ee257954a40e2d2bd71464a975753f971fc77d9798e",
+      "release_sha256": "d57411aaeab951aa88d441dcfa8848c01ee4e8b2d2c03f0852091b817b169c3a",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/majsp/training/automata/single_abstract/training_stats.json",
+      "source_sha256": "8ce4bc704bb580ef86c88225f63f69d537c19ab08a42fe93f49f8e0e618a407b",
+      "release_sha256": "58e5674b541690cfb664d947d0a2c8203f8f5eff6320a75905694e7aa4d038df",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/majsp/training/automata/training_manifest.json",
+      "source_sha256": "1891e5c767016b742742173e512b17fb6fe2d65d93fe5a374ab1cdd387b4afee",
+      "release_sha256": "dba53e8f46f267e917ab981e81ce398cf779e845b2602ea9490cf57630796762",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-fuse/fuse/automaton.dot",
+      "source_sha256": "557cc4a931959626a19299af14b2a83782583a830caed588f1b422c8b508b3b8",
+      "release_sha256": "557cc4a931959626a19299af14b2a83782583a830caed588f1b422c8b508b3b8",
+      "transformed": false
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-fuse/fuse/automaton.metadata.json",
+      "source_sha256": "10cdcdbc4ac49bf9d8237bbaf569acfbf747e33dcf1d67634fafd552fd3ee405",
+      "release_sha256": "0b9eec60370cf0e5d04da4085376c40a43e1331b9851f98bd163276c90464864",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-fuse/summary.json",
+      "source_sha256": "b37deaca13f754fff02a8ed49160126a56a9c1347fed62210a7241712d50f26a",
+      "release_sha256": "f0a58d76fa028aa2d53f43c1b508517d48230bc988d90a4e787d0715b44dd670",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-fuse/training_stats.json",
+      "source_sha256": "e8fbd23e7385179f22690b8d8d0c30e9d95d3a5c06c2f769fb65c05a0e55afbf",
+      "release_sha256": "b7cff16ac5a55f7f55722b293c9a387c60d516d2da90b1c296d2065ffccead48",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-match/match/automaton.dot",
+      "source_sha256": "9a82ffb0059c6294485db440f4f194bfe6fafba71db1c34c7d9dcdb796af251e",
+      "release_sha256": "9a82ffb0059c6294485db440f4f194bfe6fafba71db1c34c7d9dcdb796af251e",
+      "transformed": false
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-match/match/automaton.metadata.json",
+      "source_sha256": "f9b68e52d9a5936877bec979cd340546ec90fdc19b77158c8e005fdaf5d57280",
+      "release_sha256": "32579df306a859824e86baa6fb26dcbd6efc6e12d464db421d1ded7754b4e014",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-match/summary.json",
+      "source_sha256": "e65764a2c32aa95bd91158fa985050f79d6eec6a77108507649a98dedfea80f1",
+      "release_sha256": "510895d4ce093ccb0592446c71fbe029e95925b8f699238d48116aebbf861f27",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-match/training_stats.json",
+      "source_sha256": "c815703a3df3ca58efc88f2b87be97f8f42a408fd274a1213ff0171da7e3ba59",
+      "release_sha256": "32954695f68ba3e2bdfad1ddc19a24ee1a4c08904c863e64e1f82bb5f7be8fb0",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-match-fuse/fuse/automaton.dot",
+      "source_sha256": "557cc4a931959626a19299af14b2a83782583a830caed588f1b422c8b508b3b8",
+      "release_sha256": "557cc4a931959626a19299af14b2a83782583a830caed588f1b422c8b508b3b8",
+      "transformed": false
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-match-fuse/fuse/automaton.metadata.json",
+      "source_sha256": "10cdcdbc4ac49bf9d8237bbaf569acfbf747e33dcf1d67634fafd552fd3ee405",
+      "release_sha256": "0b9eec60370cf0e5d04da4085376c40a43e1331b9851f98bd163276c90464864",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-match-fuse/match/automaton.dot",
+      "source_sha256": "9a82ffb0059c6294485db440f4f194bfe6fafba71db1c34c7d9dcdb796af251e",
+      "release_sha256": "9a82ffb0059c6294485db440f4f194bfe6fafba71db1c34c7d9dcdb796af251e",
+      "transformed": false
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-match-fuse/match/automaton.metadata.json",
+      "source_sha256": "f9b68e52d9a5936877bec979cd340546ec90fdc19b77158c8e005fdaf5d57280",
+      "release_sha256": "32579df306a859824e86baa6fb26dcbd6efc6e12d464db421d1ded7754b4e014",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-match-fuse/summary.json",
+      "source_sha256": "eb4ac5ea8f69ffc3782eed85f0ffb99e4ffe0dbaf14116feb61b83aacf003ef8",
+      "release_sha256": "3bc5165d616d471a4875daa6c50061ca8dcab90d0dae202150504d751c6b52d5",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-match-fuse/training_stats.json",
+      "source_sha256": "9cbb7cba5c0b7346eb5839ab221919dd20bf0c763ef68278475969c9e3b05695",
+      "release_sha256": "5fb8b6f31fd7e98ebea41a627f6cb27ddcb36137c18b5fa5891694a335d4287c",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-match__match/match__match/automaton.dot",
+      "source_sha256": "2e7c5b80b3ad75bb1196d05dc29e722c68dc9290ff59de8035bdea1068c96a24",
+      "release_sha256": "2e7c5b80b3ad75bb1196d05dc29e722c68dc9290ff59de8035bdea1068c96a24",
+      "transformed": false
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-match__match/match__match/automaton.metadata.json",
+      "source_sha256": "e4d6a8d88fad701e5dab7d697b217ad5a81731ae05f4847b2b1a160a984f0e0e",
+      "release_sha256": "9f256189bf6e9e5bf3b99780215ca071a610a7cf0c2f49a437860207cd829506",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-match__match/summary.json",
+      "source_sha256": "d14b0365c96450b50fbc804f76078cd998523897919d7b047c3455d0ff39ea69",
+      "release_sha256": "2b5596339dd1db738ae5aac1246ecc0e4a38ff7912cb90808929c5872d64dac2",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/multi-profile-match__match/training_stats.json",
+      "source_sha256": "baa45e86dc2adff96e0f7c474e3f0d0d966ed72413a2806e14eab537d695b384",
+      "release_sha256": "a5fce43476893e5c6ded96a5e7c984ff18eb2d0cd7e234aff402ad3941a1551e",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/single_abstract/automaton.dot",
+      "source_sha256": "1f8d4a604fec954600248485fc41ba4aac808426905200fe61576561c7f6e782",
+      "release_sha256": "1f8d4a604fec954600248485fc41ba4aac808426905200fe61576561c7f6e782",
+      "transformed": false
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/single_abstract/automaton.metadata.json",
+      "source_sha256": "a974932dcbc761608aed2ed07e6b542c5a7ea9724e0891eb8e1c1b2457dbe6d6",
+      "release_sha256": "5adeded1839548c7ed0b525f9c4530ff00ab6cf4abc09d7d9bfa314bf5f9ba84",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/single_abstract/training_stats.json",
+      "source_sha256": "098397ae04b862d69c38a7430ace14726d5de4ba93379b74471abc59f3742a34",
+      "release_sha256": "5f230cf5cd6607b5bf82eff59ef95f20086d30718b282bb4bcf40185b5e806ca",
+      "transformed": true
+    },
+    {
+      "path": "experiments/RL/matchcellar/training/automata/training_manifest.json",
+      "source_sha256": "7678b0310c3b4e425d817a316844241f081458758856483e036a0566eef83ea1",
+      "release_sha256": "9840d9d9c7ca5404e49e94d102b21ee371b5c4785268c3d246a32efb351ee4b8",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot/robot/automaton.dot",
+      "source_sha256": "9d5b1e1db918a0954510b7b2762bdc46780d468f14bc9e8793d23c1fc58590b7",
+      "release_sha256": "9d5b1e1db918a0954510b7b2762bdc46780d468f14bc9e8793d23c1fc58590b7",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot/robot/automaton.metadata.json",
+      "source_sha256": "2b71c8db9c16871000e7998d1d1fbb5b101de8aa12c3bc0983aa952277fc3266",
+      "release_sha256": "1c954de28b5de8b48e689b41dd84578bb370c8bab702bd55011086aba3e07745",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot/summary.json",
+      "source_sha256": "81551a8cb62dd613c6ae990c3bbd9cee051a14ec15613bcd5078cb095a765dee",
+      "release_sha256": "ef1e8e5daab1bcdb8b2ddbbf6943a146f0f413c90501a15221f88fd157df38c7",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot/training_stats.json",
+      "source_sha256": "b302b7b3b8b3f770de21867d0adbb5576a9627706c70a1b6043baffa78becf36",
+      "release_sha256": "69dc481babda2094f287f58efbe1718066736f02ce54757cc71886d1439a6202",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot-int/integer/automaton.dot",
+      "source_sha256": "165498223b435d16649233fa5629aae2d44ba932455ddde7a9e942a0ffae654c",
+      "release_sha256": "165498223b435d16649233fa5629aae2d44ba932455ddde7a9e942a0ffae654c",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot-int/integer/automaton.metadata.json",
+      "source_sha256": "0d63ff70d1223699dd72bd9f1012f81ee35e2b235d44dc632456ea29dbec8812",
+      "release_sha256": "6e5d638a869919f907de33f8b05802399ca8195ff6b0cf50d08cec5413e22c1f",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot-int/robot/automaton.dot",
+      "source_sha256": "9d5b1e1db918a0954510b7b2762bdc46780d468f14bc9e8793d23c1fc58590b7",
+      "release_sha256": "9d5b1e1db918a0954510b7b2762bdc46780d468f14bc9e8793d23c1fc58590b7",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot-int/robot/automaton.metadata.json",
+      "source_sha256": "2b71c8db9c16871000e7998d1d1fbb5b101de8aa12c3bc0983aa952277fc3266",
+      "release_sha256": "1c954de28b5de8b48e689b41dd84578bb370c8bab702bd55011086aba3e07745",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot-int/summary.json",
+      "source_sha256": "270c9309fadef946beff780fb1beaea2e9bac9ed79f1351b37151946928de1b3",
+      "release_sha256": "a2316d5f2b6561dce8cca29f7775a5e214ac0fadaa5dd63d138338316eb78925",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot-int/training_stats.json",
+      "source_sha256": "ffcb30ae44412e4aeb636e7646ca6760a477c7f0029d982c7f5da1b70f4a1165",
+      "release_sha256": "4fcc478cf92c75a9ca397d751f1476c2a07b01d881bc5a07dcff1450ff4f82f7",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot-location-int/integer/automaton.dot",
+      "source_sha256": "165498223b435d16649233fa5629aae2d44ba932455ddde7a9e942a0ffae654c",
+      "release_sha256": "165498223b435d16649233fa5629aae2d44ba932455ddde7a9e942a0ffae654c",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot-location-int/integer/automaton.metadata.json",
+      "source_sha256": "0d63ff70d1223699dd72bd9f1012f81ee35e2b235d44dc632456ea29dbec8812",
+      "release_sha256": "6e5d638a869919f907de33f8b05802399ca8195ff6b0cf50d08cec5413e22c1f",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot-location-int/location/automaton.dot",
+      "source_sha256": "8b9fa6f8dd964297eb3374fa6fd3ace48bbead0c8da32312f48f0f1b65be157b",
+      "release_sha256": "8b9fa6f8dd964297eb3374fa6fd3ace48bbead0c8da32312f48f0f1b65be157b",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot-location-int/location/automaton.metadata.json",
+      "source_sha256": "cb0dd47d0de0eadab74d48483b37ee7c3b1b80cf85ee2666bcad83b7aac966aa",
+      "release_sha256": "f9afe98b5a2a44ff44543c0b78e082323ff96d90acb4920a9618d1d104f4c224",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot-location-int/robot/automaton.dot",
+      "source_sha256": "9d5b1e1db918a0954510b7b2762bdc46780d468f14bc9e8793d23c1fc58590b7",
+      "release_sha256": "9d5b1e1db918a0954510b7b2762bdc46780d468f14bc9e8793d23c1fc58590b7",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot-location-int/robot/automaton.metadata.json",
+      "source_sha256": "2b71c8db9c16871000e7998d1d1fbb5b101de8aa12c3bc0983aa952277fc3266",
+      "release_sha256": "1c954de28b5de8b48e689b41dd84578bb370c8bab702bd55011086aba3e07745",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot-location-int/summary.json",
+      "source_sha256": "70513fa124b2be253d073a89b58e81fb571fe1baa555e266ef623046b081015e",
+      "release_sha256": "968025d1275689722dd30cdc0577eaee104328c13169beeeb7a5205f640f9ebc",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot-location-int/training_stats.json",
+      "source_sha256": "dc8359e595f0f070fe4ccb5310d31a6f1f51323102d2ff30c0563aff8500d99a",
+      "release_sha256": "a072cc90f113f28eaa382058a6843b7501f75cff8489c85965317ed9fd0402f2",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot__kit-int/integer/automaton.dot",
+      "source_sha256": "165498223b435d16649233fa5629aae2d44ba932455ddde7a9e942a0ffae654c",
+      "release_sha256": "165498223b435d16649233fa5629aae2d44ba932455ddde7a9e942a0ffae654c",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot__kit-int/integer/automaton.metadata.json",
+      "source_sha256": "0d63ff70d1223699dd72bd9f1012f81ee35e2b235d44dc632456ea29dbec8812",
+      "release_sha256": "6e5d638a869919f907de33f8b05802399ca8195ff6b0cf50d08cec5413e22c1f",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot__kit-int/robot__kit/automaton.dot",
+      "source_sha256": "f37dfb2596600d2840b60d0a7929f30513caf4d88db116c9823106fef7a1cc67",
+      "release_sha256": "f37dfb2596600d2840b60d0a7929f30513caf4d88db116c9823106fef7a1cc67",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot__kit-int/robot__kit/automaton.metadata.json",
+      "source_sha256": "5aab0eb664def504ba4d7b22c34be0c0888a23db26505a74733d07d234798070",
+      "release_sha256": "1eb35eb0e256ddf78e1b843b03caff9108d39b0dd5676aca37305b7e6704acfc",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot__kit-int/summary.json",
+      "source_sha256": "dcbde1e0aa2e16e4838c2535842bc3742e243aab361ffb8599b8d37b6056d7f3",
+      "release_sha256": "f6507566a23002b973657cb1211de63362c469003a0f38d90dee17e1793bc61d",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot__kit-int/training_stats.json",
+      "source_sha256": "d7f35a079d204ebd6ffaa375cc03a119991b32e26a640569d4169f9d5564e971",
+      "release_sha256": "cf8c51a7698e500b4d937db4127d92f0a01f2017c5d3a2ecc6888435dbf65853",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot__location-int/integer/automaton.dot",
+      "source_sha256": "165498223b435d16649233fa5629aae2d44ba932455ddde7a9e942a0ffae654c",
+      "release_sha256": "165498223b435d16649233fa5629aae2d44ba932455ddde7a9e942a0ffae654c",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot__location-int/integer/automaton.metadata.json",
+      "source_sha256": "0d63ff70d1223699dd72bd9f1012f81ee35e2b235d44dc632456ea29dbec8812",
+      "release_sha256": "6e5d638a869919f907de33f8b05802399ca8195ff6b0cf50d08cec5413e22c1f",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot__location-int/robot__location/automaton.dot",
+      "source_sha256": "3a4f4626c94a0e5d5ee89ec3cad4834bf04bfcdff1ccc903941e6b6e97f37540",
+      "release_sha256": "3a4f4626c94a0e5d5ee89ec3cad4834bf04bfcdff1ccc903941e6b6e97f37540",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot__location-int/robot__location/automaton.metadata.json",
+      "source_sha256": "26abba2d171df9460438e26efc332078f15ec37b1f0e9d40993dbe70ad0f18cb",
+      "release_sha256": "460fcd460fd2187515d3431b0baaa29b756835805dded261824307d8590dd430",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot__location-int/summary.json",
+      "source_sha256": "608cd1c1bc77405410ca27ac3a16a6999d2899b2a10f154260063f4edf39206d",
+      "release_sha256": "50463730f0b403816b08502523dd2d318f57c9cb0d5937099f243be3a94e8f9b",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/multi-profile-robot__location-int/training_stats.json",
+      "source_sha256": "88c82caa2d55c8ab2f6144fc3f53a965fdfaee417b42e6adea0a5feb98286c3d",
+      "release_sha256": "a7c70384aef494ffe7eb25f6ddb25424a081ab8fc8e8f7501dc8ed172313a8d8",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/single_abstract/automaton.dot",
+      "source_sha256": "0f5f9127152cff416e77a846b5fa2099f5898d086d2d0999b9e102de753b90f1",
+      "release_sha256": "0f5f9127152cff416e77a846b5fa2099f5898d086d2d0999b9e102de753b90f1",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/single_abstract/automaton.metadata.json",
+      "source_sha256": "96dd02949486757b2e6ebda2fa463f07beaa2d83401feaee8ce8aa59a991b1f0",
+      "release_sha256": "05a719854623bd1bf5fbd1d6769b6c296f47f9a9c313178dae5f2fbc27fd1000",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/single_abstract/training_stats.json",
+      "source_sha256": "def072f19f5f3cad1d6baa59a520e14a642b7d9f3adc94bb3caac45c936f0dde",
+      "release_sha256": "c592793d06112d6b041028ec53fea399591c23c364216f1c7ae196d6034a0e59",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/kitting/training/automata/training_manifest.json",
+      "source_sha256": "93ebd8c32eabf3bb02200db57ff9d117268a8881622d98a1715b07853976bfdd",
+      "release_sha256": "5f2c0985cca50c4e492a5d0ca54adb8edf9d3118b4a5df31d8d12f5b5c12de26",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/majsp/training/automata/multi-profile-robot/robot/automaton.dot",
+      "source_sha256": "449ae94338e381e6073cb30336786304ea5af728ef08ddf2f232b8b6cef69000",
+      "release_sha256": "449ae94338e381e6073cb30336786304ea5af728ef08ddf2f232b8b6cef69000",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/majsp/training/automata/multi-profile-robot/robot/automaton.metadata.json",
+      "source_sha256": "f4fd742d9c94fcf3116d957ff8e77e528b56c0d4a92d37041ca195f337594d8a",
+      "release_sha256": "f050008eec53b600d739d6bd2b91daccb2ab99e15e14d86f63c061e13f0a4865",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/majsp/training/automata/multi-profile-robot/summary.json",
+      "source_sha256": "ffa80e9c87c30d32fc788ee5db7f632b34db4df97f17e62a07772dc6ef58608b",
+      "release_sha256": "4efa8fc4078052f10d2e3c9c334cc2efb481abfce3351d34039204a4d304b028",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/majsp/training/automata/multi-profile-robot/training_stats.json",
+      "source_sha256": "615bfa29bc86be2b9c306f2f017321f417f2b67b33202f420e296201b9c85686",
+      "release_sha256": "7e28993ea2ebd20c475b239fc900ee93accf19cc703708e7de720b9db1daa3f2",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/majsp/training/automata/single_abstract/automaton.dot",
+      "source_sha256": "25bb6fd10df07f5d4cea6e41da4003f063cf899f5d6faf6931977e2aec05882f",
+      "release_sha256": "25bb6fd10df07f5d4cea6e41da4003f063cf899f5d6faf6931977e2aec05882f",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/majsp/training/automata/single_abstract/automaton.metadata.json",
+      "source_sha256": "e7ba785dcc6a5151582b7b6f944e661d22f979e3190351ab663b56092968a27e",
+      "release_sha256": "3dd460cba1b7952c9b675a4d6d6038cc9a73bf2b9482f5fba3d1e6b9a7737d7f",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/majsp/training/automata/single_abstract/training_stats.json",
+      "source_sha256": "f0062f30d9c7808911f3f35106d606230a1943986099fa82024ce273395bc5f7",
+      "release_sha256": "638d4212c3fb9c80f808b771df70447ffca4539b64d386d767f5c79fec033995",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/majsp/training/automata/training_manifest.json",
+      "source_sha256": "f93ae745adf204a8a819ce9d896a7d0358c72c8aad3b57b3d340d50543c430e5",
+      "release_sha256": "9d39968c39699b2cef0b0d8d70b29acd01d44cfe16f9f7ee52c5e53ecbf8ea40",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-fuse/fuse/automaton.dot",
+      "source_sha256": "557cc4a931959626a19299af14b2a83782583a830caed588f1b422c8b508b3b8",
+      "release_sha256": "557cc4a931959626a19299af14b2a83782583a830caed588f1b422c8b508b3b8",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-fuse/fuse/automaton.metadata.json",
+      "source_sha256": "adcce9f8dc8d7c75ba17ee40153e820471d0039da2b5bcc44da2360864aae422",
+      "release_sha256": "3de35b167263acfc715264c5546720d6ee069d48d78629c3e912545a366c0887",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-fuse/summary.json",
+      "source_sha256": "ae9437f4610725b741a4b54224b5a9708b2cbcf7de8bc3fad92253a10d54bbd8",
+      "release_sha256": "344912497c438f8d3fd79a4003919a7bbe4ad920284be3a2cfefc6667c372802",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-fuse/training_stats.json",
+      "source_sha256": "3949476f35493e62c861bc83d9084220128c310a7a4ee014d608637d1cf66e10",
+      "release_sha256": "c3dcbd5b2c71ed76ddd033becdfbe1c443beae1aa8ab23b8c91f4628db0a8d2d",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-match/match/automaton.dot",
+      "source_sha256": "9a82ffb0059c6294485db440f4f194bfe6fafba71db1c34c7d9dcdb796af251e",
+      "release_sha256": "9a82ffb0059c6294485db440f4f194bfe6fafba71db1c34c7d9dcdb796af251e",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-match/match/automaton.metadata.json",
+      "source_sha256": "2ea77683ee617ef60f27b6aa7cb2a4925348ca79ddbf0c22af7f36983898b881",
+      "release_sha256": "e4281e4324109e130da40da46094dce1b5c3bebcb3e886c2bc753605612ab147",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-match/summary.json",
+      "source_sha256": "39f241ae403d38b145c53c609fd373f4dda2d4d7eab72addcab511f8384b2fe3",
+      "release_sha256": "5d89940b83d0104497f180d21ca37010d4ec66a7a2e7fde74da6b42eb2b778e7",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-match/training_stats.json",
+      "source_sha256": "8c14e95fc2e92b830d9de174670134360337c758f3c8c68638f4915738fae3b8",
+      "release_sha256": "e42cee441a44ab3e4099e6d86b38d057a0de68ead354beed26b2244657d1ca8d",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-match-fuse/fuse/automaton.dot",
+      "source_sha256": "557cc4a931959626a19299af14b2a83782583a830caed588f1b422c8b508b3b8",
+      "release_sha256": "557cc4a931959626a19299af14b2a83782583a830caed588f1b422c8b508b3b8",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-match-fuse/fuse/automaton.metadata.json",
+      "source_sha256": "adcce9f8dc8d7c75ba17ee40153e820471d0039da2b5bcc44da2360864aae422",
+      "release_sha256": "3de35b167263acfc715264c5546720d6ee069d48d78629c3e912545a366c0887",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-match-fuse/match/automaton.dot",
+      "source_sha256": "9a82ffb0059c6294485db440f4f194bfe6fafba71db1c34c7d9dcdb796af251e",
+      "release_sha256": "9a82ffb0059c6294485db440f4f194bfe6fafba71db1c34c7d9dcdb796af251e",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-match-fuse/match/automaton.metadata.json",
+      "source_sha256": "2ea77683ee617ef60f27b6aa7cb2a4925348ca79ddbf0c22af7f36983898b881",
+      "release_sha256": "e4281e4324109e130da40da46094dce1b5c3bebcb3e886c2bc753605612ab147",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-match-fuse/summary.json",
+      "source_sha256": "05691568b3544f06995a6a0c3d34643d317560909eae7ead318304f30dd7e537",
+      "release_sha256": "85535f3d146d0cf95236637d6bc4235895c2a71890f7adaf4c00d7bf70298065",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-match-fuse/training_stats.json",
+      "source_sha256": "22b460e3ee709a581ab689528c70b551348a059351ade7790f24c673d235c46b",
+      "release_sha256": "4bb32c553d71f12ed9260f80c7353252d0743bf7e4ed52d83f046a827d8f1643",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-match__match/match__match/automaton.dot",
+      "source_sha256": "2e7c5b80b3ad75bb1196d05dc29e722c68dc9290ff59de8035bdea1068c96a24",
+      "release_sha256": "2e7c5b80b3ad75bb1196d05dc29e722c68dc9290ff59de8035bdea1068c96a24",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-match__match/match__match/automaton.metadata.json",
+      "source_sha256": "25151c3b454dae6fad0e167f81f85f813e6b1627882fb53044079d8b14b399cb",
+      "release_sha256": "52f967d2bc4c8d2b0f24f12e37577ff581b41ce8fe394d97ed1cfd73f647c383",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-match__match/summary.json",
+      "source_sha256": "a828ffd94464056114879819c16796db6cfbb4b51cea76c3d0925418df0a28f3",
+      "release_sha256": "f002eff9cf407c60929e5e7d00c55cf0bcf95aa5760e204e8af31bdd5975f81e",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/multi-profile-match__match/training_stats.json",
+      "source_sha256": "705b1763ef08d03dcb66cfd42aa1dc7415c7cda74f8bfc9905f495911b325f14",
+      "release_sha256": "790d935d40267b0f30f13766bad05a567755946e4f90ba577c4f7765d840cad6",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/single_abstract/automaton.dot",
+      "source_sha256": "1f8d4a604fec954600248485fc41ba4aac808426905200fe61576561c7f6e782",
+      "release_sha256": "1f8d4a604fec954600248485fc41ba4aac808426905200fe61576561c7f6e782",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/single_abstract/automaton.metadata.json",
+      "source_sha256": "6a2e04fb25fca33fcaa6a3f86d4cc2888415b6fcb3c506289a0f7ade11f07dc7",
+      "release_sha256": "1954e69105fb73dcf9392e32e94842c35389edd604a0c9d821152b2ce25b8b53",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/single_abstract/training_stats.json",
+      "source_sha256": "4640af078b6abc9131a1ec80476a232c49d957b2a34c1ced04824a5511a430cb",
+      "release_sha256": "a0795685136eb21165aec077f02a7b1add1e6943a1fd98e37f781d578606d1c1",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/matchcellar/training/automata/training_manifest.json",
+      "source_sha256": "a2f2c298292c8b17f69e31362557a7e9a636d82ad43dbb39c668b94b8a79085d",
+      "release_sha256": "e944e4f320c4eb7e847b48fa5e244912ffd0f86bf04e41aed295347ecc1d98dc",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-agent/agent/automaton.dot",
+      "source_sha256": "441f2d338170fd2fd4b628063d6facd736bdcb8ac68c9061bb08d1b8e7344f69",
+      "release_sha256": "441f2d338170fd2fd4b628063d6facd736bdcb8ac68c9061bb08d1b8e7344f69",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-agent/agent/automaton.metadata.json",
+      "source_sha256": "c1976b765d4b56c2d2f2c78e0eea451917c291be03deb35849ebe6339c6dff4b",
+      "release_sha256": "51f3dd58cf2f38e3779c4ae69607a075c95e723a3321364b0a30b11bbe54c83e",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-agent/summary.json",
+      "source_sha256": "044b688d84452f905c54d4d6b7bebcfe34abd5a1f1832ab31cf28968c0664ca4",
+      "release_sha256": "dd9395d18478c6454ddc764a9b1ab31c790cf98792ea43e81bf0004bdf2d29dd",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-agent/training_stats.json",
+      "source_sha256": "8a80f981ed59d3c6aabc7a3466d8487f636d7914d3759517b270eb15843b5eab",
+      "release_sha256": "41b106baa8b6b7e847a77947e1f4f01c02ed3ba66f128c0a6c504bb7aa83b508",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-agent-pump/agent/automaton.dot",
+      "source_sha256": "441f2d338170fd2fd4b628063d6facd736bdcb8ac68c9061bb08d1b8e7344f69",
+      "release_sha256": "441f2d338170fd2fd4b628063d6facd736bdcb8ac68c9061bb08d1b8e7344f69",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-agent-pump/agent/automaton.metadata.json",
+      "source_sha256": "c1976b765d4b56c2d2f2c78e0eea451917c291be03deb35849ebe6339c6dff4b",
+      "release_sha256": "51f3dd58cf2f38e3779c4ae69607a075c95e723a3321364b0a30b11bbe54c83e",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-agent-pump/pump/automaton.dot",
+      "source_sha256": "4e2a3decb6e7b053909ea59a5e6c9acb3c63d1382dea0c9bd869d2a4e7645126",
+      "release_sha256": "4e2a3decb6e7b053909ea59a5e6c9acb3c63d1382dea0c9bd869d2a4e7645126",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-agent-pump/pump/automaton.metadata.json",
+      "source_sha256": "ea29173b33c9f1e7444efd7c34188280aee611250b7dd03d175446fe212b4471",
+      "release_sha256": "084019e1d2c51733ac7cef7da2b3d66dc3dbdc6e7d5f7b3f75124bd3ae2858f9",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-agent-pump/summary.json",
+      "source_sha256": "88e63fc644161375bff907e8ce9fab590a929b30666059e5883f56fd4a145ded",
+      "release_sha256": "ffe8c9165ef6e1e62b9c42348befe93b0d5cb03f07fecfd42ece70e17d18fd85",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-agent-pump/training_stats.json",
+      "source_sha256": "fa149e20592825b5902c423a9a348b7570917a5e63b18744dd8594452e780c19",
+      "release_sha256": "7b1e2449c717c61761a512f7da563826ccb3281f3918e3436e4a3e6bbe651faa",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-agent__pump/agent__pump/automaton.dot",
+      "source_sha256": "844277da2004b4f5c122f1d333ae21a582a8e241ef2b69c4dbfa01c4be12b08f",
+      "release_sha256": "844277da2004b4f5c122f1d333ae21a582a8e241ef2b69c4dbfa01c4be12b08f",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-agent__pump/agent__pump/automaton.metadata.json",
+      "source_sha256": "78f69bc6d5192d62c91dbdb9c738558522316befa9b123c27e211770e9f94d8a",
+      "release_sha256": "b80fb9bce86b1c3c812b0db5617c46c00e7fe50a7ceff3c7e997e8ae0f17d6d2",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-agent__pump/summary.json",
+      "source_sha256": "b91d5794bc43952a4790716ca365caa2d2fd9972f6d9a2ede482482a15b729e0",
+      "release_sha256": "316aa348bbb997155cd1c262f9ff77eb11b64a58822968ea60e55aba68a59dac",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-agent__pump/training_stats.json",
+      "source_sha256": "cba8c52b32b29a2dfce3329058d223e59b28857c5fd474c106c8c0c3c0c03a8a",
+      "release_sha256": "e562e636b105e0834190f34a7364a265b2c9927a5b691c558dfff879f6619f46",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-pump/pump/automaton.dot",
+      "source_sha256": "4e2a3decb6e7b053909ea59a5e6c9acb3c63d1382dea0c9bd869d2a4e7645126",
+      "release_sha256": "4e2a3decb6e7b053909ea59a5e6c9acb3c63d1382dea0c9bd869d2a4e7645126",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-pump/pump/automaton.metadata.json",
+      "source_sha256": "ea29173b33c9f1e7444efd7c34188280aee611250b7dd03d175446fe212b4471",
+      "release_sha256": "084019e1d2c51733ac7cef7da2b3d66dc3dbdc6e7d5f7b3f75124bd3ae2858f9",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-pump/summary.json",
+      "source_sha256": "239f8b4545f6c6e5d305312c663d06647900b2dddaa7519cec4819371e1c760d",
+      "release_sha256": "8416abc6e692f183dbcabe1f22a67e43ab497fa121c088926231efd7acb9adc3",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-pump/training_stats.json",
+      "source_sha256": "7259fc96bdc2e5a46473fed55ca9db2363fb2e0c07c2f7760b67dd00783d24d0",
+      "release_sha256": "e0d7c259fe9a7469e85135c3402599bb0b73863470b03daf17460f1b5c40dff0",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/single_abstract/automaton.dot",
+      "source_sha256": "250d9619f927aa590f9823bbc50d01e89de18c9808a2840e17fe591ac9546f8c",
+      "release_sha256": "250d9619f927aa590f9823bbc50d01e89de18c9808a2840e17fe591ac9546f8c",
+      "transformed": false
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/single_abstract/automaton.metadata.json",
+      "source_sha256": "c38a3879ce563b9b1d57f7f917da12d2def3acb4a6f6347c92a72ade510cc5a1",
+      "release_sha256": "9d006f3c8c7cf8fada7d284f6a10518bc88972fcb627b67217a08b5479b7f07a",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/single_abstract/training_stats.json",
+      "source_sha256": "21fa78bd81dd24a8984eecac831a7d7d8768db7ed25ebb62a417c70cc83da9e4",
+      "release_sha256": "eb6730a605c34d4042bdc235add81a84356cb6bbb01a13258d3a3bc6d4f0c4bb",
+      "transformed": true
+    },
+    {
+      "path": "experiments/augmented/t_plant_watering/training/automata/training_manifest.json",
+      "source_sha256": "6a91cbb0468550501bc53410372d832d20f6eea904464b2b4508c51bbc0f618f",
+      "release_sha256": "50b1fc73cf1d67cb2bf7a40e627e63e104db168c60808d32fcb53f95762a74b6",
+      "transformed": true
+    }
+  ],
+  "transformations": [
+    "README publication preface",
+    "portable path replacement in copied model JSON metadata",
+    "extracted per-instance planner JSON from original compressed run logs",
+    "excluded local environments, caches, generated abstracted CSVs and cluster stderr"
+  ]
+}

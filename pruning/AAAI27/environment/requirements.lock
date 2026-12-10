@@ -1,0 +1,19 @@
+# Tested with CPython 3.14.4 on Linux.
+# TamerLite is vendored under code/tamerlite and is imported from there.
+aalpy==1.6.1
+click==8.4.2
+ConfigSpace==1.2.2
+lark==1.1.9
+more-itertools==11.1.0
+networkx==3.6.1
+numpy==2.5.1
+pandas==3.0.5
+pddl==0.4.8
+pydot==4.0.1
+pyparsing==3.3.2
+python-dateutil==2.9.0.post0
+scipy==1.18.0
+six==1.17.0
+tqdm==4.70.0
+typing_extensions==4.16.0
+unified_planning @ git+https://github.com/aiplan4eu/unified-planning.git@d94bad5103a293f7cf1894eea595be9494ea2a29

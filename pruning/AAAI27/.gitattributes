@@ -1,0 +1,1 @@
+# Large trace CSVs are committed as gzip archives; Git LFS is not required.

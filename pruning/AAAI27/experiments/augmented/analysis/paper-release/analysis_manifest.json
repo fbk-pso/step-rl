@@ -1,0 +1,1395 @@
+{
+  "analysis_tag": "paper-release",
+  "experiment_sources": [
+    "RL",
+    "augmented"
+  ],
+  "generated_files": [
+    {
+      "bytes": 14172,
+      "path": "with_augmentation__automata_learning_table.pdf",
+      "sha256": "15cee9f684c33129f605b44c4fdae01728875a27ac6ca12dbfadd1b978dc76e7"
+    },
+    {
+      "bytes": 25232,
+      "path": "with_augmentation__cactus__kitting__hadd.pdf",
+      "sha256": "bd70d78417948b35a9036b4327b64f00b780e5241d4287a7fb3df0a55526e0cd"
+    },
+    {
+      "bytes": 29335,
+      "path": "with_augmentation__cactus__kitting__hff.pdf",
+      "sha256": "f3782d5f8f0426e18148bf96bcd46b2d603f2f99727906bd88efd64288f0154e"
+    },
+    {
+      "bytes": 9133,
+      "path": "with_augmentation__cactus__majsp__hadd.pdf",
+      "sha256": "f88dd46eb20616ec3b495b07d5d7264ce5edac1033097c575521ae4669ac7b38"
+    },
+    {
+      "bytes": 9240,
+      "path": "with_augmentation__cactus__majsp__hff.pdf",
+      "sha256": "f6e0f3d01ef977e02e8fea990e951a412aa581ee7f449ad6ce674791879e269b"
+    },
+    {
+      "bytes": 6575,
+      "path": "with_augmentation__cactus__t_plant_watering__hadd.pdf",
+      "sha256": "aa7fe57467ef7093d282e6148e284d81842348f5ee430982150556ed8609ead1"
+    },
+    {
+      "bytes": 3406,
+      "path": "with_augmentation__cactus__t_plant_watering__hff.pdf",
+      "sha256": "cea79698fe6dd89b559309c568c76b8be3e1e6539e49939363997dfe2d330e0a"
+    },
+    {
+      "bytes": 5234,
+      "path": "with_augmentation__planning_table.pdf",
+      "sha256": "7a9dd1a895ddbaa4528dade73fc05a3ff82954f2be1f0d933ad9ba0a076849b2"
+    },
+    {
+      "bytes": 257627,
+      "path": "with_augmentation__scatter__kitting__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "7cdb0eefa42fc3ca543202e900170f51d71988b8366e630fb2247f589a6676e4"
+    },
+    {
+      "bytes": 257627,
+      "path": "with_augmentation__scatter__kitting__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "07ee89d2a656aa9e4c69d576f5ddd4e017260ef42fde9adecf5190dc0f11c7ad"
+    },
+    {
+      "bytes": 256992,
+      "path": "with_augmentation__scatter__kitting__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "25d4ccab44eccb10d06d80b3f2287372733a7d1ea7a8cbea92f3f801e88c329d"
+    },
+    {
+      "bytes": 256991,
+      "path": "with_augmentation__scatter__kitting__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "835836cfa5416fdf270a9bcf21027d37fc64b5cefabb287eb843b4dfb9bc93a1"
+    },
+    {
+      "bytes": 257627,
+      "path": "with_augmentation__scatter__kitting__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "8edc4cde6032468049c9defbbe4a5dc412fe32f3cdc6f639eb882a97f2a2fc8a"
+    },
+    {
+      "bytes": 257626,
+      "path": "with_augmentation__scatter__kitting__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "3d72279ab16a29e426dd677810244096712ea770df6f99ecf4bd8e19d2b58ea9"
+    },
+    {
+      "bytes": 18448,
+      "path": "with_augmentation__scatter__majsp__scatter_expanded_states_hadd_decomposed_vs_monolithic.pdf",
+      "sha256": "8097ed13c3bee3c7496e5ad2de313ba853ca8dc81ce905d3ddf68969c6e47cf3"
+    },
+    {
+      "bytes": 45174,
+      "path": "with_augmentation__scatter__majsp__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "8445ea0998787e966d318207f0bfe8d3173d7b64c046b8024498a7cc1cc91942"
+    },
+    {
+      "bytes": 18447,
+      "path": "with_augmentation__scatter__majsp__scatter_expanded_states_hff_decomposed_vs_monolithic.pdf",
+      "sha256": "6340c5cf838feec669b9e9c83a0acc2fc132fae9a22316bdd015afd6a0186445"
+    },
+    {
+      "bytes": 45331,
+      "path": "with_augmentation__scatter__majsp__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "648d0b70a04883122eea7f0979e207663157ebb7207344a1f44f01aaa8ac6637"
+    },
+    {
+      "bytes": 18128,
+      "path": "with_augmentation__scatter__majsp__scatter_plan_length_hadd_decomposed_vs_monolithic.pdf",
+      "sha256": "ae4bf3fc742dd2205e6315ceb67949a2c8eea3392becedadd0ad8595f2abf067"
+    },
+    {
+      "bytes": 44854,
+      "path": "with_augmentation__scatter__majsp__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "3d2045f9341bc4ff0451ce975642825f0991703b979e33ce595704332a4a8890"
+    },
+    {
+      "bytes": 18127,
+      "path": "with_augmentation__scatter__majsp__scatter_plan_length_hff_decomposed_vs_monolithic.pdf",
+      "sha256": "f8918d2e1dad7f5494f9aefab167e57463fa003e0d236fdf30b9647cc71a86b0"
+    },
+    {
+      "bytes": 44853,
+      "path": "with_augmentation__scatter__majsp__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "aa6b3f7866233c20693ae61b659fbb6089c94fd70edc59730ef18697f2a08624"
+    },
+    {
+      "bytes": 18447,
+      "path": "with_augmentation__scatter__majsp__scatter_time_taken_hadd_decomposed_vs_monolithic.pdf",
+      "sha256": "33dd10da2a0c046b07d7759335ee24dac73356e9cb817d45a7a64774682c00fa"
+    },
+    {
+      "bytes": 45173,
+      "path": "with_augmentation__scatter__majsp__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "99bcf32ed1c0ac1279f4a33b72f884063fc91bb7a83f5dc3204a94f2a953efd1"
+    },
+    {
+      "bytes": 18446,
+      "path": "with_augmentation__scatter__majsp__scatter_time_taken_hff_decomposed_vs_monolithic.pdf",
+      "sha256": "f1fb6c567d653368fac7b2c8b22ee1449c42ce8f1d08818c56187749a284ee1b"
+    },
+    {
+      "bytes": 45172,
+      "path": "with_augmentation__scatter__majsp__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "acffdc9672936ad43e35d500dce8144f122a469f1ee8a0220b49def4eb29ea04"
+    },
+    {
+      "bytes": 3099,
+      "path": "with_augmentation__scatter__matchcellar__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "d946b17d38342c82f79e1f0a0a96416e4238a59dc3713091e08ce5c54fcfaf17"
+    },
+    {
+      "bytes": 3098,
+      "path": "with_augmentation__scatter__matchcellar__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "c48dac37752288abef8943f90a630e15b485087244fef96e1cbc06cc1da6c998"
+    },
+    {
+      "bytes": 3095,
+      "path": "with_augmentation__scatter__matchcellar__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "4f0291e6331d15331204cc04e26c7aaacc63a844ea7f6bc943b32fa7261dd89b"
+    },
+    {
+      "bytes": 3095,
+      "path": "with_augmentation__scatter__matchcellar__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "471ed7905d2c3d2f9fc20f084b90de6653152f3206a9d6327b5ee5ab45f7f692"
+    },
+    {
+      "bytes": 3095,
+      "path": "with_augmentation__scatter__matchcellar__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "118d3a1e5dec4af50938d9c771d5660342948c1c746484214735687fe899602d"
+    },
+    {
+      "bytes": 3094,
+      "path": "with_augmentation__scatter__matchcellar__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "f00c18368ef82ef620b7f787035eba28a1f29c74de94650ef5b2ae412e0beebf"
+    },
+    {
+      "bytes": 64390,
+      "path": "with_augmentation__scatter__t_plant_watering__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "d112e9777372cabf8b7b7137e79f1dc57e98b0e99b7a516aa7f2817192385359"
+    },
+    {
+      "bytes": 64246,
+      "path": "with_augmentation__scatter__t_plant_watering__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "4803bd48595a0402ebc2019ccd1d78822c756931e6b6bc7f6fda5a29abdc907f"
+    },
+    {
+      "bytes": 64243,
+      "path": "with_augmentation__scatter__t_plant_watering__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "31d6fd3d772118fba64f337fa4293cf8359625406ef2ce5340ef9fbddde1af82"
+    },
+    {
+      "bytes": 64242,
+      "path": "with_augmentation__scatter__t_plant_watering__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "1dde5e06fd194165159b231de4461a2b22abf4c70dcd7c94929f09f4020522e0"
+    },
+    {
+      "bytes": 64560,
+      "path": "with_augmentation__scatter__t_plant_watering__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "5249c0dfef6d554d1f1b19897a8b9df7132e4786bbb97d1394be3d992543823e"
+    },
+    {
+      "bytes": 64241,
+      "path": "with_augmentation__scatter__t_plant_watering__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "e39a85b5572a912ed0de99f669ef3f3c1c1281dd9348513078ed8d9547ae69df"
+    },
+    {
+      "bytes": 10019,
+      "path": "without_augmentation__automata_learning_table.pdf",
+      "sha256": "be54f493b5320378ba220effc71f919eb1f5f8406ec00af3c58d34aa0597112c"
+    },
+    {
+      "bytes": 24466,
+      "path": "without_augmentation__cactus__kitting__hadd.pdf",
+      "sha256": "6c686c976304cdb5328b0624eb639dd56c26ffde1ff6930c435ad7bcd834c080"
+    },
+    {
+      "bytes": 23503,
+      "path": "without_augmentation__cactus__kitting__hff.pdf",
+      "sha256": "505a2d823ae50f9cdac19ae2dd42ec304268ea01e73c13c47b4b664ee0d95219"
+    },
+    {
+      "bytes": 8521,
+      "path": "without_augmentation__cactus__majsp__hadd.pdf",
+      "sha256": "bc1778000234d5a1512f8c28acc463e091a9f7a4038334f0ed1b9985579c46d6"
+    },
+    {
+      "bytes": 9672,
+      "path": "without_augmentation__cactus__majsp__hff.pdf",
+      "sha256": "e2873530c90e52432cfb07db89077732516d0bef1eaa3b379ccecc8ef9a3d661"
+    },
+    {
+      "bytes": 13503,
+      "path": "without_augmentation__cactus__matchcellar__hadd.pdf",
+      "sha256": "ff262db95a57f163b52b1d1881d7a730a68f6233dd89df43b9e51b336d388629"
+    },
+    {
+      "bytes": 14631,
+      "path": "without_augmentation__cactus__matchcellar__hff.pdf",
+      "sha256": "7a3f9751d80a2fce7f0b44448135b6019912fb3f95007febc14e392538b521c0"
+    },
+    {
+      "bytes": 4317,
+      "path": "without_augmentation__planning_table.pdf",
+      "sha256": "0f502f4bc0328c076d63eb0c1b6eb28e451531937f56893583983d96da25d3a2"
+    },
+    {
+      "bytes": 161993,
+      "path": "without_augmentation__scatter__kitting__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "ab2b4c20aaefad499c441bc75c89893574a23b86b6ec5e75ba1735af4a0e6a74"
+    },
+    {
+      "bytes": 161993,
+      "path": "without_augmentation__scatter__kitting__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "dce5dc6a1dd75b270671faa01f25b878d571298c8a19bc7a0dc8efd86a46c2ea"
+    },
+    {
+      "bytes": 161358,
+      "path": "without_augmentation__scatter__kitting__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "2369e4f1dd9ec2702ea3c5bb4e332e1e64c447177bbf3697828e66f0cf77d9da"
+    },
+    {
+      "bytes": 161357,
+      "path": "without_augmentation__scatter__kitting__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "cbb89c7fee1c6aa4e804db75eab736a7d679d8f4f46d9abe9d74ad2ead220506"
+    },
+    {
+      "bytes": 161602,
+      "path": "without_augmentation__scatter__kitting__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "ac650482dd5d879f10182a3c400fb3e1f666d7459bc52dfc49a31838f97338bd"
+    },
+    {
+      "bytes": 161992,
+      "path": "without_augmentation__scatter__kitting__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "37afd1cbd2ec4c39467ba7ddeb85be15d9795b1a021d90444fe1ff807ee170f4"
+    },
+    {
+      "bytes": 18448,
+      "path": "without_augmentation__scatter__majsp__scatter_expanded_states_hadd_decomposed_vs_monolithic.pdf",
+      "sha256": "5b42b36ba43d84fb4797376cfb5f33da44c17969ce24401f88d09d0a98b33d4f"
+    },
+    {
+      "bytes": 45174,
+      "path": "without_augmentation__scatter__majsp__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "7bc80fa1128522eeb3721ef95dd22c2335c554550aab927ab795ae5b7bf38b00"
+    },
+    {
+      "bytes": 18447,
+      "path": "without_augmentation__scatter__majsp__scatter_expanded_states_hff_decomposed_vs_monolithic.pdf",
+      "sha256": "d415191d9e5c645bc0711a8ab21fd2d4d17e8f3f74f500660c693c7b2e646e6d"
+    },
+    {
+      "bytes": 45331,
+      "path": "without_augmentation__scatter__majsp__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "8d78fd478ba19412ff2db59299cef57d385f19b84b37ab4115cdd81bfc7cbea5"
+    },
+    {
+      "bytes": 18128,
+      "path": "without_augmentation__scatter__majsp__scatter_plan_length_hadd_decomposed_vs_monolithic.pdf",
+      "sha256": "0dfa18ec20e384ea4e4be865289b795e4b5b46bcc3db4e9a55b1baac40962d01"
+    },
+    {
+      "bytes": 44854,
+      "path": "without_augmentation__scatter__majsp__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "40f9d451778ff4b9f8e6e1d2916e3629370a8848936d9373bf5ae18d35515231"
+    },
+    {
+      "bytes": 18127,
+      "path": "without_augmentation__scatter__majsp__scatter_plan_length_hff_decomposed_vs_monolithic.pdf",
+      "sha256": "da1501bbada410b156d83dc9ee1fb93781c54797429b9655b06a6d2cfa10fbd7"
+    },
+    {
+      "bytes": 44853,
+      "path": "without_augmentation__scatter__majsp__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "526aeaaf00872f4f3587c7037c476cd1994b3bfa44a0cd249722039afa1d59aa"
+    },
+    {
+      "bytes": 18447,
+      "path": "without_augmentation__scatter__majsp__scatter_time_taken_hadd_decomposed_vs_monolithic.pdf",
+      "sha256": "32724af1ef3eafc33211d918d2d9ef8e28633ab7a49288bebcb1e9d3c5e12b0f"
+    },
+    {
+      "bytes": 45173,
+      "path": "without_augmentation__scatter__majsp__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "5246a8e6a447f2e2450046dd6666daaf3ca6c1a78ff763eb6b1bb85e4d7e594b"
+    },
+    {
+      "bytes": 18446,
+      "path": "without_augmentation__scatter__majsp__scatter_time_taken_hff_decomposed_vs_monolithic.pdf",
+      "sha256": "ca46b3a7a9b4f84eb322834f8c12b2b3f36bf034bdb425617806e73bfc571e04"
+    },
+    {
+      "bytes": 45172,
+      "path": "without_augmentation__scatter__majsp__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "7d21f96c8d5b60b47c48a31e804a1343128bf2a2f22a50078c6a89e8006e3237"
+    },
+    {
+      "bytes": 93749,
+      "path": "without_augmentation__scatter__matchcellar__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "517eac572a987ee995b4145690176762cf12a087b0def4610958765a0280524c"
+    },
+    {
+      "bytes": 93274,
+      "path": "without_augmentation__scatter__matchcellar__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "e9f5cefe71c2023be286b54bbcbe5fab4caee99d62b16183970dac5382ac496d"
+    },
+    {
+      "bytes": 93271,
+      "path": "without_augmentation__scatter__matchcellar__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "b8c5fbdc527f522a8e2f28a37d09ecb9fac0c2c2042a5d94d2c1c424c6e0e64c"
+    },
+    {
+      "bytes": 93271,
+      "path": "without_augmentation__scatter__matchcellar__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "afd7de5be85de9c629119cb12ea7b36d64e577e27e705dba8eba931d359b1fcc"
+    },
+    {
+      "bytes": 93751,
+      "path": "without_augmentation__scatter__matchcellar__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "e474da0fa95ad674133f9b48f923ab89fa1de570d8d0e7050bd78e10c6e4351e"
+    },
+    {
+      "bytes": 93592,
+      "path": "without_augmentation__scatter__matchcellar__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+      "sha256": "edaf129eb227c2004b3c2bc61e7bb13228fc7066402da9c6aab5b9bd15e1a7bb"
+    }
+  ],
+  "generated_pdfs": [
+    "with_augmentation__automata_learning_table.pdf",
+    "with_augmentation__cactus__kitting__hadd.pdf",
+    "with_augmentation__cactus__kitting__hff.pdf",
+    "with_augmentation__cactus__majsp__hadd.pdf",
+    "with_augmentation__cactus__majsp__hff.pdf",
+    "with_augmentation__cactus__t_plant_watering__hadd.pdf",
+    "with_augmentation__cactus__t_plant_watering__hff.pdf",
+    "with_augmentation__planning_table.pdf",
+    "with_augmentation__scatter__kitting__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__kitting__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__kitting__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__kitting__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__kitting__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__kitting__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__majsp__scatter_expanded_states_hadd_decomposed_vs_monolithic.pdf",
+    "with_augmentation__scatter__majsp__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__majsp__scatter_expanded_states_hff_decomposed_vs_monolithic.pdf",
+    "with_augmentation__scatter__majsp__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__majsp__scatter_plan_length_hadd_decomposed_vs_monolithic.pdf",
+    "with_augmentation__scatter__majsp__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__majsp__scatter_plan_length_hff_decomposed_vs_monolithic.pdf",
+    "with_augmentation__scatter__majsp__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__majsp__scatter_time_taken_hadd_decomposed_vs_monolithic.pdf",
+    "with_augmentation__scatter__majsp__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__majsp__scatter_time_taken_hff_decomposed_vs_monolithic.pdf",
+    "with_augmentation__scatter__majsp__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__matchcellar__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__matchcellar__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__matchcellar__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__matchcellar__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__matchcellar__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__matchcellar__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__t_plant_watering__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__t_plant_watering__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__t_plant_watering__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__t_plant_watering__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__t_plant_watering__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "with_augmentation__scatter__t_plant_watering__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__automata_learning_table.pdf",
+    "without_augmentation__cactus__kitting__hadd.pdf",
+    "without_augmentation__cactus__kitting__hff.pdf",
+    "without_augmentation__cactus__majsp__hadd.pdf",
+    "without_augmentation__cactus__majsp__hff.pdf",
+    "without_augmentation__cactus__matchcellar__hadd.pdf",
+    "without_augmentation__cactus__matchcellar__hff.pdf",
+    "without_augmentation__planning_table.pdf",
+    "without_augmentation__scatter__kitting__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__scatter__kitting__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__scatter__kitting__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__scatter__kitting__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__scatter__kitting__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__scatter__kitting__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__scatter__majsp__scatter_expanded_states_hadd_decomposed_vs_monolithic.pdf",
+    "without_augmentation__scatter__majsp__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__scatter__majsp__scatter_expanded_states_hff_decomposed_vs_monolithic.pdf",
+    "without_augmentation__scatter__majsp__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__scatter__majsp__scatter_plan_length_hadd_decomposed_vs_monolithic.pdf",
+    "without_augmentation__scatter__majsp__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__scatter__majsp__scatter_plan_length_hff_decomposed_vs_monolithic.pdf",
+    "without_augmentation__scatter__majsp__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__scatter__majsp__scatter_time_taken_hadd_decomposed_vs_monolithic.pdf",
+    "without_augmentation__scatter__majsp__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__scatter__majsp__scatter_time_taken_hff_decomposed_vs_monolithic.pdf",
+    "without_augmentation__scatter__majsp__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__scatter__matchcellar__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__scatter__matchcellar__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__scatter__matchcellar__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__scatter__matchcellar__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__scatter__matchcellar__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+    "without_augmentation__scatter__matchcellar__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf"
+  ],
+  "result_tags": {
+    "RL": "paper",
+    "augmented": "paper"
+  },
+  "schema_version": 1,
+  "scopes": [
+    "training",
+    "testing"
+  ],
+  "source_labels": {
+    "RL": "without_augmentation",
+    "augmented": "with_augmentation"
+  },
+  "source_manifests": {
+    "RL": {
+      "analysis_tag": "stage-paper-release-rl",
+      "automata_learning_table_rows": 12,
+      "cactus_plots": [
+        {
+          "comparable_instances": 101,
+          "dataset": "majsp",
+          "decomposed_method": "multi:profile-robot",
+          "heuristic": "hadd",
+          "pdf": "majsp__hadd.pdf",
+          "svg": "majsp__hadd.svg"
+        },
+        {
+          "comparable_instances": 101,
+          "dataset": "majsp",
+          "decomposed_method": "multi:profile-robot",
+          "heuristic": "hff",
+          "pdf": "majsp__hff.pdf",
+          "svg": "majsp__hff.svg"
+        },
+        {
+          "comparable_instances": 247,
+          "dataset": "kitting",
+          "decomposed_method": "multi:profile-robot__kit-int",
+          "heuristic": "hadd",
+          "pdf": "kitting__hadd.pdf",
+          "svg": "kitting__hadd.svg"
+        },
+        {
+          "comparable_instances": 247,
+          "dataset": "kitting",
+          "decomposed_method": "multi:profile-robot__kit-int",
+          "heuristic": "hff",
+          "pdf": "kitting__hff.pdf",
+          "svg": "kitting__hff.svg"
+        },
+        {
+          "comparable_instances": 103,
+          "dataset": "matchcellar",
+          "decomposed_method": "multi:profile-match__match",
+          "heuristic": "hadd",
+          "pdf": "matchcellar__hadd.pdf",
+          "svg": "matchcellar__hadd.svg"
+        },
+        {
+          "comparable_instances": 103,
+          "dataset": "matchcellar",
+          "decomposed_method": "multi:profile-match__match",
+          "heuristic": "hff",
+          "pdf": "matchcellar__hff.pdf",
+          "svg": "matchcellar__hff.svg"
+        }
+      ],
+      "datasets": [
+        "majsp",
+        "kitting",
+        "matchcellar"
+      ],
+      "experiment_source": "RL",
+      "generated_files": [
+        {
+          "bytes": 10019,
+          "path": "automata_learning_table.pdf",
+          "sha256": "be54f493b5320378ba220effc71f919eb1f5f8406ec00af3c58d34aa0597112c"
+        },
+        {
+          "bytes": 24466,
+          "path": "cactus/kitting__hadd.pdf",
+          "sha256": "6c686c976304cdb5328b0624eb639dd56c26ffde1ff6930c435ad7bcd834c080"
+        },
+        {
+          "bytes": 13949,
+          "path": "cactus/kitting__hadd.svg",
+          "sha256": "68045b70baac1adcb71219ecebde3c041985b145de02dabb3e963ce05c9ffa24"
+        },
+        {
+          "bytes": 23503,
+          "path": "cactus/kitting__hff.pdf",
+          "sha256": "505a2d823ae50f9cdac19ae2dd42ec304268ea01e73c13c47b4b664ee0d95219"
+        },
+        {
+          "bytes": 13557,
+          "path": "cactus/kitting__hff.svg",
+          "sha256": "01d881e7e8a3ff91c439ab2b40d854d18791399704ba92c88dfffd1d2df851cf"
+        },
+        {
+          "bytes": 8521,
+          "path": "cactus/majsp__hadd.pdf",
+          "sha256": "bc1778000234d5a1512f8c28acc463e091a9f7a4038334f0ed1b9985579c46d6"
+        },
+        {
+          "bytes": 6123,
+          "path": "cactus/majsp__hadd.svg",
+          "sha256": "0340b802966295516ccf93b58a2dfbc9cdd3ece8e6a680b7993334ae93f2cc04"
+        },
+        {
+          "bytes": 9672,
+          "path": "cactus/majsp__hff.pdf",
+          "sha256": "e2873530c90e52432cfb07db89077732516d0bef1eaa3b379ccecc8ef9a3d661"
+        },
+        {
+          "bytes": 6696,
+          "path": "cactus/majsp__hff.svg",
+          "sha256": "ff550b7b7c471a8717b8a5474a804eeaeb246fe7fde0a38c3c8fda17d72aaac6"
+        },
+        {
+          "bytes": 13503,
+          "path": "cactus/matchcellar__hadd.pdf",
+          "sha256": "ff262db95a57f163b52b1d1881d7a730a68f6233dd89df43b9e51b336d388629"
+        },
+        {
+          "bytes": 8639,
+          "path": "cactus/matchcellar__hadd.svg",
+          "sha256": "407b91334ed753aa169c4b1b0db5b759f37e08efb7c80cfc14921f9b7810fdeb"
+        },
+        {
+          "bytes": 14631,
+          "path": "cactus/matchcellar__hff.pdf",
+          "sha256": "7a3f9751d80a2fce7f0b44448135b6019912fb3f95007febc14e392538b521c0"
+        },
+        {
+          "bytes": 9114,
+          "path": "cactus/matchcellar__hff.svg",
+          "sha256": "584cc20bacfac434b62022d7bdaf6c29b6bbdb68aa297ce3b6d1c5f756774916"
+        },
+        {
+          "bytes": 4317,
+          "path": "planning_table.pdf",
+          "sha256": "0f502f4bc0328c076d63eb0c1b6eb28e451531937f56893583983d96da25d3a2"
+        },
+        {
+          "bytes": 161993,
+          "path": "scatter/kitting__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "ab2b4c20aaefad499c441bc75c89893574a23b86b6ec5e75ba1735af4a0e6a74"
+        },
+        {
+          "bytes": 275141,
+          "path": "scatter/kitting__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "c2f540f5c03837345a84d0c0ed7579ff13f3cf188c54e5f729f3cf291372f936"
+        },
+        {
+          "bytes": 161993,
+          "path": "scatter/kitting__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "dce5dc6a1dd75b270671faa01f25b878d571298c8a19bc7a0dc8efd86a46c2ea"
+        },
+        {
+          "bytes": 275861,
+          "path": "scatter/kitting__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "85b039e2a4182985671fa9131b0bfcf432def514afdf363d9207a5e02d8bae82"
+        },
+        {
+          "bytes": 161358,
+          "path": "scatter/kitting__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "2369e4f1dd9ec2702ea3c5bb4e332e1e64c447177bbf3697828e66f0cf77d9da"
+        },
+        {
+          "bytes": 272035,
+          "path": "scatter/kitting__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "17ee8606f263042dfb7cb349ed2167f14f392694f9d4af50ae193c11499895d5"
+        },
+        {
+          "bytes": 161357,
+          "path": "scatter/kitting__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "cbb89c7fee1c6aa4e804db75eab736a7d679d8f4f46d9abe9d74ad2ead220506"
+        },
+        {
+          "bytes": 272438,
+          "path": "scatter/kitting__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "28f58dd0fb0735686098403040e30dc76d6b8a65be3bd7f40c1225a56c3a5bd5"
+        },
+        {
+          "bytes": 161602,
+          "path": "scatter/kitting__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "ac650482dd5d879f10182a3c400fb3e1f666d7459bc52dfc49a31838f97338bd"
+        },
+        {
+          "bytes": 272230,
+          "path": "scatter/kitting__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "6358454afa3b7683d96ee34c598b841002071f0f8652dc4a5cfd3ce940b251bb"
+        },
+        {
+          "bytes": 161992,
+          "path": "scatter/kitting__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "37afd1cbd2ec4c39467ba7ddeb85be15d9795b1a021d90444fe1ff807ee170f4"
+        },
+        {
+          "bytes": 272671,
+          "path": "scatter/kitting__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "55f9863b740e78a031a88f1f46c1bfd41b2acefd8f6715a484b548e0b1d78336"
+        },
+        {
+          "bytes": 18448,
+          "path": "scatter/majsp__scatter_expanded_states_hadd_decomposed_vs_monolithic.pdf",
+          "sha256": "5b42b36ba43d84fb4797376cfb5f33da44c17969ce24401f88d09d0a98b33d4f"
+        },
+        {
+          "bytes": 37404,
+          "path": "scatter/majsp__scatter_expanded_states_hadd_decomposed_vs_monolithic.svg",
+          "sha256": "e8b50d576bb1d7b62b8b228322c1614ea9eb42202c89c8fba2ad95add16d320d"
+        },
+        {
+          "bytes": 45174,
+          "path": "scatter/majsp__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "7bc80fa1128522eeb3721ef95dd22c2335c554550aab927ab795ae5b7bf38b00"
+        },
+        {
+          "bytes": 60072,
+          "path": "scatter/majsp__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "17a09385895f9c090a31ae2711a6ffaf27a6bb41395b5d6e2ac8657ac2297b69"
+        },
+        {
+          "bytes": 18447,
+          "path": "scatter/majsp__scatter_expanded_states_hff_decomposed_vs_monolithic.pdf",
+          "sha256": "d415191d9e5c645bc0711a8ab21fd2d4d17e8f3f74f500660c693c7b2e646e6d"
+        },
+        {
+          "bytes": 37476,
+          "path": "scatter/majsp__scatter_expanded_states_hff_decomposed_vs_monolithic.svg",
+          "sha256": "80c808c0dcadac0e8d0758b303038777533b078828110da4d769c51c87a4ef5e"
+        },
+        {
+          "bytes": 45331,
+          "path": "scatter/majsp__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "8d78fd478ba19412ff2db59299cef57d385f19b84b37ab4115cdd81bfc7cbea5"
+        },
+        {
+          "bytes": 60757,
+          "path": "scatter/majsp__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "d1b7088df2341230e63d41116744c317e5d2a6863d9c5b3560a0b3ac1c3c604f"
+        },
+        {
+          "bytes": 18128,
+          "path": "scatter/majsp__scatter_plan_length_hadd_decomposed_vs_monolithic.pdf",
+          "sha256": "0dfa18ec20e384ea4e4be865289b795e4b5b46bcc3db4e9a55b1baac40962d01"
+        },
+        {
+          "bytes": 37029,
+          "path": "scatter/majsp__scatter_plan_length_hadd_decomposed_vs_monolithic.svg",
+          "sha256": "488372c1d51d65176576169c21d09d064effa0b3b45ad15eaa9c2a08a65f78dc"
+        },
+        {
+          "bytes": 44854,
+          "path": "scatter/majsp__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "40f9d451778ff4b9f8e6e1d2916e3629370a8848936d9373bf5ae18d35515231"
+        },
+        {
+          "bytes": 59679,
+          "path": "scatter/majsp__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "9a5930a2eb4a8bca91843f7b2bea23eae2816abf64415f8186ffd0996dbf5e94"
+        },
+        {
+          "bytes": 18127,
+          "path": "scatter/majsp__scatter_plan_length_hff_decomposed_vs_monolithic.pdf",
+          "sha256": "da1501bbada410b156d83dc9ee1fb93781c54797429b9655b06a6d2cfa10fbd7"
+        },
+        {
+          "bytes": 37139,
+          "path": "scatter/majsp__scatter_plan_length_hff_decomposed_vs_monolithic.svg",
+          "sha256": "9be1cbbb61441e511e0d1f28db27e83b898e0c1c79e5a121f473260365650fbc"
+        },
+        {
+          "bytes": 44853,
+          "path": "scatter/majsp__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "526aeaaf00872f4f3587c7037c476cd1994b3bfa44a0cd249722039afa1d59aa"
+        },
+        {
+          "bytes": 60232,
+          "path": "scatter/majsp__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "42e3b1eae296b7c172c85f7c0598c1c7a73a29133ce886e48b050a1ad34e20d6"
+        },
+        {
+          "bytes": 18447,
+          "path": "scatter/majsp__scatter_time_taken_hadd_decomposed_vs_monolithic.pdf",
+          "sha256": "32724af1ef3eafc33211d918d2d9ef8e28633ab7a49288bebcb1e9d3c5e12b0f"
+        },
+        {
+          "bytes": 37240,
+          "path": "scatter/majsp__scatter_time_taken_hadd_decomposed_vs_monolithic.svg",
+          "sha256": "885705e4265455f7392144f0898e7e89bf8ce19f35f65d47a99c3833d45cc05e"
+        },
+        {
+          "bytes": 45173,
+          "path": "scatter/majsp__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "5246a8e6a447f2e2450046dd6666daaf3ca6c1a78ff763eb6b1bb85e4d7e594b"
+        },
+        {
+          "bytes": 59846,
+          "path": "scatter/majsp__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "703cb873dc64d266b84c9b4f7bf6eb37cc18301672782a243a9119b2571a6c6a"
+        },
+        {
+          "bytes": 18446,
+          "path": "scatter/majsp__scatter_time_taken_hff_decomposed_vs_monolithic.pdf",
+          "sha256": "ca46b3a7a9b4f84eb322834f8c12b2b3f36bf034bdb425617806e73bfc571e04"
+        },
+        {
+          "bytes": 37319,
+          "path": "scatter/majsp__scatter_time_taken_hff_decomposed_vs_monolithic.svg",
+          "sha256": "c4ebebe1c876b604f82e0582c5c0862f61e89e84c106d7f76fab681740357459"
+        },
+        {
+          "bytes": 45172,
+          "path": "scatter/majsp__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "7d21f96c8d5b60b47c48a31e804a1343128bf2a2f22a50078c6a89e8006e3237"
+        },
+        {
+          "bytes": 60350,
+          "path": "scatter/majsp__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "ec3d7e5390c3cb02b34c65dc8a1a3058f4657253aaa8a363df01fae4def1a103"
+        },
+        {
+          "bytes": 93749,
+          "path": "scatter/matchcellar__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "517eac572a987ee995b4145690176762cf12a087b0def4610958765a0280524c"
+        },
+        {
+          "bytes": 169059,
+          "path": "scatter/matchcellar__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "ea15ae664be638bbda90c88e1a5636d73989dde30e3eeec01b6a5a490ca70b92"
+        },
+        {
+          "bytes": 93274,
+          "path": "scatter/matchcellar__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "e9f5cefe71c2023be286b54bbcbe5fab4caee99d62b16183970dac5382ac496d"
+        },
+        {
+          "bytes": 169750,
+          "path": "scatter/matchcellar__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "6030f7e4b4f1fbafab200a0bf0bfa57d6688f2c7d9e87f7f646cd7a8b3c3ced4"
+        },
+        {
+          "bytes": 93271,
+          "path": "scatter/matchcellar__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "b8c5fbdc527f522a8e2f28a37d09ecb9fac0c2c2042a5d94d2c1c424c6e0e64c"
+        },
+        {
+          "bytes": 167926,
+          "path": "scatter/matchcellar__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "89a709a50bcd0b253415e19f3ddaaf5bdd7620746fca39e21264b4537cbb8eaa"
+        },
+        {
+          "bytes": 93271,
+          "path": "scatter/matchcellar__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "afd7de5be85de9c629119cb12ea7b36d64e577e27e705dba8eba931d359b1fcc"
+        },
+        {
+          "bytes": 169641,
+          "path": "scatter/matchcellar__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "61f2bdd437316d810c2451f14ac46365829d8ba5b25413daa6a8d0c317ff01bf"
+        },
+        {
+          "bytes": 93751,
+          "path": "scatter/matchcellar__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "e474da0fa95ad674133f9b48f923ab89fa1de570d8d0e7050bd78e10c6e4351e"
+        },
+        {
+          "bytes": 167821,
+          "path": "scatter/matchcellar__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "e69f4e1b09d0d4b22397e012fcfacb2c45fd79e3338660bbcf7b60f5d621b264"
+        },
+        {
+          "bytes": 93592,
+          "path": "scatter/matchcellar__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "edaf129eb227c2004b3c2bc61e7bb13228fc7066402da9c6aab5b9bd15e1a7bb"
+        },
+        {
+          "bytes": 168819,
+          "path": "scatter/matchcellar__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "2e234138d524035a8e5859b0d65e7ccddaac1f7765ffe829cf2c71914cde5d19"
+        }
+      ],
+      "inputs": [
+        {
+          "dataset": "majsp",
+          "planning_results": "experiments/RL/majsp/training/planning_results_paper.jsonl",
+          "planning_results_sha256": "1dd16f4274121988ba3689ae99758e2307a0aa30c2a7483585c9ec0ff2343781",
+          "run_count": 246,
+          "run_manifest": "experiments/RL/majsp/training/planning_run_manifest_paper.json",
+          "run_manifest_sha256": "3e1636bca9b97a684c692f85524979cd8b18170855338bda9475ca7cdc540f55",
+          "scope": "training"
+        },
+        {
+          "dataset": "majsp",
+          "planning_results": "experiments/RL/majsp/testing/planning_results_paper.jsonl",
+          "planning_results_sha256": "fa9ee72831ce12ce9f29d8bda95eb56f2159b20e2c03af61ebe44a8cce68b96f",
+          "run_count": 360,
+          "run_manifest": "experiments/RL/majsp/testing/planning_run_manifest_paper.json",
+          "run_manifest_sha256": "e3f6eba2142b806993ba3568af66516981da4248b1a32e346939ecf36a5ba606",
+          "scope": "testing"
+        },
+        {
+          "dataset": "kitting",
+          "planning_results": "experiments/RL/kitting/training/planning_results_paper.jsonl",
+          "planning_results_sha256": "eee4fb71885a571a17f2fad4dcfa12b5e26b8f354bf3f523f34156529cc5aa82",
+          "run_count": 720,
+          "run_manifest": "experiments/RL/kitting/training/planning_run_manifest_paper.json",
+          "run_manifest_sha256": "22e04e5f704ac4513bfc64072ed36a3ab094ad08b4165404937c1b18e224627f",
+          "scope": "training"
+        },
+        {
+          "dataset": "kitting",
+          "planning_results": "experiments/RL/kitting/testing/planning_results_paper.jsonl",
+          "planning_results_sha256": "79b248415148c0802f63c2875358bce512a721617cf8b60e7b21c1fbfd13948f",
+          "run_count": 1496,
+          "run_manifest": "experiments/RL/kitting/testing/planning_run_manifest_paper.json",
+          "run_manifest_sha256": "b909c61434130cd7c4c4203c1b8ebe443daeb18943b8e203f6a189aca5b443b1",
+          "scope": "testing"
+        },
+        {
+          "dataset": "matchcellar",
+          "planning_results": "experiments/RL/matchcellar/training/planning_results_paper.jsonl",
+          "planning_results_sha256": "627c191c56588036e71f3c56a865d435de2a57129b05b34e9aaf6f6c09938e36",
+          "run_count": 756,
+          "run_manifest": "experiments/RL/matchcellar/training/planning_run_manifest_paper.json",
+          "run_manifest_sha256": "bdeba37e3750a677cebcf0a9b00d9ccf9c5ee7156b6c8931e04992fdfb05b093",
+          "scope": "training"
+        },
+        {
+          "dataset": "matchcellar",
+          "planning_results": "experiments/RL/matchcellar/testing/planning_results_paper.jsonl",
+          "planning_results_sha256": "e0fd001ac08a5d874911823aa45d7fe7aad1e3c41d992c18044e5c0b9fd6e341",
+          "run_count": 480,
+          "run_manifest": "experiments/RL/matchcellar/testing/planning_run_manifest_paper.json",
+          "run_manifest_sha256": "0d6695fd319e56ff3c013ac0d8e4eb9c347e8e7ba0f365478e5b13f17ae94a25",
+          "scope": "testing"
+        }
+      ],
+      "planning_table_rows": 6,
+      "result_tag": "paper",
+      "schema_version": 1,
+      "scopes": [
+        "training",
+        "testing"
+      ]
+    },
+    "augmented": {
+      "analysis_tag": "stage-paper-release-augmented",
+      "automata_learning_table_rows": 18,
+      "cactus_plots": [
+        {
+          "comparable_instances": 101,
+          "dataset": "majsp",
+          "decomposed_method": "multi:profile-robot",
+          "heuristic": "hadd",
+          "pdf": "majsp__hadd.pdf",
+          "svg": "majsp__hadd.svg"
+        },
+        {
+          "comparable_instances": 101,
+          "dataset": "majsp",
+          "decomposed_method": "multi:profile-robot",
+          "heuristic": "hff",
+          "pdf": "majsp__hff.pdf",
+          "svg": "majsp__hff.svg"
+        },
+        {
+          "comparable_instances": 247,
+          "dataset": "kitting",
+          "decomposed_method": "multi:profile-robot__kit-int",
+          "heuristic": "hadd",
+          "pdf": "kitting__hadd.pdf",
+          "svg": "kitting__hadd.svg"
+        },
+        {
+          "comparable_instances": 247,
+          "dataset": "kitting",
+          "decomposed_method": "multi:profile-robot__kit-int",
+          "heuristic": "hff",
+          "pdf": "kitting__hff.pdf",
+          "svg": "kitting__hff.svg"
+        },
+        {
+          "comparable_instances": 70,
+          "dataset": "t_plant_watering",
+          "decomposed_method": "multi:profile-agent__pump",
+          "heuristic": "hadd",
+          "pdf": "t_plant_watering__hadd.pdf",
+          "svg": "t_plant_watering__hadd.svg"
+        },
+        {
+          "comparable_instances": 70,
+          "dataset": "t_plant_watering",
+          "decomposed_method": "multi:profile-agent__pump",
+          "heuristic": "hff",
+          "pdf": "t_plant_watering__hff.pdf",
+          "svg": "t_plant_watering__hff.svg"
+        }
+      ],
+      "datasets": [
+        "majsp",
+        "kitting",
+        "t_plant_watering",
+        "matchcellar"
+      ],
+      "experiment_source": "augmented",
+      "generated_files": [
+        {
+          "bytes": 14172,
+          "path": "automata_learning_table.pdf",
+          "sha256": "15cee9f684c33129f605b44c4fdae01728875a27ac6ca12dbfadd1b978dc76e7"
+        },
+        {
+          "bytes": 25232,
+          "path": "cactus/kitting__hadd.pdf",
+          "sha256": "bd70d78417948b35a9036b4327b64f00b780e5241d4287a7fb3df0a55526e0cd"
+        },
+        {
+          "bytes": 14435,
+          "path": "cactus/kitting__hadd.svg",
+          "sha256": "1fea072d3b461a76206d25d7f35285ebb8aeb412efbe752249512d9f2b565f41"
+        },
+        {
+          "bytes": 29335,
+          "path": "cactus/kitting__hff.pdf",
+          "sha256": "f3782d5f8f0426e18148bf96bcd46b2d603f2f99727906bd88efd64288f0154e"
+        },
+        {
+          "bytes": 16489,
+          "path": "cactus/kitting__hff.svg",
+          "sha256": "b0fe0b445b5400fbec73a0db70dbf1f1e4cf860ed5a4816bd3d8e47f5b148dde"
+        },
+        {
+          "bytes": 9133,
+          "path": "cactus/majsp__hadd.pdf",
+          "sha256": "f88dd46eb20616ec3b495b07d5d7264ce5edac1033097c575521ae4669ac7b38"
+        },
+        {
+          "bytes": 6425,
+          "path": "cactus/majsp__hadd.svg",
+          "sha256": "01ceb73118faa1560a6115f4a6f0f8ba22a1098cea32d3b6c0eaf5b06f5b5ce3"
+        },
+        {
+          "bytes": 9240,
+          "path": "cactus/majsp__hff.pdf",
+          "sha256": "f6e0f3d01ef977e02e8fea990e951a412aa581ee7f449ad6ce674791879e269b"
+        },
+        {
+          "bytes": 6484,
+          "path": "cactus/majsp__hff.svg",
+          "sha256": "9c78efb02aac41701d9ffbc91db42515d100393866acf8d9d2ffaa8460d30c68"
+        },
+        {
+          "bytes": 6575,
+          "path": "cactus/t_plant_watering__hadd.pdf",
+          "sha256": "aa7fe57467ef7093d282e6148e284d81842348f5ee430982150556ed8609ead1"
+        },
+        {
+          "bytes": 4963,
+          "path": "cactus/t_plant_watering__hadd.svg",
+          "sha256": "8b74e78910b9d1c1d05db703e1314a7a7341ef569a7e11a12fe57974179dcc91"
+        },
+        {
+          "bytes": 3406,
+          "path": "cactus/t_plant_watering__hff.pdf",
+          "sha256": "cea79698fe6dd89b559309c568c76b8be3e1e6539e49939363997dfe2d330e0a"
+        },
+        {
+          "bytes": 3379,
+          "path": "cactus/t_plant_watering__hff.svg",
+          "sha256": "855a137f23297afa7f79f4ca20ca4816d3d8c84e0a0d60a6d5bd94329b56a471"
+        },
+        {
+          "bytes": 5234,
+          "path": "planning_table.pdf",
+          "sha256": "7a9dd1a895ddbaa4528dade73fc05a3ff82954f2be1f0d933ad9ba0a076849b2"
+        },
+        {
+          "bytes": 257627,
+          "path": "scatter/kitting__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "7cdb0eefa42fc3ca543202e900170f51d71988b8366e630fb2247f589a6676e4"
+        },
+        {
+          "bytes": 489560,
+          "path": "scatter/kitting__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "20c3cd395d13c2f1246c77054056fd3dfeb8a11d3ede3c72defb80d696949be0"
+        },
+        {
+          "bytes": 257627,
+          "path": "scatter/kitting__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "07ee89d2a656aa9e4c69d576f5ddd4e017260ef42fde9adecf5190dc0f11c7ad"
+        },
+        {
+          "bytes": 494932,
+          "path": "scatter/kitting__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "99f08c4a873a81b596ec68d990107187f327fd4f0ee3fa0bc4ca5667551d6b10"
+        },
+        {
+          "bytes": 256992,
+          "path": "scatter/kitting__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "25d4ccab44eccb10d06d80b3f2287372733a7d1ea7a8cbea92f3f801e88c329d"
+        },
+        {
+          "bytes": 485529,
+          "path": "scatter/kitting__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "44733978715051eed744538209000b55d6dd85040aaf272df53b805aed99da71"
+        },
+        {
+          "bytes": 256991,
+          "path": "scatter/kitting__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "835836cfa5416fdf270a9bcf21027d37fc64b5cefabb287eb843b4dfb9bc93a1"
+        },
+        {
+          "bytes": 489053,
+          "path": "scatter/kitting__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "2a28e5addc530f6981468941ff6991396cad84f99af079f5d06b9121e4ecfbdd"
+        },
+        {
+          "bytes": 257627,
+          "path": "scatter/kitting__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "8edc4cde6032468049c9defbbe4a5dc412fe32f3cdc6f639eb882a97f2a2fc8a"
+        },
+        {
+          "bytes": 485597,
+          "path": "scatter/kitting__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "03d4e6dd68b1733be85bbba4f4888fc73cf37acfb51de138d83c2a4235933bd7"
+        },
+        {
+          "bytes": 257626,
+          "path": "scatter/kitting__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "3d72279ab16a29e426dd677810244096712ea770df6f99ecf4bd8e19d2b58ea9"
+        },
+        {
+          "bytes": 489269,
+          "path": "scatter/kitting__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "e31f399d05eac4b9083b2db66dec9e56681bd9dca3ab6d8020f5bfab7fe25417"
+        },
+        {
+          "bytes": 18448,
+          "path": "scatter/majsp__scatter_expanded_states_hadd_decomposed_vs_monolithic.pdf",
+          "sha256": "8097ed13c3bee3c7496e5ad2de313ba853ca8dc81ce905d3ddf68969c6e47cf3"
+        },
+        {
+          "bytes": 37713,
+          "path": "scatter/majsp__scatter_expanded_states_hadd_decomposed_vs_monolithic.svg",
+          "sha256": "e49103bd7dca555f23d2816ef5be30b8e3e4c98141fb95ac342f2a81d5620f83"
+        },
+        {
+          "bytes": 45174,
+          "path": "scatter/majsp__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "8445ea0998787e966d318207f0bfe8d3173d7b64c046b8024498a7cc1cc91942"
+        },
+        {
+          "bytes": 60512,
+          "path": "scatter/majsp__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "96e3740b2b9020f6b70bf2a5bf211a726c5d9509bf0672952100c89ff46a2645"
+        },
+        {
+          "bytes": 18447,
+          "path": "scatter/majsp__scatter_expanded_states_hff_decomposed_vs_monolithic.pdf",
+          "sha256": "6340c5cf838feec669b9e9c83a0acc2fc132fae9a22316bdd015afd6a0186445"
+        },
+        {
+          "bytes": 37247,
+          "path": "scatter/majsp__scatter_expanded_states_hff_decomposed_vs_monolithic.svg",
+          "sha256": "6e6898efb3473b597472a31bb3ff292e244e0b6476614d61d806dcc75d7f767e"
+        },
+        {
+          "bytes": 45331,
+          "path": "scatter/majsp__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "648d0b70a04883122eea7f0979e207663157ebb7207344a1f44f01aaa8ac6637"
+        },
+        {
+          "bytes": 60485,
+          "path": "scatter/majsp__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "e04acee4ba7834787f02c49529556ea2137556cf2e3cd2d0b855df7f446ff103"
+        },
+        {
+          "bytes": 18128,
+          "path": "scatter/majsp__scatter_plan_length_hadd_decomposed_vs_monolithic.pdf",
+          "sha256": "ae4bf3fc742dd2205e6315ceb67949a2c8eea3392becedadd0ad8595f2abf067"
+        },
+        {
+          "bytes": 37341,
+          "path": "scatter/majsp__scatter_plan_length_hadd_decomposed_vs_monolithic.svg",
+          "sha256": "c1b62feb8935defaa6d36d2fdc0df0ebdd293d4921148ba5d6815b5b576e0fe3"
+        },
+        {
+          "bytes": 44854,
+          "path": "scatter/majsp__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "3d2045f9341bc4ff0451ce975642825f0991703b979e33ce595704332a4a8890"
+        },
+        {
+          "bytes": 60122,
+          "path": "scatter/majsp__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "e8542d03fbbb3ed736d910e67c3e2054a3ecf3d93d86918b32800db46e4f31d7"
+        },
+        {
+          "bytes": 18127,
+          "path": "scatter/majsp__scatter_plan_length_hff_decomposed_vs_monolithic.pdf",
+          "sha256": "f8918d2e1dad7f5494f9aefab167e57463fa003e0d236fdf30b9647cc71a86b0"
+        },
+        {
+          "bytes": 36942,
+          "path": "scatter/majsp__scatter_plan_length_hff_decomposed_vs_monolithic.svg",
+          "sha256": "0f83180fd7d47cde110f30f1facf2875233b0e3a21eab76e1fd9a5737f361216"
+        },
+        {
+          "bytes": 44853,
+          "path": "scatter/majsp__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "aa6b3f7866233c20693ae61b659fbb6089c94fd70edc59730ef18697f2a08624"
+        },
+        {
+          "bytes": 59992,
+          "path": "scatter/majsp__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "0a69e228b5f212c726c9405ea818949451206b1bc2af4517dff9ed0089708c42"
+        },
+        {
+          "bytes": 18447,
+          "path": "scatter/majsp__scatter_time_taken_hadd_decomposed_vs_monolithic.pdf",
+          "sha256": "33dd10da2a0c046b07d7759335ee24dac73356e9cb817d45a7a64774682c00fa"
+        },
+        {
+          "bytes": 37539,
+          "path": "scatter/majsp__scatter_time_taken_hadd_decomposed_vs_monolithic.svg",
+          "sha256": "f3656ca8ffc08f7494e6cb9456f26e3434041e177ff3df7f63dda18f1acdf0c5"
+        },
+        {
+          "bytes": 45173,
+          "path": "scatter/majsp__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "99bcf32ed1c0ac1279f4a33b72f884063fc91bb7a83f5dc3204a94f2a953efd1"
+        },
+        {
+          "bytes": 60276,
+          "path": "scatter/majsp__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "9476e7cd84dd577c54b274f1d8ff46c981017b50ccffdf9641cb878655fd8726"
+        },
+        {
+          "bytes": 18446,
+          "path": "scatter/majsp__scatter_time_taken_hff_decomposed_vs_monolithic.pdf",
+          "sha256": "f1fb6c567d653368fac7b2c8b22ee1449c42ce8f1d08818c56187749a284ee1b"
+        },
+        {
+          "bytes": 37126,
+          "path": "scatter/majsp__scatter_time_taken_hff_decomposed_vs_monolithic.svg",
+          "sha256": "3dcc9f9207a92710766c518a378374c260f31692c60f41c05c0d5b6a888828f3"
+        },
+        {
+          "bytes": 45172,
+          "path": "scatter/majsp__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "acffdc9672936ad43e35d500dce8144f122a469f1ee8a0220b49def4eb29ea04"
+        },
+        {
+          "bytes": 60114,
+          "path": "scatter/majsp__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "d9f0609cd326d528e1689248ab101a8e0367370d503a745cd98b0659b8eeeec9"
+        },
+        {
+          "bytes": 3099,
+          "path": "scatter/matchcellar__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "d946b17d38342c82f79e1f0a0a96416e4238a59dc3713091e08ce5c54fcfaf17"
+        },
+        {
+          "bytes": 2953,
+          "path": "scatter/matchcellar__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "59d918d61179aaa765c8b9c003c5f0f173ff881c740b49db47ea05e6e0edb778"
+        },
+        {
+          "bytes": 3098,
+          "path": "scatter/matchcellar__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "c48dac37752288abef8943f90a630e15b485087244fef96e1cbc06cc1da6c998"
+        },
+        {
+          "bytes": 2952,
+          "path": "scatter/matchcellar__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "2f11972b19bc1633f14231bb8377047de6376fa91cc7cf23b23ee9608d13f2e4"
+        },
+        {
+          "bytes": 3095,
+          "path": "scatter/matchcellar__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "4f0291e6331d15331204cc04e26c7aaacc63a844ea7f6bc943b32fa7261dd89b"
+        },
+        {
+          "bytes": 2949,
+          "path": "scatter/matchcellar__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "47d8980d35c2b338cc2ef5666f5131b9caa7eaafd8a97cc743404a8fa999bd04"
+        },
+        {
+          "bytes": 3095,
+          "path": "scatter/matchcellar__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "471ed7905d2c3d2f9fc20f084b90de6653152f3206a9d6327b5ee5ab45f7f692"
+        },
+        {
+          "bytes": 2948,
+          "path": "scatter/matchcellar__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "f55bc7bc1545357a350d078db4b942bdfc3af80d34ddcfb74ef2ff776e630b3d"
+        },
+        {
+          "bytes": 3095,
+          "path": "scatter/matchcellar__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "118d3a1e5dec4af50938d9c771d5660342948c1c746484214735687fe899602d"
+        },
+        {
+          "bytes": 2948,
+          "path": "scatter/matchcellar__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "2668c30a12a2e63818378bdd1c27c3443c36bc8b3d6329a20e0be46356642119"
+        },
+        {
+          "bytes": 3094,
+          "path": "scatter/matchcellar__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "f00c18368ef82ef620b7f787035eba28a1f29c74de94650ef5b2ae412e0beebf"
+        },
+        {
+          "bytes": 2947,
+          "path": "scatter/matchcellar__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "2ef175987bb4aae4658bcf7439e7705b78a92e03fef33d9d413ebfbbfafd22c4"
+        },
+        {
+          "bytes": 64390,
+          "path": "scatter/t_plant_watering__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "d112e9777372cabf8b7b7137e79f1dc57e98b0e99b7a516aa7f2817192385359"
+        },
+        {
+          "bytes": 113325,
+          "path": "scatter/t_plant_watering__scatter_expanded_states_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "352246a2ef5886c41a71af3a2ddc4ad94d51c91c1581f5e0d8343ae0b1c6d605"
+        },
+        {
+          "bytes": 64246,
+          "path": "scatter/t_plant_watering__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "4803bd48595a0402ebc2019ccd1d78822c756931e6b6bc7f6fda5a29abdc907f"
+        },
+        {
+          "bytes": 110111,
+          "path": "scatter/t_plant_watering__scatter_expanded_states_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "d9523460d792fdcbf21641daafed8040dbaf5c373ead186557549c161c365a5f"
+        },
+        {
+          "bytes": 64243,
+          "path": "scatter/t_plant_watering__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "31d6fd3d772118fba64f337fa4293cf8359625406ef2ce5340ef9fbddde1af82"
+        },
+        {
+          "bytes": 112562,
+          "path": "scatter/t_plant_watering__scatter_plan_length_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "e4a5e350bd52587a7a2df6bf34649b4c25e0f63c0aa9f473133ac201989b3d54"
+        },
+        {
+          "bytes": 64242,
+          "path": "scatter/t_plant_watering__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "1dde5e06fd194165159b231de4461a2b22abf4c70dcd7c94929f09f4020522e0"
+        },
+        {
+          "bytes": 110107,
+          "path": "scatter/t_plant_watering__scatter_plan_length_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "7c88aa7788ee07d8f18d1cce3319090e30f9f61930490478281cccf4acd3accf"
+        },
+        {
+          "bytes": 64560,
+          "path": "scatter/t_plant_watering__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "5249c0dfef6d554d1f1b19897a8b9df7132e4786bbb97d1394be3d992543823e"
+        },
+        {
+          "bytes": 112846,
+          "path": "scatter/t_plant_watering__scatter_time_taken_hadd_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "d2c3922f4f9183bd44575f208f3aa87bca5c38090eea0f799bae97936a1835e1"
+        },
+        {
+          "bytes": 64241,
+          "path": "scatter/t_plant_watering__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.pdf",
+          "sha256": "e39a85b5572a912ed0de99f669ef3f3c1c1281dd9348513078ed8d9547ae69df"
+        },
+        {
+          "bytes": 110106,
+          "path": "scatter/t_plant_watering__scatter_time_taken_hff_monolithic_decomposed_vs_baseline.svg",
+          "sha256": "59683ca67d35ceeb2439ac05f99d92ae50a7f05901413ae9110c57f20db994c1"
+        }
+      ],
+      "inputs": [
+        {
+          "dataset": "majsp",
+          "planning_results": "experiments/augmented/majsp/training/planning_results_paper.jsonl",
+          "planning_results_sha256": "893f45b03b03d5db6e55dd9df5146868228b43ccb546a77edc1a895b16c20726",
+          "run_count": 246,
+          "run_manifest": "experiments/augmented/majsp/training/planning_run_manifest_paper.json",
+          "run_manifest_sha256": "cd5555d6902fd70b80e64ce0c8028604eef043addf40370a6eb15e73d6ea219d",
+          "scope": "training"
+        },
+        {
+          "dataset": "majsp",
+          "planning_results": "experiments/augmented/majsp/testing/planning_results_paper.jsonl",
+          "planning_results_sha256": "20a6208b4c1733b84fca660d86113c4287b5cf0a2886def0279fbbc54bbc58db",
+          "run_count": 360,
+          "run_manifest": "experiments/augmented/majsp/testing/planning_run_manifest_paper.json",
+          "run_manifest_sha256": "a981cfa81e032b776057e557878ba6ce41664d14950f21d2020a897ae99d850e",
+          "scope": "testing"
+        },
+        {
+          "dataset": "kitting",
+          "planning_results": "experiments/augmented/kitting/training/planning_results_paper.jsonl",
+          "planning_results_sha256": "9e6adf2cda6a6cd8691d5b3c6e18aea8d3b44f7e18537134e76dd827bc3c7a4b",
+          "run_count": 840,
+          "run_manifest": "experiments/augmented/kitting/training/planning_run_manifest_paper.json",
+          "run_manifest_sha256": "5a2f301af4cfd22bb8a03bb0ed4bd20648714b03516072a6e4d7ebf7c234236b",
+          "scope": "training"
+        },
+        {
+          "dataset": "kitting",
+          "planning_results": "experiments/augmented/kitting/testing/planning_results_paper.jsonl",
+          "planning_results_sha256": "e9c24bdbb97c7c5ed15c6a51958f18c7cf67c6af4d6730437e16616e1263b4df",
+          "run_count": 2618,
+          "run_manifest": "experiments/augmented/kitting/testing/planning_run_manifest_paper.json",
+          "run_manifest_sha256": "da469daead3c23f5dfece6fef5f46d23171384747914210048be929350e4415e",
+          "scope": "testing"
+        },
+        {
+          "dataset": "t_plant_watering",
+          "planning_results": "experiments/augmented/t_plant_watering/training/planning_results_paper.jsonl",
+          "planning_results_sha256": "35e6837df7339d9277d3b64751d2060fd03c54344efa4136f949d77d02265c45",
+          "run_count": 264,
+          "run_manifest": "experiments/augmented/t_plant_watering/training/planning_run_manifest_paper.json",
+          "run_manifest_sha256": "2ce285e6d3a86f8ac20b429b21d047235581ff609170f9c4afbf405bb81a2e3e",
+          "scope": "training"
+        },
+        {
+          "dataset": "t_plant_watering",
+          "planning_results": "experiments/augmented/t_plant_watering/testing/planning_results_paper.jsonl",
+          "planning_results_sha256": "d7975f2644b8b71e4bf5be73ffd9d930f176d895807dcc46902e611a7629094f",
+          "run_count": 576,
+          "run_manifest": "experiments/augmented/t_plant_watering/testing/planning_run_manifest_paper.json",
+          "run_manifest_sha256": "f96ef3984aa91db1c50d63f56ea85e646024c8692793c3434623e062c8d6e9d4",
+          "scope": "testing"
+        },
+        {
+          "dataset": "matchcellar",
+          "planning_results": "experiments/augmented/matchcellar/training/planning_results_paper.jsonl",
+          "planning_results_sha256": "013526273e8d1630f2d21269e5513fe1105489fca9bf6ee5916176cf1f11e1d7",
+          "run_count": 378,
+          "run_manifest": "experiments/augmented/matchcellar/training/planning_run_manifest_paper.json",
+          "run_manifest_sha256": "c669c9e3f92ca361e59e9a238ac40c159c96c3d6c7250f6fe89ac2aa3af04dc3",
+          "scope": "training"
+        },
+        {
+          "dataset": "matchcellar",
+          "planning_results": "experiments/augmented/matchcellar/testing/planning_results_paper.jsonl",
+          "planning_results_sha256": "efb619caa67ac251dcb0e276a9a744a6b25dc82debcfab67bfb6215efd78a3f5",
+          "run_count": 240,
+          "run_manifest": "experiments/augmented/matchcellar/testing/planning_run_manifest_paper.json",
+          "run_manifest_sha256": "a4e56a348d0c1328e4302c64a17a95c1893c2d41cbe45aec8e813a4992f47e33",
+          "scope": "testing"
+        }
+      ],
+      "planning_table_rows": 8,
+      "result_tag": "paper",
+      "schema_version": 1,
+      "scopes": [
+        "training",
+        "testing"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rltool"
+version = "0.1.0"
+description = "RL Tool for Synthesis of Search Heuristics for Temporal Planning"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "jsonargparse",
+    "torch",
+    "unified-planning",
+    "tqdm",
+    "pandas"
+]
+
+[tool.setuptools.packages.find]
+include = ["rltool*"]

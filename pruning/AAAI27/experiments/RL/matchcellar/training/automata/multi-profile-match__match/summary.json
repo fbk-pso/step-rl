@@ -1,0 +1,199 @@
+{
+  "source_csv": "experiments/RL/matchcellar/training/traces.csv",
+  "source_domain": "experiments/RL/matchcellar/training/domain.anml",
+  "source_config": "experiments/RL/matchcellar/training/configurations.json",
+  "conversion_target": "multi-automata",
+  "drop_wildcards": true,
+  "include_positive_prefixes": true,
+  "positive_prefixes_added_after_abstraction": true,
+  "abstract_other_objects": true,
+  "goal_prefixes_included": false,
+  "init_prefixes_included": false,
+  "compact_init_prefixes": false,
+  "drop_negative_init_predicates": false,
+  "profile_selectors": [],
+  "explicit_profiles": [
+    "match,match"
+  ],
+  "profile_set": "match__match",
+  "profile_config_digest": "c79dbce17cdd6757edc0e468e9004ea33b2049ba8f02d18dc3c8896dbb716a0e",
+  "profile_features": [],
+  "integer_profiles_enabled": false,
+  "const_actions_enabled": false,
+  "selected_profiles": [
+    [
+      "match",
+      "match"
+    ]
+  ],
+  "rpni_algorithm": "gsm",
+  "negative_refinement": "none",
+  "positive_trace_relaxation": 0.0,
+  "keep_all_positive_traces": false,
+  "negative_trace_sampling_limit": null,
+  "dataset_sampling": null,
+  "rl_positive_row_count_raw": 57511,
+  "rl_positive_unique_count_raw": 12585,
+  "rl_positive_unique_count_used": 12585,
+  "rl_positive_unique_count_dropped_due_to_length": 0,
+  "rl_positive_problem_count": 192,
+  "planner_trace_row_count_raw": 0,
+  "planner_trace_unique_count_raw": 0,
+  "planner_trace_unique_count_used": 0,
+  "planner_trace_unique_count_dropped_due_to_length": 0,
+  "planner_trace_problem_count": 0,
+  "combined_positive_unique_count_used_before_prefixes": 12585,
+  "problems_with_planner_trace_override": 0,
+  "signature": {
+    "action_parameter_types": {
+      "light_match": [
+        "match"
+      ],
+      "mend_fuse": [
+        "fuse"
+      ]
+    },
+    "object_type_by_name": {
+      "m1": "match",
+      "m2": "match",
+      "m3": "match",
+      "m4": "match",
+      "m5": "match",
+      "m6": "match",
+      "m7": "match",
+      "m8": "match",
+      "m9": "match",
+      "m10": "match",
+      "m11": "match",
+      "m12": "match",
+      "m13": "match",
+      "m14": "match",
+      "m15": "match",
+      "m16": "match",
+      "m17": "match",
+      "m18": "match",
+      "m19": "match",
+      "m20": "match",
+      "m21": "match",
+      "m22": "match",
+      "m23": "match",
+      "m24": "match",
+      "m25": "match",
+      "m26": "match",
+      "m27": "match",
+      "m28": "match",
+      "m29": "match",
+      "m30": "match",
+      "f1": "fuse",
+      "f2": "fuse",
+      "f3": "fuse",
+      "f4": "fuse",
+      "f5": "fuse",
+      "f6": "fuse",
+      "f7": "fuse",
+      "f8": "fuse",
+      "f9": "fuse",
+      "f10": "fuse",
+      "f11": "fuse",
+      "f12": "fuse",
+      "f13": "fuse",
+      "f14": "fuse",
+      "f15": "fuse",
+      "f16": "fuse",
+      "f17": "fuse",
+      "f18": "fuse",
+      "f19": "fuse",
+      "f20": "fuse",
+      "f21": "fuse",
+      "f22": "fuse",
+      "f23": "fuse",
+      "f24": "fuse",
+      "f25": "fuse",
+      "f26": "fuse",
+      "f27": "fuse",
+      "f28": "fuse",
+      "f29": "fuse",
+      "f30": "fuse"
+    },
+    "placeholders_by_type": {
+      "match": "m",
+      "fuse": "f"
+    },
+    "profile_selectors": [],
+    "explicit_profiles": [
+      "match,match"
+    ],
+    "profile_set": "match__match",
+    "profile_config_digest": "c79dbce17cdd6757edc0e468e9004ea33b2049ba8f02d18dc3c8896dbb716a0e",
+    "profile_features": [],
+    "integer_profiles_enabled": false,
+    "const_actions_enabled": false,
+    "selected_profiles": [
+      [
+        "match",
+        "match"
+      ]
+    ],
+    "drop_wildcards": true,
+    "abstract_other_objects": true,
+    "include_positive_prefixes": true,
+    "compact_init_prefixes": false,
+    "drop_negative_init_predicates": false,
+    "positive_trace_relaxation": 0.0,
+    "keep_all_positive_traces": false,
+    "negative_trace_sampling_limit": null
+  },
+  "automata": {
+    "match__match": {
+      "abstract_csv": "match__match/abstracted.csv",
+      "metadata_json": "match__match/automaton.metadata.json",
+      "dot_path": "match__match/automaton.dot",
+      "placeholder": "m1",
+      "profile_types": [
+        "match",
+        "match"
+      ],
+      "slot_placeholders": [
+        "m1",
+        "m2"
+      ],
+      "positive_count": 20,
+      "negative_count": 9,
+      "distinct_token_count": 2,
+      "pta_state_count": 29,
+      "pta_transition_count": 28,
+      "state_count": 8,
+      "transition_count": 16,
+      "signature": {
+        "focus_type": "match__match",
+        "focus_profile": [
+          "match",
+          "match"
+        ],
+        "placeholder": "m1",
+        "slot_placeholders": [
+          "m1",
+          "m2"
+        ],
+        "action_parameter_types": {
+          "light_match": [
+            "match"
+          ],
+          "mend_fuse": [
+            "fuse"
+          ]
+        },
+        "placeholders_by_type": {
+          "match": "m",
+          "fuse": "f"
+        },
+        "drop_wildcards": true,
+        "abstract_other_objects": true,
+        "const_actions_enabled": false,
+        "goal_prefixes_included": false,
+        "init_prefixes_included": false,
+        "include_positive_prefixes": true
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "format": "automaton_metadata/v1",
+  "metadata": {
+    "positive_count": 8970,
+    "negative_count": 9765,
+    "distinct_token_count": 5,
+    "source_csv": "experiments/augmented/majsp/training/traces.csv",
+    "source_domain": "experiments/augmented/majsp/training/domain.anml",
+    "source_config": "experiments/augmented/majsp/training/configurations.json",
+    "conversion_target": "multi-automata",
+    "focus_type": "robot",
+    "focus_profile": [
+      "robot"
+    ],
+    "placeholder": "r",
+    "slot_placeholders": [
+      "r"
+    ],
+    "drop_wildcards": true,
+    "abstract_other_objects": true,
+    "include_positive_prefixes": true,
+    "negative_refinement": "none",
+    "signature": {
+      "focus_type": "robot",
+      "focus_profile": [
+        "robot"
+      ],
+      "placeholder": "r",
+      "slot_placeholders": [
+        "r"
+      ],
+      "action_parameter_types": {
+        "move": [
+          "robot",
+          "position"
+        ],
+        "load_at_depot": [
+          "robot",
+          "pallet"
+        ],
+        "unload_at_depot": [
+          "robot"
+        ],
+        "make_treatment": [
+          "robot",
+          "pallet",
+          "position"
+        ],
+        "load": [
+          "robot",
+          "pallet",
+          "position"
+        ]
+      },
+      "placeholders_by_type": {
+        "position": "p",
+        "pallet": "b",
+        "robot": "r"
+      },
+      "drop_wildcards": true,
+      "abstract_other_objects": true,
+      "const_actions_enabled": false,
+      "goal_prefixes_included": false,
+      "init_prefixes_included": false,
+      "include_positive_prefixes": true
+    },
+    "conflicting_abstract_trace_count": 234,
+    "dropped_negative_trace_count": 234,
+    "positive_full_trace_count": 9765,
+    "positive_example_count": 9765,
+    "state_prefixes_protected": false,
+    "acceptance_flipped": true
+  }
+}

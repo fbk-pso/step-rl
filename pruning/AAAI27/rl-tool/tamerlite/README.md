@@ -1,0 +1,110 @@
+# TamerLite
+
+**TamerLite** is a heuristic search-based temporal planner designed to address planning problems with rich temporal dynamics. It is capable of handling *Intermediate Conditions and Effects* (ICE), allowing it to model actions that have requirements and consequences not only at their start or end, but also at intermediate points during their execution. This makes TamerLite suitable for complex real-world scenarios where temporal expressiveness is crucial.
+
+
+## Installation
+
+TamerLite is not currently available on PyPI and must be installed from source.
+It includes a core module written in Rust (under the `rustamer` and `rustamer-base` directories), which must be compiled using [Maturin](https://github.com/PyO3/maturin) before installing the package.
+
+### Prerequisites
+
+Make sure the following tools are installed:
+
+- Python 3.10+
+- Rust toolchain (only needed if building the Rust extension from source)
+- Maturin (`pip install maturin`, only needed if building from source)
+
+### Installation steps
+
+From the root of this `tamerlite` directory:
+
+1. Build and install the Rust extension:
+   ```bash
+   pip install rustamer/
+   ```
+
+2. Install the remaining Python code:
+   ```bash
+   pip install .
+   ```
+
+## Usage
+
+TamerLite is fully integrated with the [Unified Planning](https://github.com/aiplan4eu/unified-planning) framework. You must register the planner engines with the Unified Planning environment:
+
+```python
+from unified_planning.shortcuts import *
+
+# Register TamerLite engine
+env = get_environment()
+env.factory.add_engine("tamerlite", "tamerlite.engine", "TamerLite")
+
+# Define your temporal planning problem
+problem = ...
+
+# Solve with TamerLite
+with OneshotPlanner(name="tamerlite") as planner:
+   result = planner.solve(problem)
+   print(result.plan)
+```
+
+## Parameters
+
+TamerLite supports configurable search strategies via structured parameter classes.
+The main options are `SearchParams` for defining a single search configuration, and `MultiqueueParams` for combining multiple strategies.
+
+### `SearchParams`
+
+Defines parameters for a single search strategy.
+
+| Field                      | Type              | Description                                                                 |
+|----------------------------|-------------------|-----------------------------------------------------------------------------|
+| `search`                   | `Optional[str]`   | The search algorithm to use. Supported values: `"astar"`, `"wastar"`, `"gbfs"`, `"bfs"`, `"dfs"`, `"ehs"`. Default: `"wastar"`. |
+| `heuristic`                | `Optional[str]`   | The heuristic function to use. Supported values: `"hff"`, `"hadd"`, `"hmax"`, `"hmax_explicit"`, `"blind"`, `"custom"`. Default: `"hff"`. |
+| `weight`                   | `Optional[float]` | A numeric value between 0 and 1 used by weighted search variants like `wastar`. Default: `0.8`. |
+| `internal_heuristic_cache` | `Optional[bool]`  | Enables internal caching within the heuristic if set to `True`. Default: `True`. |
+
+---
+
+### `MultiqueueParams`
+
+Defines a multi-queue search strategy composed of multiple `SearchParams`.
+
+| Field     | Type                    | Description                                           |
+|-----------|-------------------------|-------------------------------------------------------|
+| `queues`  | `List[SearchParams]`    | A list of independent search configurations. The `search` field is ignored in this case. |
+
+---
+
+### Example
+
+```python
+params = SearchParams(
+   search="wastar",
+   heuristic="hadd",
+   weight=0.8
+)
+
+with OneshotPlanner(name="tamerlite", params={"search": params}) as planner:
+   result = planner.solve(problem)
+   print(result.plan)
+```
+
+Or using multiple queues:
+
+```python
+multi_params = MultiqueueParams(queues=[
+   SearchParams(heuristic="hadd", weight=0.8),
+   SearchParams(heuristic="hmax", weight=0.5)
+])
+
+with OneshotPlanner(name="tamerlite", params={"search": multi_params}) as planner:
+   result = planner.solve(problem)
+   print(result.plan)
+```
+
+## References
+
+TamerLite is based on prior published research on temporal planning with intermediate conditions and effects (AAAI 2020).

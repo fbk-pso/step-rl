@@ -1,0 +1,61 @@
+{
+  "abstract_other_objects": true,
+  "automaton_type": "multi-automata",
+  "base_method": "multi",
+  "combined_positive_unique_count_used_before_prefixes": 2183,
+  "dataset_sampling": null,
+  "explicit_profiles": [
+    "agent"
+  ],
+  "flip_acceptance": true,
+  "focus_type_count": 1,
+  "include_positive_prefixes": true,
+  "integer_profiles_enabled": false,
+  "keep_all_positive_traces": false,
+  "method": "multi-profile-agent",
+  "method_kind": "multi_dfa",
+  "negative_refinement": "none",
+  "negative_trace_sampling_limit": null,
+  "per_type_pta_state_count": {
+    "agent": 12363
+  },
+  "per_type_pta_transition_count": {
+    "agent": 12362
+  },
+  "per_type_state_count": {
+    "agent": 27
+  },
+  "per_type_transition_count": {
+    "agent": 226
+  },
+  "planner_trace_problem_count": 0,
+  "planner_trace_row_count_raw": 0,
+  "planner_trace_unique_count_dropped_due_to_length": 0,
+  "planner_trace_unique_count_raw": 0,
+  "planner_trace_unique_count_used": 0,
+  "positive_trace_relaxation": 0.0,
+  "problems_with_planner_trace_override": 0,
+  "profile_config_digest": "409740d8519d36085648c97860744daeb5159fb9ad18f1ab132662111f7c3661",
+  "profile_features": [],
+  "profile_selectors": [],
+  "profile_set": "agent",
+  "rl_positive_problem_count": 59,
+  "rl_positive_row_count_raw": 2756,
+  "rl_positive_unique_count_dropped_due_to_length": 573,
+  "rl_positive_unique_count_raw": 2756,
+  "rl_positive_unique_count_used": 2183,
+  "rpni_algorithm": "gsm",
+  "selected_profiles": [
+    [
+      "agent"
+    ]
+  ],
+  "source_config": "experiments/augmented/t_plant_watering/training/configurations.json",
+  "source_csv": "experiments/augmented/t_plant_watering/training/traces.csv",
+  "source_domain": "experiments/augmented/t_plant_watering/training/domain.anml",
+  "summary_path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-agent/summary.json",
+  "time_to_learn_seconds": 209.81684972112998,
+  "total_state_count": 27,
+  "total_transition_count": 226,
+  "training_wall_clock_seconds": 209.81684972112998
+}

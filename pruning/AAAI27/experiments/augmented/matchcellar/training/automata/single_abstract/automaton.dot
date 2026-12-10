@@ -1,0 +1,19 @@
+digraph automaton {
+s0 [label="s0"];
+s1 [label="s1"];
+s2 [label="s2"];
+s3 [label="s3", shape=doublecircle];
+s4 [label="s4"];
+s0 -> s1 [label="light_match"];
+s0 -> s1 [label="mend_fuse"];
+s1 -> s2 [label="mend_fuse"];
+s1 -> s3 [label="light_match"];
+s2 -> s4 [label="mend_fuse"];
+s2 -> s3 [label="light_match"];
+s3 -> s3 [label="light_match"];
+s3 -> s3 [label="mend_fuse"];
+s4 -> s3 [label="mend_fuse"];
+s4 -> s0 [label="light_match"];
+__start0 [shape=none, label=""];
+__start0 -> s0 [label=""];
+}

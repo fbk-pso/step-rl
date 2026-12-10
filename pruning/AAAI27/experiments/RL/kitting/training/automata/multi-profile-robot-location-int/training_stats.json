@@ -1,0 +1,77 @@
+{
+  "abstract_other_objects": true,
+  "automaton_type": "multi-automata",
+  "base_method": "multi",
+  "combined_positive_unique_count_used_before_prefixes": 747,
+  "dataset_sampling": null,
+  "explicit_profiles": [
+    "robot",
+    "location",
+    "integer"
+  ],
+  "flip_acceptance": true,
+  "focus_type_count": 3,
+  "include_positive_prefixes": true,
+  "integer_profiles_enabled": true,
+  "keep_all_positive_traces": false,
+  "method": "multi-profile-robot-location-int",
+  "method_kind": "multi_dfa",
+  "negative_refinement": "none",
+  "negative_trace_sampling_limit": null,
+  "per_type_pta_state_count": {
+    "integer": 1646,
+    "location": 8442,
+    "robot": 637
+  },
+  "per_type_pta_transition_count": {
+    "integer": 1645,
+    "location": 8441,
+    "robot": 636
+  },
+  "per_type_state_count": {
+    "integer": 18,
+    "location": 40,
+    "robot": 32
+  },
+  "per_type_transition_count": {
+    "integer": 46,
+    "location": 116,
+    "robot": 76
+  },
+  "planner_trace_problem_count": 0,
+  "planner_trace_row_count_raw": 0,
+  "planner_trace_unique_count_dropped_due_to_length": 0,
+  "planner_trace_unique_count_raw": 0,
+  "planner_trace_unique_count_used": 0,
+  "positive_trace_relaxation": 0.0,
+  "problems_with_planner_trace_override": 0,
+  "profile_config_digest": "9ea6a6fd2eae5f28fd85a74da4a505bfc047938aa9b770ed57ea991f711151f6",
+  "profile_features": [],
+  "profile_selectors": [],
+  "profile_set": "robot-location-int",
+  "rl_positive_problem_count": 182,
+  "rl_positive_row_count_raw": 50491,
+  "rl_positive_unique_count_dropped_due_to_length": 21303,
+  "rl_positive_unique_count_raw": 22050,
+  "rl_positive_unique_count_used": 747,
+  "rpni_algorithm": "gsm",
+  "selected_profiles": [
+    [
+      "robot"
+    ],
+    [
+      "location"
+    ],
+    [
+      "integer"
+    ]
+  ],
+  "source_config": "experiments/RL/kitting/training/configurations.json",
+  "source_csv": "experiments/RL/kitting/training/traces.csv",
+  "source_domain": "experiments/RL/kitting/training/domain.anml",
+  "summary_path": "experiments/RL/kitting/training/automata/multi-profile-robot-location-int/summary.json",
+  "time_to_learn_seconds": 279.9808566230349,
+  "total_state_count": 90,
+  "total_transition_count": 238,
+  "training_wall_clock_seconds": 279.9808566230349
+}
