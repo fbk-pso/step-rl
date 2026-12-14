@@ -18,14 +18,14 @@ for archive in original_logs/*.tar.gz; do tar -xzf "$archive"; done
 
 The empty `RL_logs/t_plant_watering` directory is preserved. Plant Watering
 paper planning uses the augmented logs. The original logs contain more
-intermediate profiles and diagnostic files than the portable result set under
-`experiments/`; the latter retains the paper planning records and models in
+intermediate profiles and diagnostic files than the curated set under
+`artifact_data/`; the latter retains the paper planning records and models in
 paths usable by the artifact scripts.
 
 The original paper PDFs are in
-`experiments/augmented/analysis/paper-release/`. The matching source-specific
+`artifact_data/augmented/analysis/paper-release/`. The matching source-specific
 PDF and SVG plots, CSV and TSV planning data and tables, and analysis manifests are in
-`experiments/{RL,augmented}/analysis/paper-source-tables/`. Regenerate these
+`artifact_data/{RL,augmented}/analysis/paper-source-tables/`. Regenerate these
 source-specific outputs from the paper JSONL records with:
 
 ```bash

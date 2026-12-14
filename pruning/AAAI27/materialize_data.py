@@ -11,8 +11,8 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parent
 TRACES = (
-    "experiments/RL/kitting/training/traces.csv",
-    "experiments/augmented/t_plant_watering/training/traces.csv",
+    "artifact_data/RL/kitting/training/traces.csv",
+    "artifact_data/augmented/t_plant_watering/training/traces.csv",
 )
 
 

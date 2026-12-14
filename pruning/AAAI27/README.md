@@ -25,10 +25,15 @@ and attribution requirements.
 
 ## Experiment layout
 
-The two active experiment trees answer different experimental questions:
+The curated inputs, models, planning records, tables, and plots are under
+`artifact_data/`. The `original_logs/` archives preserve the unprocessed run
+outputs. Frozen scripts and manifests use `experiments/`; this compatibility
+link points to `artifact_data/` and keeps the reproduction commands working.
+
+The two data trees answer different experimental questions:
 
 ```text
-experiments/
+artifact_data/
 ├── RL/<benchmark>/                 traces generated only by RL Tool
 │   ├── training/                   traces, same-size instances, and RL automata
 │   └── testing/                    generalized instances and RL planning results
