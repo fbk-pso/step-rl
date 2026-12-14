@@ -867,6 +867,7 @@
   ],
   "transformations": [
     "README publication preface",
+    "README repository link added after publication bundle preparation; code unchanged",
     "portable path replacement in copied model JSON metadata",
     "extracted per-instance planner JSON from original compressed run logs",
     "excluded local environments, caches, generated abstracted CSVs and cluster stderr"

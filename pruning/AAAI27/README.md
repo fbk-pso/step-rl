@@ -4,6 +4,8 @@ This release contains the frozen AAAI27 code and input datasets, plus the origin
 
 Start with [RESULTS.md](RESULTS.md) for the paper results, then follow the installation and reproduction guide below. The supplied `planning_results_paper.jsonl` files are derived from the August planning archives; their archive checksums are listed in `results/paper_original/archive_index.csv`. Upload instructions are in [UPLOAD.md](UPLOAD.md).
 
+The code is also available in the [fbk-pso/step-rl repository](https://github.com/fbk-pso/step-rl). That repository may contain a newer version; this directory preserves the AAAI27 artifact version used for the results here.
+
 ---
 
 # AAAI27 artifact
