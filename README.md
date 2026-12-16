@@ -1,6 +1,10 @@
 # STEP-RL
 This is the main repository for STEP-RL public resources, software and datasets
 
+## Public artifacts
+
+- [AAAI27 planning pruning artifact](https://github.com/fbk-pso/step-rl/tree/pruning/aaai27-public-artifact/pruning/AAAI27): code, curated datasets and results, original logs, and reproduction instructions. The artifact has its [own license](https://github.com/fbk-pso/step-rl/blob/pruning/aaai27-public-artifact/pruning/AAAI27/LICENSE).
+
 
 ## About the project
 
