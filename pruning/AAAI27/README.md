@@ -2,9 +2,11 @@
 
 This release contains the frozen AAAI27 code and input datasets, plus the original paper-run planning records and learned DFA models. The source-code digest in `ARTIFACT_MANIFEST.json` is unchanged. The publication additions and path normalization are recorded in `RELEASE_PROVENANCE.json`.
 
-Start with [RESULTS.md](RESULTS.md) for the paper results, then follow the installation and reproduction guide below. The supplied `planning_results_paper.jsonl` files are derived from the August planning archives; their archive checksums are listed in `results/paper_original/archive_index.csv`. Upload instructions are in [UPLOAD.md](UPLOAD.md).
+Start with [RESULTS.md](RESULTS.md) for the paper results, then follow the installation and reproduction guide below. The supplied `planning_results_paper.jsonl` files are derived from the August planning archives; their archive checksums are listed in `provenance/paper_original/archive_index.csv`. Upload instructions are in [UPLOAD.md](UPLOAD.md).
 
-The code is also available in the [fbk-pso/step-rl repository](https://github.com/fbk-pso/step-rl). That repository may contain a newer version; this directory preserves the AAAI27 artifact version used for the results here.
+The [AAAI27 branch in fbk-pso/step-rl](https://github.com/fbk-pso/step-rl/tree/pruning/aaai27-public-artifact/pruning/AAAI27) contains this artifact. The [STEP-RL repository](https://github.com/fbk-pso/step-rl) may contain newer code.
+
+For a GitHub checkout, run `python3 materialize_data.py` once from this directory before using the datasets. It restores two large trace CSVs from the committed gzip archives. The Zenodo archive already contains the expanded CSVs. Then run `sha256sum -c SHA256SUMS` to verify every file.
 
 ---
 
@@ -29,6 +31,8 @@ The curated inputs, models, planning records, tables, and plots are under
 `artifact_data/`. The `original_logs/` archives preserve the unprocessed run
 outputs. Frozen scripts and manifests use `experiments/`; this compatibility
 link points to `artifact_data/` and keeps the reproduction commands working.
+The `provenance/` directory indexes the original planning bundles and records
+the analysis build.
 
 The two data trees answer different experimental questions:
 

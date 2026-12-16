@@ -21,7 +21,7 @@ It is also available at:
 2. Data, documentation, and results
 
 Except where stated otherwise, the experiment datasets and instances under
-experiments/, the documentation, and generated tables and plots are licensed
+artifact_data/, the documentation, and generated tables and plots are licensed
 under the Creative Commons Attribution 4.0 International license
 (SPDX identifier: CC-BY-4.0).
 

@@ -541,7 +541,7 @@
       "planning_results_sha256": "1dd16f4274121988ba3689ae99758e2307a0aa30c2a7483585c9ec0ff2343781",
       "run_count": 246,
       "run_manifest": "experiments/RL/majsp/training/planning_run_manifest_paper.json",
-      "run_manifest_sha256": "3e1636bca9b97a684c692f85524979cd8b18170855338bda9475ca7cdc540f55",
+      "run_manifest_sha256": "e7440cec3e2bf8f2ff73b84d7a6e8e84091d18ce610110588f5a54ddc6b07722",
       "scope": "training"
     },
     {
@@ -550,7 +550,7 @@
       "planning_results_sha256": "fa9ee72831ce12ce9f29d8bda95eb56f2159b20e2c03af61ebe44a8cce68b96f",
       "run_count": 360,
       "run_manifest": "experiments/RL/majsp/testing/planning_run_manifest_paper.json",
-      "run_manifest_sha256": "e3f6eba2142b806993ba3568af66516981da4248b1a32e346939ecf36a5ba606",
+      "run_manifest_sha256": "9cfe0d6a710368d37a4e1e380d083bc228aa8ef964083e921dbc2708b3108ddb",
       "scope": "testing"
     },
     {
@@ -559,7 +559,7 @@
       "planning_results_sha256": "eee4fb71885a571a17f2fad4dcfa12b5e26b8f354bf3f523f34156529cc5aa82",
       "run_count": 720,
       "run_manifest": "experiments/RL/kitting/training/planning_run_manifest_paper.json",
-      "run_manifest_sha256": "22e04e5f704ac4513bfc64072ed36a3ab094ad08b4165404937c1b18e224627f",
+      "run_manifest_sha256": "0cc2a30c947e9e31bd0e13392a2d84ea0c8a2a304b840a0659c06aabf1e5e0b5",
       "scope": "training"
     },
     {
@@ -568,7 +568,7 @@
       "planning_results_sha256": "79b248415148c0802f63c2875358bce512a721617cf8b60e7b21c1fbfd13948f",
       "run_count": 1496,
       "run_manifest": "experiments/RL/kitting/testing/planning_run_manifest_paper.json",
-      "run_manifest_sha256": "b909c61434130cd7c4c4203c1b8ebe443daeb18943b8e203f6a189aca5b443b1",
+      "run_manifest_sha256": "b33df0cb26ee70378eb7da2bfac511af953efd5bc4aeee27a1c42aa2ac4d34b0",
       "scope": "testing"
     },
     {
@@ -577,7 +577,7 @@
       "planning_results_sha256": "627c191c56588036e71f3c56a865d435de2a57129b05b34e9aaf6f6c09938e36",
       "run_count": 756,
       "run_manifest": "experiments/RL/matchcellar/training/planning_run_manifest_paper.json",
-      "run_manifest_sha256": "bdeba37e3750a677cebcf0a9b00d9ccf9c5ee7156b6c8931e04992fdfb05b093",
+      "run_manifest_sha256": "3153610be4beb4a3917f47576a3798bbc9ce744ddcab11d72b0c78dae310c91e",
       "scope": "training"
     },
     {
@@ -586,7 +586,7 @@
       "planning_results_sha256": "e0fd001ac08a5d874911823aa45d7fe7aad1e3c41d992c18044e5c0b9fd6e341",
       "run_count": 480,
       "run_manifest": "experiments/RL/matchcellar/testing/planning_run_manifest_paper.json",
-      "run_manifest_sha256": "0d6695fd319e56ff3c013ac0d8e4eb9c347e8e7ba0f365478e5b13f17ae94a25",
+      "run_manifest_sha256": "92f2b7035afea5670ea312ada8e29027c355110f09ac154e592e3e3996b9686c",
       "scope": "testing"
     }
   ],

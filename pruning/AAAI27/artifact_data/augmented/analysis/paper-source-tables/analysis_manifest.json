@@ -652,7 +652,7 @@
       "planning_results_sha256": "893f45b03b03d5db6e55dd9df5146868228b43ccb546a77edc1a895b16c20726",
       "run_count": 246,
       "run_manifest": "experiments/augmented/majsp/training/planning_run_manifest_paper.json",
-      "run_manifest_sha256": "cd5555d6902fd70b80e64ce0c8028604eef043addf40370a6eb15e73d6ea219d",
+      "run_manifest_sha256": "d1b47fb3a6b264e735ad6932a9924c3d2793930d2f52b6422267f4bcf974cca5",
       "scope": "training"
     },
     {
@@ -661,7 +661,7 @@
       "planning_results_sha256": "20a6208b4c1733b84fca660d86113c4287b5cf0a2886def0279fbbc54bbc58db",
       "run_count": 360,
       "run_manifest": "experiments/augmented/majsp/testing/planning_run_manifest_paper.json",
-      "run_manifest_sha256": "a981cfa81e032b776057e557878ba6ce41664d14950f21d2020a897ae99d850e",
+      "run_manifest_sha256": "ca215c7fe0eec546a4be50d4e63ff7b4a9f6073bfe48d55c0abe3b731854a4bc",
       "scope": "testing"
     },
     {
@@ -670,7 +670,7 @@
       "planning_results_sha256": "9e6adf2cda6a6cd8691d5b3c6e18aea8d3b44f7e18537134e76dd827bc3c7a4b",
       "run_count": 840,
       "run_manifest": "experiments/augmented/kitting/training/planning_run_manifest_paper.json",
-      "run_manifest_sha256": "5a2f301af4cfd22bb8a03bb0ed4bd20648714b03516072a6e4d7ebf7c234236b",
+      "run_manifest_sha256": "3a2eaf2a93a213769ccec20ea7d9c00ef2409076c85f82c20e761746e0a96ede",
       "scope": "training"
     },
     {
@@ -679,7 +679,7 @@
       "planning_results_sha256": "e9c24bdbb97c7c5ed15c6a51958f18c7cf67c6af4d6730437e16616e1263b4df",
       "run_count": 2618,
       "run_manifest": "experiments/augmented/kitting/testing/planning_run_manifest_paper.json",
-      "run_manifest_sha256": "da469daead3c23f5dfece6fef5f46d23171384747914210048be929350e4415e",
+      "run_manifest_sha256": "c621413f7f31613e7f3fe6b88a9e8cc2b979df2aa6847d14441a78e5e95184fe",
       "scope": "testing"
     },
     {
@@ -688,7 +688,7 @@
       "planning_results_sha256": "35e6837df7339d9277d3b64751d2060fd03c54344efa4136f949d77d02265c45",
       "run_count": 264,
       "run_manifest": "experiments/augmented/t_plant_watering/training/planning_run_manifest_paper.json",
-      "run_manifest_sha256": "2ce285e6d3a86f8ac20b429b21d047235581ff609170f9c4afbf405bb81a2e3e",
+      "run_manifest_sha256": "75f09ff5bdf14243a1662610696cd02a1583e14c6e8a82e9475806aed4158ccd",
       "scope": "training"
     },
     {
@@ -697,7 +697,7 @@
       "planning_results_sha256": "d7975f2644b8b71e4bf5be73ffd9d930f176d895807dcc46902e611a7629094f",
       "run_count": 576,
       "run_manifest": "experiments/augmented/t_plant_watering/testing/planning_run_manifest_paper.json",
-      "run_manifest_sha256": "f96ef3984aa91db1c50d63f56ea85e646024c8692793c3434623e062c8d6e9d4",
+      "run_manifest_sha256": "ad513b97f1a3eb5f19e9dc4c1657e588038f8fa6de95c3a6333df1f523b700d6",
       "scope": "testing"
     },
     {
@@ -706,7 +706,7 @@
       "planning_results_sha256": "013526273e8d1630f2d21269e5513fe1105489fca9bf6ee5916176cf1f11e1d7",
       "run_count": 378,
       "run_manifest": "experiments/augmented/matchcellar/training/planning_run_manifest_paper.json",
-      "run_manifest_sha256": "c669c9e3f92ca361e59e9a238ac40c159c96c3d6c7250f6fe89ac2aa3af04dc3",
+      "run_manifest_sha256": "51cc979fee43d86e95a35ced284e6fdbb58058fb0ac190d727150fbe79786eab",
       "scope": "training"
     },
     {
@@ -715,7 +715,7 @@
       "planning_results_sha256": "efb619caa67ac251dcb0e276a9a744a6b25dc82debcfab67bfb6215efd78a3f5",
       "run_count": 240,
       "run_manifest": "experiments/augmented/matchcellar/testing/planning_run_manifest_paper.json",
-      "run_manifest_sha256": "a4e56a348d0c1328e4302c64a17a95c1893c2d41cbe45aec8e813a4992f47e33",
+      "run_manifest_sha256": "7682a80772d90671c174363ab76b5e6f642196d9112f728ab111f3197343148e",
       "scope": "testing"
     }
   ],

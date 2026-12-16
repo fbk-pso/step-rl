@@ -869,6 +869,7 @@
     "README publication preface",
     "README repository link added after publication bundle preparation; code unchanged",
     "curated experiment files moved to artifact_data with an experiments compatibility link; file bytes unchanged",
+    "original planning bundle indexes moved from results to provenance; manifest paths updated",
     "portable path replacement in copied model JSON metadata",
     "extracted per-instance planner JSON from original compressed run logs",
     "excluded local environments, caches, generated abstracted CSVs and cluster stderr"

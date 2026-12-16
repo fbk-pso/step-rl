@@ -23,14 +23,14 @@ instructions; `RESULTS.md` indexes the original paper results.
 
 ## Zenodo
 
-Upload `AAAI27-zenodo-20261214.tar.gz` and its accompanying `.sha256` file.
+Upload `AAAI27-zenodo-20261216.tar.gz` and its accompanying `.sha256` file.
 This standalone archive includes the original logs, curated data and results,
 generated tables and plots, and both large trace CSVs already expanded. The
 archive extracts into an `AAAI27/` directory. Verify it with:
 
 ```bash
-sha256sum -c AAAI27-zenodo-20261214.tar.gz.sha256
-tar -xzf AAAI27-zenodo-20261214.tar.gz
+sha256sum -c AAAI27-zenodo-20261216.tar.gz.sha256
+tar -xzf AAAI27-zenodo-20261216.tar.gz
 cd AAAI27
 sha256sum -c SHA256SUMS
 python3 verify_artifact.py

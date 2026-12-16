@@ -7,4 +7,4 @@ rl-tool/runs/
 **/build/
 **/__pycache__/
 *.py[cod]
-experiments/augmented/tmp/
+artifact_data/augmented/tmp/

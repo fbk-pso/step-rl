@@ -72,5 +72,5 @@
   "missing_payload_count": 127,
   "search": "wastar",
   "weight": 0.8,
-  "source_archive_index": "results/paper_original/archive_index.csv"
+  "source_archive_index": "provenance/paper_original/archive_index.csv"
 }

@@ -1,6 +1,6 @@
 # Original AAAI results
 
-Original paper planning outcomes were extracted from the archived per-method `.tar.bz2` runs under `AAAI_logs`. Every available per-instance planner JSON payload is retained in `artifact_data/<source>/<benchmark>/<scope>/planning_results_paper.jsonl`, including plans, statuses, time, expanded states and pruned states. The original bundle SHA-256 values are in `results/paper_original/archive_index.csv`. Cluster stderr and duplicate generated training examples were omitted from the curated records; the complete original logs are archived under `original_logs/`.
+Original paper planning outcomes were extracted from the archived per-method `.tar.bz2` runs under `AAAI_logs`. Every available per-instance planner JSON payload is retained in `artifact_data/<source>/<benchmark>/<scope>/planning_results_paper.jsonl`, including plans, statuses, time, expanded states and pruned states. The original bundle SHA-256 values are in `provenance/paper_original/archive_index.csv`. Cluster stderr and duplicate generated training examples were omitted from the curated records; the complete original logs are archived under `original_logs/`.
 
 Some archived stdout files lack a planner JSON payload. Their records have `missing_payload=true`, `solved=false`, and `status=unknown`; only an explicit exit code 124 is labeled a timeout. No plan, expansion count or success claim was invented for those entries. The table below reports their number separately.
 
