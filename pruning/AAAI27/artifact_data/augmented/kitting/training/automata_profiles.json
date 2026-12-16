@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "profile_sets": {
+    "monolithic": {
+      "profiles": [
+        [""]
+      ]
+    },
+    "robot__kit-int": {
+      "profiles": [
+        ["robot", "kit"],
+        ["integer"]
+      ]
+    }
+  }
+}

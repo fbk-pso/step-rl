@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "timeout_seconds": 10,
+  "refinement_pipeline": [
+    "tsb"
+  ],
+  "datasets": {
+    "majsp": {
+      "refinement_enabled": true,
+      "training_trace_sources": ["RL", "augmented"],
+      "configuration": "experiments/RL/majsp/training/configurations.json",
+      "input": "experiments/RL/majsp/training/traces.csv",
+      "output": "experiments/augmented/majsp/training"
+    },
+    "kitting": {
+      "refinement_enabled": true,
+      "training_trace_sources": ["RL", "augmented"],
+      "configuration": "experiments/RL/kitting/training/configurations.json",
+      "input": "experiments/RL/kitting/training/traces.csv",
+      "output": "experiments/augmented/kitting/training"
+    },
+    "t_plant_watering": {
+      "refinement_enabled": true,
+      "training_trace_sources": ["augmented"],
+      "configuration": "experiments/RL/t_plant_watering/training/configurations.json",
+      "input": "experiments/RL/t_plant_watering/training/traces.csv",
+      "output": "experiments/augmented/t_plant_watering/training"
+    },
+    "matchcellar": {
+      "refinement_enabled": true,
+      "training_trace_sources": ["RL", "augmented"],
+      "configuration": "experiments/RL/matchcellar/training/configurations.json",
+      "input": "experiments/RL/matchcellar/training/traces.csv",
+      "output": "experiments/augmented/matchcellar/training"
+    }
+  }
+}

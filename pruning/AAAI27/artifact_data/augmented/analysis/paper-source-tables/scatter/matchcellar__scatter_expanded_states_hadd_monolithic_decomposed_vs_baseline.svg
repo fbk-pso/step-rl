@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="840" viewBox="0 0 820 840">
+<style>
+text { font-family: "DejaVu Sans", sans-serif; fill: #222; }
+.title { font-size: 22px; font-weight: 600; }
+.axis-label { font-size: 16px; font-weight: 600; }
+.tick { font-size: 12px; fill: #444; }
+.legend { font-size: 13px; }
+.note { font-size: 13px; fill: #555; }
+.band-label { font-size: 12px; font-weight: 600; fill: #444; }
+</style>
+<rect x="0" y="0" width="820" height="840" fill="#ffffff" />
+<text class="title" x="410.0" y="36" text-anchor="middle">matchcellar — Expanded States — hadd — Training + Testing</text>
+<rect x="90" y="70" width="700" height="700" fill="#ffffff" stroke="#555555" stroke-width="1.2" />
+<rect x="748.00" y="70" width="21.00" height="700" fill="#FDE68A" fill-opacity="0.42" />
+<rect x="90" y="91.00" width="700" height="21.00" fill="#FDE68A" fill-opacity="0.42" />
+<rect x="769.00" y="70" width="21.00" height="700" fill="#FCA5A5" fill-opacity="0.42" />
+<rect x="90" y="70.00" width="700" height="21.00" fill="#FCA5A5" fill-opacity="0.42" />
+<text class="tick" x="90.00" y="792" text-anchor="middle">10⁰</text>
+<text class="tick" x="80" y="774.00" text-anchor="end">10⁰</text>
+<text class="tick" x="706.00" y="792" text-anchor="middle">10¹</text>
+<text class="tick" x="80" y="158.00" text-anchor="end">10¹</text>
+<line x1="758.50" y1="70" x2="758.50" y2="770" stroke="#92400E" stroke-opacity="0.8" stroke-dasharray="4 4" />
+<line x1="90" y1="101.50" x2="790" y2="101.50" stroke="#92400E" stroke-opacity="0.8" stroke-dasharray="4 4" />
+<text class="tick" x="758.50" y="792" text-anchor="middle" style="fill:#92400E">TO</text>
+<text class="tick" x="80" y="105.50" text-anchor="end" style="fill:#92400E">TO</text>
+<line x1="779.50" y1="70" x2="779.50" y2="770" stroke="#991B1B" stroke-opacity="0.8" stroke-dasharray="4 4" />
+<line x1="90" y1="80.50" x2="790" y2="80.50" stroke="#991B1B" stroke-opacity="0.8" stroke-dasharray="4 4" />
+<text class="tick" x="779.50" y="792" text-anchor="middle" style="fill:#991B1B">UN</text>
+<text class="tick" x="80" y="84.50" text-anchor="end" style="fill:#991B1B">UN</text>
+<line x1="90" y1="770.00" x2="706.00" y2="154.00" stroke="#777777" stroke-dasharray="6 6" />
+<text class="axis-label" x="440.0" y="812" text-anchor="middle">Baseline</text>
+<text class="axis-label" x="24" y="420.0" text-anchor="middle" transform="rotate(-90 24 420.0)">Monolithic/Decomposed</text>
+<circle cx="108" cy="128" r="5" fill="none" stroke="#0072B2" stroke-width="1.8" />
+<text class="legend" x="120" y="132" dominant-baseline="middle">Monolithic</text>
+<g stroke="#D55E00" stroke-width="1.8" stroke-linecap="round"><line x1="248" y1="128" x2="258" y2="128" /><line x1="253" y1="123" x2="253" y2="133" /></g>
+<text class="legend" x="265" y="132" dominant-baseline="middle">Decomposed</text>
+<text class="note" x="440.0" y="420.0" text-anchor="middle">No shared solved pairs available.</text>
+</svg>

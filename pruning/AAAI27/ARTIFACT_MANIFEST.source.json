@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "artifact": "AAAI27",
+  "workflows": [
+    "trace_augmentation",
+    "automata_learning",
+    "local_planning",
+    "analysis_and_paper_outputs",
+    "rl_heuristic_learning"
+  ],
+  "datasets": [
+    "majsp",
+    "kitting",
+    "t_plant_watering",
+    "matchcellar"
+  ],
+  "source_snapshot": {
+    "branch": "multi-automata-rebased",
+    "base_commit": "675686252afad1af3bd08c7792e846395b24e384",
+    "note": "The artifact is a frozen working-tree closure; its code-tree digest is authoritative."
+  },
+  "licensing": {
+    "notice": "LICENSE",
+    "software": "GPL-3.0-or-later",
+    "data_documentation_and_results": "CC-BY-4.0",
+    "third_party_notices_preserved": true
+  },
+  "vendored_components": {
+    "tamerlite": {
+      "revision": "bbbbf717de17d558d40a20b3be1f5b461b339c9e",
+      "implementation": "pure_python",
+      "license": "GPL-3.0-or-later",
+      "license_file": "code/tamerlite/LICENSE"
+    }
+  },
+  "tested_environment": {
+    "python": "3.14.4",
+    "unified_planning_revision": "d94bad5103a293f7cf1894eea595be9494ea2a29",
+    "dependency_lock": "environment/requirements.lock",
+    "build_dependency_lock": "environment/build-requirements.lock"
+  },
+  "container": {
+    "dockerfile": "Dockerfile",
+    "compose_file": "compose.yaml",
+    "image": "planningprove-aaai27:analysis-v3",
+    "base_image": "python:3.14.4-slim",
+    "base_image_index_digest": "sha256:2ca02f32b4d9d893863367ce07ec1972819f476dd38d8612f2a9cb6a41cbb727",
+    "experiment_data_in_image": false,
+    "runtime_network": "none",
+    "mounts": {
+      "experiments/RL": "read_write",
+      "experiments/augmented": "read_write"
+    }
+  },
+  "data_layout": {
+    "augmentation_input": "experiments/RL",
+    "active_output": "experiments/augmented",
+    "augmentation_temporary_workspace": "experiments/augmented/tmp/<benchmark>",
+    "augmentation_dataset_build": "all surviving positives plus up to 150000 negatives, seed 42",
+    "experiment_roots": {
+      "RL": "experiments/RL",
+      "augmented": "experiments/augmented"
+    },
+    "rl_automata_and_planning_disabled": [
+      "t_plant_watering"
+    ]
+  },
+  "planning": {
+    "heuristics": [
+      "hadd"
+    ],
+    "enforcement": "run_planning.py and planning_experiment_worker.py",
+    "source_separation": "Each invocation selects exactly one of RL or augmented and writes results to that same experiment root."
+  },
+  "slurm": {
+    "environment": "artifact-local .venv on a shared filesystem",
+    "default_partition": "identical-8",
+    "scripts": [
+      "slurm/augment.sbatch",
+      "slurm/train.sbatch",
+      "slurm/plan.sbatch",
+      "slurm/analysis.sbatch"
+    ],
+    "augmentation_array": "majsp, kitting, t_plant_watering, matchcellar",
+    "rl_training_and_planning_array": "majsp, kitting, matchcellar"
+  },
+  "rl_tool": {
+    "path": "rl-tool",
+    "python_environment": "rl-tool/.venv",
+    "setup": "rl-tool/setup_environment.sh",
+    "verification": "rl-tool/verify_environment.py",
+    "artifact_trace_runner": "rl-tool/scripts/run_artifact_traces.py",
+    "dependency_lock": "rl-tool/requirements.lock",
+    "tested_python": "3.14.4",
+    "tested_rust": "1.97.1",
+    "bundled_planners": [
+      "tamerlite",
+      "tamerlite4rl"
+    ],
+    "environment_directories_excluded_from_release": [
+      ".venv",
+      ".cargo",
+      ".rustup",
+      "target",
+      "build",
+      "*.egg-info"
+    ]
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "code_tree_algorithm": "sorted relative path, NUL, file bytes, NUL",
+    "code_file_count": 47,
+    "code_tree_sha256": "2265b172d5119332ae6d35beeb49101cd2e1ec2f512d6173a2f66d64f0a55ca2",
+    "frozen_file_count": 91,
+    "frozen_tree_sha256": "8ac7eb63992eddb7b4307a9a059f20876ec29c41b69dc427cf9c020002182cbb",
+    "rl_tool_file_count": 94,
+    "rl_tool_tree_sha256": "ed98acd14761d92716b41fd5adcd0e92cd520a3e4afef01e62606e99ed420975",
+    "rl_tool_requirements_lock_sha256": "87be191ef9c286882e87da814954e126985fd79bada213e74044b63164c2ad31",
+    "requirements_lock_sha256": "13adb37bea38edf150506cfd7c19223b6949a192d7affb72a93529e94fe2c210",
+    "build_requirements_lock_sha256": "2c4b32dfc8a4334f98a01be647811e25af3063cd3592702a7511bde44e707c54",
+    "container_definition_sha256": {
+      "Dockerfile": "d61793f8452071e35f1b5687fc1414645ee99a9e1ac0fdb2b6368d440fe7a07e",
+      ".dockerignore": "ff91a6df4ad20d39eb3224c35f99e5efd064d304ed8a7ae058945c0a9742dff5"
+    }
+  },
+  "intentionally_omitted": [
+    "generated learned automata",
+    "generated planning results",
+    "generated analysis tables and plots",
+    "per-problem refinement intermediates and run manifests",
+    "repository history",
+    "unrelated experiments",
+    "Rust TamerLite implementation from the main workflow (RL Tool includes its own bundled version)",
+    "Slurm scheduler, site-specific modules, and Benchtools runtime dependencies"
+  ],
+  "known_pending_requirements": []
+}

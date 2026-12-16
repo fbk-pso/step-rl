@@ -1,0 +1,95 @@
+{
+  "experiment_dir": "experiments/RL/kitting/training",
+  "methods": [
+    "single_abstract",
+    "multi-profile-robot",
+    "multi-profile-robot-const",
+    "multi-profile-robot__kit-int",
+    "multi-profile-robot-location-int"
+  ],
+  "output_dir": "experiments/RL/kitting/training/automata",
+  "profile_sets": [
+    {
+      "digest": "0335e027cb29cc5f7d307437ef28dc90b3a77e9314849a5d104bdf96b8e8c8a2",
+      "features": [],
+      "kind": "single_dfa",
+      "name": "monolithic",
+      "profiles": [
+        [
+          ""
+        ]
+      ],
+      "resolved_method": "single_abstract"
+    },
+    {
+      "digest": "8bcd4038d5dac6c2bdeae0a4746cece4d9c36169412be3f40b7cd430c10534e2",
+      "features": [],
+      "kind": "multi_dfa",
+      "name": "robot",
+      "profiles": [
+        [
+          "robot"
+        ]
+      ],
+      "resolved_method": "multi-profile-robot"
+    },
+    {
+      "digest": "746d69eda869206e24bfc7e95d5ece180d9ee5c8898445195964a03397a2faf9",
+      "features": [
+        "const-actions"
+      ],
+      "kind": "multi_dfa",
+      "name": "robot-const",
+      "profiles": [
+        [
+          "robot"
+        ]
+      ],
+      "resolved_method": "multi-profile-robot-const"
+    },
+    {
+      "digest": "f6def6197952ecdaeaf40ce45a54cc4ed785b979bc622a098b487295cd348a63",
+      "features": [],
+      "kind": "multi_dfa",
+      "name": "robot__kit-int",
+      "profiles": [
+        [
+          "robot",
+          "kit"
+        ],
+        [
+          "integer"
+        ]
+      ],
+      "resolved_method": "multi-profile-robot__kit-int"
+    },
+    {
+      "digest": "9ea6a6fd2eae5f28fd85a74da4a505bfc047938aa9b770ed57ea991f711151f6",
+      "features": [],
+      "kind": "multi_dfa",
+      "name": "robot-location-int",
+      "profiles": [
+        [
+          "robot"
+        ],
+        [
+          "location"
+        ],
+        [
+          "integer"
+        ]
+      ],
+      "resolved_method": "multi-profile-robot-location-int"
+    }
+  ],
+  "profiles_file": "experiments/RL/kitting/training/automata_profiles.json",
+  "rpni_algorithm": "gsm",
+  "selected_methods": [
+    "single_abstract",
+    "multi-profile-robot",
+    "multi-profile-robot-const",
+    "multi-profile-robot__kit-int",
+    "multi-profile-robot-location-int"
+  ],
+  "use_slurm": true
+}

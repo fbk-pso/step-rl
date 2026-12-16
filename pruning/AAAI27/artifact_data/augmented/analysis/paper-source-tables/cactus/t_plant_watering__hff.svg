@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+<rect x="0" y="0" width="900" height="650" fill="#FFFFFF"/>
+<text x="450.0" y="24.0" text-anchor="middle" font-size="18" font-weight="bold" fill="#222222">t_plant_watering — hff</text>
+<line x1="110.0" y1="34" x2="110.0" y2="562" stroke="#E5E7EB"/>
+<text x="110.0" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">0</text>
+<line x1="261.2" y1="34" x2="261.2" y2="562" stroke="#E5E7EB"/>
+<text x="261.2" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">14</text>
+<line x1="412.4" y1="34" x2="412.4" y2="562" stroke="#E5E7EB"/>
+<text x="412.4" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">28</text>
+<line x1="563.6" y1="34" x2="563.6" y2="562" stroke="#E5E7EB"/>
+<text x="563.6" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">42</text>
+<line x1="714.8" y1="34" x2="714.8" y2="562" stroke="#E5E7EB"/>
+<text x="714.8" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">56</text>
+<line x1="866.0" y1="34" x2="866.0" y2="562" stroke="#E5E7EB"/>
+<text x="866.0" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">70</text>
+<line x1="110" y1="562.0" x2="866" y2="562.0" stroke="#E5E7EB"/>
+<text x="96.0" y="567.0" text-anchor="end" font-size="14" font-weight="normal" fill="#222222">10⁰</text>
+<line x1="110" y1="386.0" x2="866" y2="386.0" stroke="#E5E7EB"/>
+<text x="96.0" y="391.0" text-anchor="end" font-size="14" font-weight="normal" fill="#222222">10¹</text>
+<line x1="110" y1="210.0" x2="866" y2="210.0" stroke="#E5E7EB"/>
+<text x="96.0" y="215.0" text-anchor="end" font-size="14" font-weight="normal" fill="#222222">10²</text>
+<line x1="110" y1="34.0" x2="866" y2="34.0" stroke="#E5E7EB"/>
+<text x="96.0" y="39.0" text-anchor="end" font-size="14" font-weight="normal" fill="#222222">10³</text>
+<line x1="110" y1="562" x2="866" y2="562" stroke="#333333" stroke-width="1.5"/>
+<line x1="110" y1="34" x2="110" y2="562" stroke="#333333" stroke-width="1.5"/>
+<text x="488.0" y="626.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#222222">Instances solved</text>
+<text x="27.0" y="298.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#222222" transform="rotate(-90 27.0 298.0)">Wall-clock solve time (s)</text>
+<path d="M 110.00 562.00 V 34.00" fill="none" stroke="#333333" stroke-width="3"/>
+<path d="M 110.00 562.00 V 34.00" fill="none" stroke="#2563EB" stroke-width="3"/>
+<path d="M 110.00 562.00 V 34.00" fill="none" stroke="#D95F02" stroke-width="3"/>
+<rect x="668" y="452" width="180" height="92" fill="#FFFFFF" stroke="#BBBBBB"/>
+<line x1="680" y1="475" x2="710" y2="475" stroke="#333333" stroke-width="3"/>
+<text x="720.0" y="480.0" text-anchor="start" font-size="15" font-weight="normal" fill="#222222">Baseline</text>
+<line x1="680" y1="502" x2="710" y2="502" stroke="#2563EB" stroke-width="3"/>
+<text x="720.0" y="507.0" text-anchor="start" font-size="15" font-weight="normal" fill="#222222">Monolithic</text>
+<line x1="680" y1="529" x2="710" y2="529" stroke="#D95F02" stroke-width="3"/>
+<text x="720.0" y="534.0" text-anchor="start" font-size="15" font-weight="normal" fill="#222222">Decomposed</text>
+</svg>

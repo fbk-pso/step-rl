@@ -1,0 +1,62 @@
+{
+  "abstract_other_objects": true,
+  "automaton_type": "multi-automata",
+  "base_method": "multi",
+  "combined_positive_unique_count_used_before_prefixes": 2183,
+  "dataset_sampling": null,
+  "explicit_profiles": [
+    "agent,pump"
+  ],
+  "flip_acceptance": true,
+  "focus_type_count": 1,
+  "include_positive_prefixes": true,
+  "integer_profiles_enabled": false,
+  "keep_all_positive_traces": false,
+  "method": "multi-profile-agent__pump",
+  "method_kind": "multi_dfa",
+  "negative_refinement": "none",
+  "negative_trace_sampling_limit": null,
+  "per_type_pta_state_count": {
+    "agent__pump": 226449
+  },
+  "per_type_pta_transition_count": {
+    "agent__pump": 226448
+  },
+  "per_type_state_count": {
+    "agent__pump": 69
+  },
+  "per_type_transition_count": {
+    "agent__pump": 1124
+  },
+  "planner_trace_problem_count": 0,
+  "planner_trace_row_count_raw": 0,
+  "planner_trace_unique_count_dropped_due_to_length": 0,
+  "planner_trace_unique_count_raw": 0,
+  "planner_trace_unique_count_used": 0,
+  "positive_trace_relaxation": 0.0,
+  "problems_with_planner_trace_override": 0,
+  "profile_config_digest": "b10cfefea45265cbb865a9eaa20b1d7115e5b06cab26c2139604bb6008e2bc3b",
+  "profile_features": [],
+  "profile_selectors": [],
+  "profile_set": "agent__pump",
+  "rl_positive_problem_count": 59,
+  "rl_positive_row_count_raw": 2756,
+  "rl_positive_unique_count_dropped_due_to_length": 573,
+  "rl_positive_unique_count_raw": 2756,
+  "rl_positive_unique_count_used": 2183,
+  "rpni_algorithm": "gsm",
+  "selected_profiles": [
+    [
+      "agent",
+      "pump"
+    ]
+  ],
+  "source_config": "experiments/augmented/t_plant_watering/training/configurations.json",
+  "source_csv": "experiments/augmented/t_plant_watering/training/traces.csv",
+  "source_domain": "experiments/augmented/t_plant_watering/training/domain.anml",
+  "summary_path": "experiments/augmented/t_plant_watering/training/automata/multi-profile-agent__pump/summary.json",
+  "time_to_learn_seconds": 351.8528866348788,
+  "total_state_count": 69,
+  "total_transition_count": 1124,
+  "training_wall_clock_seconds": 351.8528866348788
+}

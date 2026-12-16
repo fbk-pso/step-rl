@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "profile_sets": {
+    "monolithic": {
+      "profiles": [
+        [""]
+      ]
+    },
+    "agent__pump": {
+      "profiles": [
+        ["agent", "pump"]
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "profile_sets": {
+    "monolithic": {
+      "profiles": [
+        [""]
+      ]
+    },
+    "match__match": {
+      "profiles": [
+        ["match", "match"]
+      ]
+    }
+  }
+}
+

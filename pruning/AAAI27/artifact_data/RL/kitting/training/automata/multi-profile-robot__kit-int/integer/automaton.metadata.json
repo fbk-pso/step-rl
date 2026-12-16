@@ -1,0 +1,75 @@
+{
+  "format": "automaton_metadata/v1",
+  "metadata": {
+    "positive_count": 1269,
+    "negative_count": 107,
+    "distinct_token_count": 3,
+    "source_csv": "experiments/RL/kitting/training/traces.csv",
+    "source_domain": "experiments/RL/kitting/training/domain.anml",
+    "source_config": "experiments/RL/kitting/training/configurations.json",
+    "conversion_target": "multi-automata",
+    "focus_type": "integer",
+    "focus_profile": [
+      "integer"
+    ],
+    "placeholder": "i",
+    "slot_placeholders": [
+      "i"
+    ],
+    "drop_wildcards": true,
+    "abstract_other_objects": true,
+    "include_positive_prefixes": true,
+    "negative_refinement": "none",
+    "signature": {
+      "focus_type": "integer",
+      "focus_profile": [
+        "integer"
+      ],
+      "placeholder": "i",
+      "slot_placeholders": [
+        "i"
+      ],
+      "action_parameter_types": {
+        "move": [
+          "robot",
+          "location",
+          "location"
+        ],
+        "load": [
+          "robot",
+          "location",
+          "component",
+          "kit",
+          "integer"
+        ],
+        "prepare_unload": [
+          "integer"
+        ],
+        "unload": [
+          "robot",
+          "kit",
+          "integer"
+        ]
+      },
+      "placeholders_by_type": {
+        "location": "l",
+        "kit": "k",
+        "component": "c",
+        "robot": "r",
+        "integer": "i"
+      },
+      "drop_wildcards": true,
+      "abstract_other_objects": true,
+      "const_actions_enabled": false,
+      "goal_prefixes_included": false,
+      "init_prefixes_included": false,
+      "include_positive_prefixes": true
+    },
+    "conflicting_abstract_trace_count": 79,
+    "dropped_negative_trace_count": 79,
+    "positive_full_trace_count": 107,
+    "positive_example_count": 107,
+    "state_prefixes_protected": false,
+    "acceptance_flipped": true
+  }
+}

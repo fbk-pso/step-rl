@@ -1,0 +1,322 @@
+{
+  "source_csv": "experiments/augmented/kitting/training/traces.csv",
+  "source_domain": "experiments/augmented/kitting/training/domain.anml",
+  "source_config": "experiments/augmented/kitting/training/configurations.json",
+  "conversion_target": "multi-automata",
+  "drop_wildcards": true,
+  "include_positive_prefixes": true,
+  "positive_prefixes_added_after_abstraction": true,
+  "abstract_other_objects": true,
+  "goal_prefixes_included": false,
+  "init_prefixes_included": false,
+  "compact_init_prefixes": false,
+  "drop_negative_init_predicates": false,
+  "profile_selectors": [],
+  "explicit_profiles": [
+    "robot",
+    "location",
+    "integer"
+  ],
+  "profile_set": "robot-location-int",
+  "profile_config_digest": "9ea6a6fd2eae5f28fd85a74da4a505bfc047938aa9b770ed57ea991f711151f6",
+  "profile_features": [],
+  "integer_profiles_enabled": true,
+  "const_actions_enabled": false,
+  "selected_profiles": [
+    [
+      "robot"
+    ],
+    [
+      "location"
+    ],
+    [
+      "integer"
+    ]
+  ],
+  "rpni_algorithm": "gsm",
+  "negative_refinement": "none",
+  "positive_trace_relaxation": 0.0,
+  "keep_all_positive_traces": false,
+  "negative_trace_sampling_limit": null,
+  "dataset_sampling": null,
+  "rl_positive_row_count_raw": 15113,
+  "rl_positive_unique_count_raw": 15113,
+  "rl_positive_unique_count_used": 12639,
+  "rl_positive_unique_count_dropped_due_to_length": 2474,
+  "rl_positive_problem_count": 175,
+  "planner_trace_row_count_raw": 0,
+  "planner_trace_unique_count_raw": 0,
+  "planner_trace_unique_count_used": 0,
+  "planner_trace_unique_count_dropped_due_to_length": 0,
+  "planner_trace_problem_count": 0,
+  "combined_positive_unique_count_used_before_prefixes": 12639,
+  "problems_with_planner_trace_override": 0,
+  "signature": {
+    "action_parameter_types": {
+      "move": [
+        "robot",
+        "location",
+        "location"
+      ],
+      "load": [
+        "robot",
+        "location",
+        "component",
+        "kit",
+        "integer"
+      ],
+      "prepare_unload": [
+        "integer"
+      ],
+      "unload": [
+        "robot",
+        "kit",
+        "integer"
+      ]
+    },
+    "object_type_by_name": {
+      "l0": "location",
+      "l1": "location",
+      "l2": "location",
+      "l3": "location",
+      "k1": "kit",
+      "EMPTY": "component",
+      "c1": "component",
+      "c2": "component",
+      "c3": "component",
+      "r0": "robot",
+      "r1": "robot"
+    },
+    "placeholders_by_type": {
+      "location": "l",
+      "kit": "k",
+      "component": "c",
+      "robot": "r",
+      "integer": "i"
+    },
+    "profile_selectors": [],
+    "explicit_profiles": [
+      "robot",
+      "location",
+      "integer"
+    ],
+    "profile_set": "robot-location-int",
+    "profile_config_digest": "9ea6a6fd2eae5f28fd85a74da4a505bfc047938aa9b770ed57ea991f711151f6",
+    "profile_features": [],
+    "integer_profiles_enabled": true,
+    "const_actions_enabled": false,
+    "selected_profiles": [
+      [
+        "robot"
+      ],
+      [
+        "location"
+      ],
+      [
+        "integer"
+      ]
+    ],
+    "drop_wildcards": true,
+    "abstract_other_objects": true,
+    "include_positive_prefixes": true,
+    "compact_init_prefixes": false,
+    "drop_negative_init_predicates": false,
+    "positive_trace_relaxation": 0.0,
+    "keep_all_positive_traces": false,
+    "negative_trace_sampling_limit": null
+  },
+  "automata": {
+    "integer": {
+      "abstract_csv": "integer/abstracted.csv",
+      "metadata_json": "integer/automaton.metadata.json",
+      "dot_path": "integer/automaton.dot",
+      "placeholder": "i",
+      "profile_types": [
+        "integer"
+      ],
+      "slot_placeholders": [
+        "i"
+      ],
+      "positive_count": 257,
+      "negative_count": 111,
+      "distinct_token_count": 3,
+      "pta_state_count": 440,
+      "pta_transition_count": 439,
+      "state_count": 18,
+      "transition_count": 44,
+      "signature": {
+        "focus_type": "integer",
+        "focus_profile": [
+          "integer"
+        ],
+        "placeholder": "i",
+        "slot_placeholders": [
+          "i"
+        ],
+        "action_parameter_types": {
+          "move": [
+            "robot",
+            "location",
+            "location"
+          ],
+          "load": [
+            "robot",
+            "location",
+            "component",
+            "kit",
+            "integer"
+          ],
+          "prepare_unload": [
+            "integer"
+          ],
+          "unload": [
+            "robot",
+            "kit",
+            "integer"
+          ]
+        },
+        "placeholders_by_type": {
+          "location": "l",
+          "kit": "k",
+          "component": "c",
+          "robot": "r",
+          "integer": "i"
+        },
+        "drop_wildcards": true,
+        "abstract_other_objects": true,
+        "const_actions_enabled": false,
+        "goal_prefixes_included": false,
+        "init_prefixes_included": false,
+        "include_positive_prefixes": true
+      }
+    },
+    "location": {
+      "abstract_csv": "location/abstracted.csv",
+      "metadata_json": "location/automaton.metadata.json",
+      "dot_path": "location/automaton.dot",
+      "placeholder": "l",
+      "profile_types": [
+        "location"
+      ],
+      "slot_placeholders": [
+        "l"
+      ],
+      "positive_count": 1264,
+      "negative_count": 148,
+      "distinct_token_count": 3,
+      "pta_state_count": 1916,
+      "pta_transition_count": 1915,
+      "state_count": 42,
+      "transition_count": 124,
+      "signature": {
+        "focus_type": "location",
+        "focus_profile": [
+          "location"
+        ],
+        "placeholder": "l",
+        "slot_placeholders": [
+          "l"
+        ],
+        "action_parameter_types": {
+          "move": [
+            "robot",
+            "location",
+            "location"
+          ],
+          "load": [
+            "robot",
+            "location",
+            "component",
+            "kit",
+            "integer"
+          ],
+          "prepare_unload": [
+            "integer"
+          ],
+          "unload": [
+            "robot",
+            "kit",
+            "integer"
+          ]
+        },
+        "placeholders_by_type": {
+          "location": "l",
+          "kit": "k",
+          "component": "c",
+          "robot": "r",
+          "integer": "i"
+        },
+        "drop_wildcards": true,
+        "abstract_other_objects": true,
+        "const_actions_enabled": false,
+        "goal_prefixes_included": false,
+        "init_prefixes_included": false,
+        "include_positive_prefixes": true
+      }
+    },
+    "robot": {
+      "abstract_csv": "robot/abstracted.csv",
+      "metadata_json": "robot/automaton.metadata.json",
+      "dot_path": "robot/automaton.dot",
+      "placeholder": "r",
+      "profile_types": [
+        "robot"
+      ],
+      "slot_placeholders": [
+        "r"
+      ],
+      "positive_count": 280,
+      "negative_count": 163,
+      "distinct_token_count": 3,
+      "pta_state_count": 475,
+      "pta_transition_count": 474,
+      "state_count": 34,
+      "transition_count": 77,
+      "signature": {
+        "focus_type": "robot",
+        "focus_profile": [
+          "robot"
+        ],
+        "placeholder": "r",
+        "slot_placeholders": [
+          "r"
+        ],
+        "action_parameter_types": {
+          "move": [
+            "robot",
+            "location",
+            "location"
+          ],
+          "load": [
+            "robot",
+            "location",
+            "component",
+            "kit",
+            "integer"
+          ],
+          "prepare_unload": [
+            "integer"
+          ],
+          "unload": [
+            "robot",
+            "kit",
+            "integer"
+          ]
+        },
+        "placeholders_by_type": {
+          "location": "l",
+          "kit": "k",
+          "component": "c",
+          "robot": "r",
+          "integer": "i"
+        },
+        "drop_wildcards": true,
+        "abstract_other_objects": true,
+        "const_actions_enabled": false,
+        "goal_prefixes_included": false,
+        "init_prefixes_included": false,
+        "include_positive_prefixes": true
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+pytest
+maturin
+jsonargparse
+torch
+unified-planning==1.3.0.235.dev1

@@ -1,0 +1,87 @@
+{
+  "experiment_dir": "experiments/augmented/t_plant_watering/training",
+  "methods": [
+    "single_abstract",
+    "multi-profile-agent",
+    "multi-profile-pump",
+    "multi-profile-agent__pump",
+    "multi-profile-agent-pump"
+  ],
+  "output_dir": "experiments/augmented/t_plant_watering/training/automata",
+  "profile_sets": [
+    {
+      "digest": "0335e027cb29cc5f7d307437ef28dc90b3a77e9314849a5d104bdf96b8e8c8a2",
+      "features": [],
+      "kind": "single_dfa",
+      "name": "monolithic",
+      "profiles": [
+        [
+          ""
+        ]
+      ],
+      "resolved_method": "single_abstract"
+    },
+    {
+      "digest": "409740d8519d36085648c97860744daeb5159fb9ad18f1ab132662111f7c3661",
+      "features": [],
+      "kind": "multi_dfa",
+      "name": "agent",
+      "profiles": [
+        [
+          "agent"
+        ]
+      ],
+      "resolved_method": "multi-profile-agent"
+    },
+    {
+      "digest": "ff44351b434bd82d6669be70d8149575a15b19b9dd17480902d200ea070cd1b2",
+      "features": [],
+      "kind": "multi_dfa",
+      "name": "pump",
+      "profiles": [
+        [
+          "pump"
+        ]
+      ],
+      "resolved_method": "multi-profile-pump"
+    },
+    {
+      "digest": "b10cfefea45265cbb865a9eaa20b1d7115e5b06cab26c2139604bb6008e2bc3b",
+      "features": [],
+      "kind": "multi_dfa",
+      "name": "agent__pump",
+      "profiles": [
+        [
+          "agent",
+          "pump"
+        ]
+      ],
+      "resolved_method": "multi-profile-agent__pump"
+    },
+    {
+      "digest": "298e024d641a6a764db87c13b364de3a5ad6cfdd8c82801c329bd6b46b67b116",
+      "features": [],
+      "kind": "multi_dfa",
+      "name": "agent-pump",
+      "profiles": [
+        [
+          "agent"
+        ],
+        [
+          "pump"
+        ]
+      ],
+      "resolved_method": "multi-profile-agent-pump"
+    }
+  ],
+  "profiles_file": "experiments/augmented/t_plant_watering/training/automata_profiles.json",
+  "rpni_algorithm": "gsm",
+  "selected_methods": [
+    "single_abstract",
+    "multi-profile-agent",
+    "multi-profile-pump",
+    "multi-profile-agent__pump",
+    "multi-profile-agent-pump"
+  ],
+  "use_slurm": true
+}

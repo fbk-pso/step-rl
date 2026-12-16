@@ -1,0 +1,41 @@
+{
+  "experiment_dir": "experiments/RL/majsp/training",
+  "methods": [
+    "single_abstract",
+    "multi-profile-robot"
+  ],
+  "output_dir": "experiments/RL/majsp/training/automata",
+  "profile_sets": [
+    {
+      "digest": "0335e027cb29cc5f7d307437ef28dc90b3a77e9314849a5d104bdf96b8e8c8a2",
+      "features": [],
+      "kind": "single_dfa",
+      "name": "monolithic",
+      "profiles": [
+        [
+          ""
+        ]
+      ],
+      "resolved_method": "single_abstract"
+    },
+    {
+      "digest": "8bcd4038d5dac6c2bdeae0a4746cece4d9c36169412be3f40b7cd430c10534e2",
+      "features": [],
+      "kind": "multi_dfa",
+      "name": "robot",
+      "profiles": [
+        [
+          "robot"
+        ]
+      ],
+      "resolved_method": "multi-profile-robot"
+    }
+  ],
+  "profiles_file": "experiments/RL/majsp/training/automata_profiles.json",
+  "rpni_algorithm": "gsm",
+  "selected_methods": [
+    "single_abstract",
+    "multi-profile-robot"
+  ],
+  "use_slurm": true
+}

@@ -1,0 +1,12 @@
+digraph automaton {
+s0 [label="s0"];
+s1 [label="s1"];
+s2 [label="s2"];
+s3 [label="s3", shape=doublecircle];
+s0 -> s1 [label="mend_fuse(*f*)"];
+s1 -> s2 [label="mend_fuse(*f*)"];
+s2 -> s3 [label="mend_fuse(*f*)"];
+s3 -> s3 [label="mend_fuse(*f*)"];
+__start0 [shape=none, label=""];
+__start0 -> s0 [label=""];
+}

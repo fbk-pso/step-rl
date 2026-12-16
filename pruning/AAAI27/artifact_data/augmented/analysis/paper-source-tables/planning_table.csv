@@ -1,0 +1,9 @@
+dataset,split,instances,tamerlite_solved,monolithic_solved,decomposed_solved,decomposed_method
+majsp,same size,41,24,41,41,multi:profile-robot
+majsp,generalized,60,0,0,45,multi:profile-robot
+kitting,same size,60,57,59,60,multi:profile-robot__kit-int
+kitting,generalized,187,48,187,187,multi:profile-robot__kit-int
+t_plant_watering,same size,22,14,14,15,multi:profile-agent__pump
+t_plant_watering,generalized,48,12,12,21,multi:profile-agent__pump
+matchcellar,same size,0,0,,63,multi:profile-fuse
+matchcellar,generalized,0,0,,14,multi:profile-fuse

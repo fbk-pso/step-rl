@@ -1,0 +1,178 @@
+{
+  "source_csv": "experiments/augmented/majsp/training/traces.csv",
+  "source_domain": "experiments/augmented/majsp/training/domain.anml",
+  "source_config": "experiments/augmented/majsp/training/configurations.json",
+  "conversion_target": "multi-automata",
+  "drop_wildcards": true,
+  "include_positive_prefixes": true,
+  "positive_prefixes_added_after_abstraction": true,
+  "abstract_other_objects": true,
+  "goal_prefixes_included": false,
+  "init_prefixes_included": false,
+  "compact_init_prefixes": false,
+  "drop_negative_init_predicates": false,
+  "profile_selectors": [],
+  "explicit_profiles": [
+    "robot"
+  ],
+  "profile_set": "robot",
+  "profile_config_digest": "8bcd4038d5dac6c2bdeae0a4746cece4d9c36169412be3f40b7cd430c10534e2",
+  "profile_features": [],
+  "integer_profiles_enabled": false,
+  "const_actions_enabled": false,
+  "selected_profiles": [
+    [
+      "robot"
+    ]
+  ],
+  "rpni_algorithm": "gsm",
+  "negative_refinement": "none",
+  "positive_trace_relaxation": 0.0,
+  "keep_all_positive_traces": false,
+  "negative_trace_sampling_limit": null,
+  "dataset_sampling": null,
+  "rl_positive_row_count_raw": 36387,
+  "rl_positive_unique_count_raw": 36387,
+  "rl_positive_unique_count_used": 36387,
+  "rl_positive_unique_count_dropped_due_to_length": 0,
+  "rl_positive_problem_count": 112,
+  "planner_trace_row_count_raw": 0,
+  "planner_trace_unique_count_raw": 0,
+  "planner_trace_unique_count_used": 0,
+  "planner_trace_unique_count_dropped_due_to_length": 0,
+  "planner_trace_problem_count": 0,
+  "combined_positive_unique_count_used_before_prefixes": 36387,
+  "problems_with_planner_trace_override": 0,
+  "signature": {
+    "action_parameter_types": {
+      "move": [
+        "robot",
+        "position"
+      ],
+      "load_at_depot": [
+        "robot",
+        "pallet"
+      ],
+      "unload_at_depot": [
+        "robot"
+      ],
+      "make_treatment": [
+        "robot",
+        "pallet",
+        "position"
+      ],
+      "load": [
+        "robot",
+        "pallet",
+        "position"
+      ]
+    },
+    "object_type_by_name": {
+      "UNKNOWN": "position",
+      "DEPOT": "position",
+      "p0": "position",
+      "p1": "position",
+      "p2": "position",
+      "p3": "position",
+      "p4": "position",
+      "p5": "position",
+      "NOPALLET": "pallet",
+      "b0": "pallet",
+      "b1": "pallet",
+      "r0": "robot",
+      "r1": "robot"
+    },
+    "placeholders_by_type": {
+      "position": "p",
+      "pallet": "b",
+      "robot": "r"
+    },
+    "profile_selectors": [],
+    "explicit_profiles": [
+      "robot"
+    ],
+    "profile_set": "robot",
+    "profile_config_digest": "8bcd4038d5dac6c2bdeae0a4746cece4d9c36169412be3f40b7cd430c10534e2",
+    "profile_features": [],
+    "integer_profiles_enabled": false,
+    "const_actions_enabled": false,
+    "selected_profiles": [
+      [
+        "robot"
+      ]
+    ],
+    "drop_wildcards": true,
+    "abstract_other_objects": true,
+    "include_positive_prefixes": true,
+    "compact_init_prefixes": false,
+    "drop_negative_init_predicates": false,
+    "positive_trace_relaxation": 0.0,
+    "keep_all_positive_traces": false,
+    "negative_trace_sampling_limit": null
+  },
+  "automata": {
+    "robot": {
+      "abstract_csv": "robot/abstracted.csv",
+      "metadata_json": "robot/automaton.metadata.json",
+      "dot_path": "robot/automaton.dot",
+      "placeholder": "r",
+      "profile_types": [
+        "robot"
+      ],
+      "slot_placeholders": [
+        "r"
+      ],
+      "positive_count": 8970,
+      "negative_count": 9765,
+      "distinct_token_count": 5,
+      "pta_state_count": 44855,
+      "pta_transition_count": 44854,
+      "state_count": 48,
+      "transition_count": 160,
+      "signature": {
+        "focus_type": "robot",
+        "focus_profile": [
+          "robot"
+        ],
+        "placeholder": "r",
+        "slot_placeholders": [
+          "r"
+        ],
+        "action_parameter_types": {
+          "move": [
+            "robot",
+            "position"
+          ],
+          "load_at_depot": [
+            "robot",
+            "pallet"
+          ],
+          "unload_at_depot": [
+            "robot"
+          ],
+          "make_treatment": [
+            "robot",
+            "pallet",
+            "position"
+          ],
+          "load": [
+            "robot",
+            "pallet",
+            "position"
+          ]
+        },
+        "placeholders_by_type": {
+          "position": "p",
+          "pallet": "b",
+          "robot": "r"
+        },
+        "drop_wildcards": true,
+        "abstract_other_objects": true,
+        "const_actions_enabled": false,
+        "goal_prefixes_included": false,
+        "init_prefixes_included": false,
+        "include_positive_prefixes": true
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+<rect x="0" y="0" width="900" height="650" fill="#FFFFFF"/>
+<text x="450.0" y="24.0" text-anchor="middle" font-size="18" font-weight="bold" fill="#222222">majsp — hff</text>
+<line x1="110.0" y1="34" x2="110.0" y2="562" stroke="#E5E7EB"/>
+<text x="110.0" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">0</text>
+<line x1="267.2" y1="34" x2="267.2" y2="562" stroke="#E5E7EB"/>
+<text x="267.2" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">21</text>
+<line x1="424.4" y1="34" x2="424.4" y2="562" stroke="#E5E7EB"/>
+<text x="424.4" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">42</text>
+<line x1="581.6" y1="34" x2="581.6" y2="562" stroke="#E5E7EB"/>
+<text x="581.6" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">63</text>
+<line x1="738.8" y1="34" x2="738.8" y2="562" stroke="#E5E7EB"/>
+<text x="738.8" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">84</text>
+<line x1="866.0" y1="34" x2="866.0" y2="562" stroke="#E5E7EB"/>
+<text x="866.0" y="589.0" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">101</text>
+<line x1="110" y1="562.0" x2="866" y2="562.0" stroke="#E5E7EB"/>
+<text x="96.0" y="567.0" text-anchor="end" font-size="14" font-weight="normal" fill="#222222">10⁻²</text>
+<line x1="110" y1="456.4" x2="866" y2="456.4" stroke="#E5E7EB"/>
+<text x="96.0" y="461.4" text-anchor="end" font-size="14" font-weight="normal" fill="#222222">10⁻¹</text>
+<line x1="110" y1="350.8" x2="866" y2="350.8" stroke="#E5E7EB"/>
+<text x="96.0" y="355.8" text-anchor="end" font-size="14" font-weight="normal" fill="#222222">10⁰</text>
+<line x1="110" y1="245.2" x2="866" y2="245.2" stroke="#E5E7EB"/>
+<text x="96.0" y="250.2" text-anchor="end" font-size="14" font-weight="normal" fill="#222222">10¹</text>
+<line x1="110" y1="139.6" x2="866" y2="139.6" stroke="#E5E7EB"/>
+<text x="96.0" y="144.6" text-anchor="end" font-size="14" font-weight="normal" fill="#222222">10²</text>
+<line x1="110" y1="34.0" x2="866" y2="34.0" stroke="#E5E7EB"/>
+<text x="96.0" y="39.0" text-anchor="end" font-size="14" font-weight="normal" fill="#222222">10³</text>
+<line x1="110" y1="562" x2="866" y2="562" stroke="#333333" stroke-width="1.5"/>
+<line x1="110" y1="34" x2="110" y2="562" stroke="#333333" stroke-width="1.5"/>
+<text x="488.0" y="626.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#222222">Instances solved</text>
+<text x="27.0" y="298.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#222222" transform="rotate(-90 27.0 298.0)">Wall-clock solve time (s)</text>
+<path d="M 110.00 562.00 V 513.31 H 117.49 V 493.77 H 124.97 V 493.76 H 132.46 V 490.45 H 139.94 V 489.60 H 147.43 V 488.94 H 154.91 V 470.69 H 162.40 V 470.26 H 169.88 V 470.03 H 177.37 V 469.84 H 184.85 V 469.80 H 192.34 V 469.53 H 199.82 V 469.52 H 207.31 V 460.97 H 214.79 V 460.93 H 222.28 V 460.53 H 229.76 V 460.18 H 237.25 V 459.33 H 244.73 V 453.35 H 252.22 V 453.16 H 259.70 V 452.39 H 267.19 V 452.18 H 274.67 V 452.18 H 282.16 V 423.61 H 289.64 V 423.52 H 297.13 V 423.50 H 304.61 V 423.29 H 312.10 V 423.08 H 319.58 V 422.57 H 327.07 V 400.58 H 334.55 V 400.57 H 342.04 V 400.42 H 349.52 V 400.22 H 357.01 V 400.18 H 364.50 V 385.25 H 371.98 V 385.19 H 379.47 V 385.01 H 386.95 V 69.17 H 394.44 V 68.79 H 401.92 V 68.64 H 409.41 V 68.37 H 416.89 V 34.00" fill="none" stroke="#333333" stroke-width="3"/>
+<path d="M 110.00 562.00 V 514.94 H 117.49 V 496.31 H 124.97 V 495.97 H 132.46 V 491.79 H 139.94 V 491.78 H 147.43 V 491.74 H 154.91 V 477.70 H 162.40 V 477.45 H 169.88 V 477.37 H 177.37 V 476.92 H 184.85 V 475.82 H 192.34 V 471.14 H 199.82 V 470.84 H 207.31 V 469.97 H 214.79 V 469.92 H 222.28 V 469.92 H 229.76 V 469.90 H 237.25 V 468.94 H 244.73 V 457.28 H 252.22 V 457.00 H 259.70 V 456.48 H 267.19 V 456.48 H 274.67 V 455.88 H 282.16 V 442.74 H 289.64 V 442.48 H 297.13 V 441.95 H 304.61 V 428.62 H 312.10 V 428.43 H 319.58 V 428.23 H 327.07 V 428.20 H 334.55 V 428.16 H 342.04 V 428.11 H 349.52 V 428.08 H 357.01 V 428.06 H 364.50 V 427.98 H 371.98 V 427.65 H 379.47 V 427.23 H 386.95 V 389.42 H 394.44 V 388.66 H 401.92 V 388.43 H 409.41 V 388.02 H 416.89 V 252.13 H 424.38 V 247.86 H 431.86 V 245.36 H 439.35 V 242.65 H 446.83 V 238.45 H 454.32 V 177.15 H 461.80 V 174.76 H 469.29 V 172.09 H 476.77 V 106.23 H 484.26 V 106.10 H 491.74 V 75.18 H 499.23 V 34.00" fill="none" stroke="#2563EB" stroke-width="3"/>
+<path d="M 110.00 562.00 V 515.16 H 117.49 V 494.96 H 124.97 V 494.59 H 132.46 V 493.57 H 139.94 V 489.41 H 147.43 V 489.23 H 154.91 V 475.14 H 162.40 V 474.83 H 169.88 V 474.40 H 177.37 V 474.25 H 184.85 V 474.12 H 192.34 V 473.88 H 199.82 V 473.86 H 207.31 V 473.48 H 214.79 V 472.75 H 222.28 V 472.56 H 229.76 V 472.54 H 237.25 V 471.93 H 244.73 V 456.52 H 252.22 V 456.50 H 259.70 V 456.23 H 267.19 V 456.08 H 274.67 V 455.49 H 282.16 V 451.03 H 289.64 V 450.28 H 297.13 V 449.89 H 304.61 V 433.36 H 312.10 V 433.19 H 319.58 V 433.14 H 327.07 V 433.09 H 334.55 V 432.91 H 342.04 V 422.43 H 349.52 V 422.14 H 357.01 V 422.06 H 364.50 V 421.93 H 371.98 V 421.43 H 379.47 V 421.28 H 386.95 V 399.52 H 394.44 V 398.99 H 401.92 V 398.73 H 409.41 V 398.57 H 416.89 V 384.89 H 424.38 V 382.22 H 431.86 V 376.65 H 439.35 V 371.90 H 446.83 V 367.55 H 454.32 V 354.18 H 461.80 V 344.88 H 469.29 V 340.65 H 476.77 V 337.36 H 484.26 V 333.21 H 491.74 V 318.79 H 499.23 V 311.73 H 506.71 V 307.89 H 514.20 V 304.45 H 521.68 V 293.41 H 529.17 V 290.99 H 536.65 V 284.84 H 544.14 V 281.52 H 551.62 V 269.45 H 559.11 V 262.28 H 566.59 V 34.00" fill="none" stroke="#D95F02" stroke-width="3"/>
+<rect x="668" y="452" width="180" height="92" fill="#FFFFFF" stroke="#BBBBBB"/>
+<line x1="680" y1="475" x2="710" y2="475" stroke="#333333" stroke-width="3"/>
+<text x="720.0" y="480.0" text-anchor="start" font-size="15" font-weight="normal" fill="#222222">Baseline</text>
+<line x1="680" y1="502" x2="710" y2="502" stroke="#2563EB" stroke-width="3"/>
+<text x="720.0" y="507.0" text-anchor="start" font-size="15" font-weight="normal" fill="#222222">Monolithic</text>
+<line x1="680" y1="529" x2="710" y2="529" stroke="#D95F02" stroke-width="3"/>
+<text x="720.0" y="534.0" text-anchor="start" font-size="15" font-weight="normal" fill="#222222">Decomposed</text>
+</svg>

@@ -1,0 +1,29 @@
+name: aaai27
+
+services:
+  artifact:
+    image: planningprove-aaai27:analysis-v3
+    build:
+      context: .
+      dockerfile: Dockerfile
+    user: "${AAAI27_UID:-1000}:${AAAI27_GID:-1000}"
+    working_dir: /artifact
+    read_only: true
+    network_mode: none
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:mode=1777
+    volumes:
+      - type: bind
+        source: ./experiments/RL
+        target: /artifact/experiments/RL
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./experiments/augmented
+        target: /artifact/experiments/augmented
+        bind:
+          create_host_path: false

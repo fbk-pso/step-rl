@@ -1,0 +1,20 @@
+[package]
+name = "rustamer4rl"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+[lib]
+name = "rustamer4rl"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = "0.27.1"
+num = "0.4.1"
+itertools = "0.14"
+rustc-hash = "2.1.1"
+rustamer-base = { path = "../../tamerlite/rustamer-base" }
+
+[profile.profiling]
+inherits = "release"
+debug = true

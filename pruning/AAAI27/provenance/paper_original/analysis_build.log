@@ -1,0 +1,31 @@
+[READY] majsp/training: 246 runs from experiments/RL/majsp/training/planning_results_paper.jsonl
+[READY] majsp/testing: 360 runs from experiments/RL/majsp/testing/planning_results_paper.jsonl
+[READY] kitting/training: 720 runs from experiments/RL/kitting/training/planning_results_paper.jsonl
+[READY] kitting/testing: 1496 runs from experiments/RL/kitting/testing/planning_results_paper.jsonl
+[READY] matchcellar/training: 756 runs from experiments/RL/matchcellar/training/planning_results_paper.jsonl
+[READY] matchcellar/testing: 480 runs from experiments/RL/matchcellar/testing/planning_results_paper.jsonl
+[ANALYZED] majsp/training: 246 records
+[ANALYZED] majsp/testing: 360 records
+[ANALYZED] kitting/training: 720 records
+[ANALYZED] kitting/testing: 1496 records
+[ANALYZED] matchcellar/training: 756 records
+[ANALYZED] matchcellar/testing: 480 records
+[DONE] wrote 63 files under experiments/RL/analysis/stage-paper-release-rl
+[READY] majsp/training: 246 runs from experiments/augmented/majsp/training/planning_results_paper.jsonl
+[READY] majsp/testing: 360 runs from experiments/augmented/majsp/testing/planning_results_paper.jsonl
+[READY] kitting/training: 840 runs from experiments/augmented/kitting/training/planning_results_paper.jsonl
+[READY] kitting/testing: 2618 runs from experiments/augmented/kitting/testing/planning_results_paper.jsonl
+[READY] t_plant_watering/training: 264 runs from experiments/augmented/t_plant_watering/training/planning_results_paper.jsonl
+[READY] t_plant_watering/testing: 576 runs from experiments/augmented/t_plant_watering/testing/planning_results_paper.jsonl
+[READY] matchcellar/training: 378 runs from experiments/augmented/matchcellar/training/planning_results_paper.jsonl
+[READY] matchcellar/testing: 240 runs from experiments/augmented/matchcellar/testing/planning_results_paper.jsonl
+[ANALYZED] majsp/training: 246 records
+[ANALYZED] majsp/testing: 360 records
+[ANALYZED] kitting/training: 840 records
+[ANALYZED] kitting/testing: 2618 records
+[ANALYZED] t_plant_watering/training: 264 records
+[ANALYZED] t_plant_watering/testing: 576 records
+[ANALYZED] matchcellar/training: 378 records
+[ANALYZED] matchcellar/testing: 240 records
+[DONE] wrote 75 files under experiments/augmented/analysis/stage-paper-release-augmented
+[DONE] wrote 70 PDFs and one manifest under experiments/augmented/analysis/paper-release

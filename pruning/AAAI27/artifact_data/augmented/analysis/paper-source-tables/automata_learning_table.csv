@@ -1,0 +1,19 @@
+dataset,method,profiles,positive_examples,negative_examples,pta_states,states,transitions,training_seconds
+majsp,single_abstract,monolithic,15928,36209,99542,283,933,58.085
+majsp,multi-profile-robot,(robot),8970,9765,44855,48,160,196.182
+kitting,single_abstract,monolithic,25644,69177,139368,260,889,20.59
+kitting,multi-profile-robot,(robot),280,163,475,34,77,63.999
+kitting,multi-profile-robot-int,(robot); (integer),537,274,915,52,121,141.493
+kitting,multi-profile-robot-location-int,(robot); (location); (integer),1801,422,2831,94,245,527.014
+kitting,multi-profile-robot__kit-int,"(robot, kit); (integer)",1804,439,2983,73,238,154.578
+kitting,multi-profile-robot__location-int,"(robot, location); (integer)",26236,1654,47442,140,896,220.33
+t_plant_watering,single_abstract,monolithic,111713,27393,181252,77,750,45.195
+t_plant_watering,multi-profile-agent,(agent),10142,1404,12363,27,226,209.817
+t_plant_watering,multi-profile-agent-pump,(agent); (pump),16966,3361,21553,68,426,407.466
+t_plant_watering,multi-profile-agent__pump,"(agent, pump)",160698,35821,226449,69,1124,351.853
+t_plant_watering,multi-profile-pump,(pump),6824,1957,9190,41,200,167.176
+matchcellar,single_abstract,monolithic,5550,41,21791,5,10,80.466
+matchcellar,multi-profile-fuse,(fuse),8,3,11,4,4,891.015
+matchcellar,multi-profile-match,(match),1,3,4,4,3,1017.917
+matchcellar,multi-profile-match-fuse,(match); (fuse),9,6,15,8,7,1980.782
+matchcellar,multi-profile-match__match,"(match, match)",20,9,29,8,16,3812.862
